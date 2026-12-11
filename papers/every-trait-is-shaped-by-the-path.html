@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>every-trait-is-shaped-by-the-path</title>
+<link rel="alternate" type="text/markdown" href="every-trait-is-shaped-by-the-path.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>every-trait-is-shaped-by-the-path</h1>
+<p>The electromagnetic spectrum spans more than twenty orders of
+magnitude, from kilometer-long radio waves to subatomic gamma rays. Yet
+human eyes detect only a razor-thin band between 400 and 700
+nanometers.</p>
+<p>That choice is no accident. Sunlight peaks right in that band. Both
+water and Earth’s atmosphere also happen to be transparent there.
+Shorter ultraviolet rays get absorbed by air and tear apart organic
+molecules. Longer infrared gets soaked up by water within millimeters.
+Early eyes evolved underwater under this exact sun, so they tuned
+themselves to the one narrow window where light actually arrived.</p>
+<p>Every sensory organ and every biological trait follows the same rule.
+Building and running tissue costs calories every second an organism is
+alive. A sensor that detects a band with no survival signal is dead
+metabolic weight. Over generations, evolution keeps what pays back more
+survival than it costs and sheds everything else.</p>
+<p>That is why you can read an animal’s evolutionary path straight off
+its body. Bats hunt insects in pitch darkness, so they shrink their
+visual budget and invest in high-frequency sonar. Pit vipers hunt warm
+rodents on cool desert nights, so they grow infrared pits tuned to body
+heat. Cavefish trapped in underground pools lose their eyes altogether
+over time, because maintaining an unused retina wastes energy with zero
+return.</p>
+<figure id="trait-path">
+<canvas width="640" height="300" aria-label="Interactive sensory budget allocation responding to ambient light and medium">
+</canvas>
+<p>
+<label for="tp-light">Ambient light (<span
+id="tp-light-val">90%</span>):</label>
+<input id="tp-light" type="range" min="0" max="100" step="5" value="90">
+</p>
+<p>
+<label for="tp-clarity">Water / fog turbidity (<span
+id="tp-clarity-val">15%</span>):</label>
+<input id="tp-clarity" type="range" min="0" max="100" step="5" value="15">
+</p>
+<figcaption>
+A fixed neural energy budget shifts automatically across senses as light
+fades or the medium clouds up. Every combination maps to a real
+ecological niche.
+</figcaption>
+</figure>
+<script src="every-trait-is-shaped-by-the-path.js?v=091a25d4"></script>
+<p>This goes far beyond senses. Bones thicken along the exact axes that
+bear load. Guts lengthen in plant eaters and shorten in carnivores. Even
+human fears, appetites and social instincts are fossil records of what
+kept ancestors alive along a specific historical trail.</p>
+<p>Biological systems are optimized for survival along the path they
+actually walked, never for some abstract ideal of seeing everything or
+doing everything. Look closely at any trait in nature and you are
+looking at a compressed map of the environment that built it.</p>
+</body>
+</html>

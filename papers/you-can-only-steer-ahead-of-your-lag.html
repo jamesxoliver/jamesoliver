@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>you-can-only-steer-ahead-of-your-lag</title>
+<link rel="alternate" type="text/markdown" href="you-can-only-steer-ahead-of-your-lag.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>you-can-only-steer-ahead-of-your-lag</h1>
+<p>Try catching a fly ball by sprinting toward where the ball is right
+now. You will run in a curve and miss every time. By the time your eyes
+register the ball, your brain computes a path and your legs move your
+body, the ball is somewhere else.</p>
+<p>Every control system faces this same delay. A thermostat takes
+minutes to heat a room. A ship rudder takes seconds to swing a hull. A
+central bank changes interest rates and waits quarters to see the effect
+on inflation. Call that total round-trip delay from sensing to action
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>.</p>
+<p>If a system responds only to its latest measurement, it is always
+steering toward a ghost from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+seconds ago. When the target moves slowly compared to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>,
+that delay barely shows. Once the target changes faster than the loop
+can close, pure reaction breaks down. You overshoot where the target
+was, correct too late in the opposite direction and end up oscillating
+around the goal.</p>
+<p>To actually steer a moving system, your model has to project ahead by
+a prediction lead
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
+that beats your own delay:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi><mo>&gt;</mo><mi>τ</mi></mrow><annotation encoding="application/x-tex">\Delta t &gt; \tau</annotation></semantics></math></p>
+<p>That single inequality is the line between reacting to history and
+steering the future. Below it, you are chasing effects that have already
+happened. Above it, you act inside the window before the outcome locks
+in.</p>
+<figure id="lag-control">
+<canvas width="640" height="300" aria-label="Interactive control simulation comparing loop lag against prediction lead">
+</canvas>
+<p>
+<label for="lc-lag">Loop lag
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+(<span id="lc-lag-val">450</span> ms):</label>
+<input id="lc-lag" type="range" min="0" max="800" step="25" value="450">
+</p>
+<p>
+<label for="lc-lead">Prediction lead
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
+(<span id="lc-lead-val">100</span> ms):</label>
+<input id="lc-lead" type="range" min="0" max="800" step="25" value="100">
+</p>
+<figcaption>
+The dark dot is the live target. The hollow ring is the delayed ghost
+your sensor sees. Raise prediction lead past loop lag to watch the
+tracker snap onto the path.
+</figcaption>
+</figure>
+<script src="you-can-only-steer-ahead-of-your-lag.js?v=4038c312"></script>
+<p>Good prediction has a limit too. Push
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
+far past
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+and small measurement errors get amplified when you extrapolate too far
+forward, causing you to overshoot in the other direction. The sweet spot
+sits right around matching your own lag.</p>
+<p>A baseball outfielder catches the ball without solving calculus
+because the brain runs a forward model of gravity and drag that cancels
+nerve and muscle delay. Every system that looks effortless in motion is
+doing the same trick: aiming where the world will be when the command
+finally arrives.</p>
+</body>
+</html>
