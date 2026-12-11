@@ -12,6 +12,8 @@
 - [Simple Rules, Large Outputs](https://jamesoliver.xyz/papers/simple-rules-large-outputs.md): A short rule applied over and over can generate an arbitrarily large and unpredictable output, so an intricate surface never proves an intricate rule.
 - [Why So Many Laws Are Inverse-Square](https://jamesoliver.xyz/papers/why-so-many-laws-are-inverse-square.md): Gravity, electric fields, light and sound all fall off as the inverse square of distance because any conserved flow spreading evenly in three dimensions crosses a sphere whose area grows as the square of its radius.
 - [Deterministic Does Not Mean Predictable](https://jamesoliver.xyz/papers/deterministic-does-not-mean-predictable.md): Even in a fully deterministic system, chaos doubles small measurement errors until the prediction horizon grows only as the logarithm of your precision.
+- [Why You Cannot Pin Down a Wave](https://jamesoliver.xyz/papers/why-you-cannot-pin-down-a-wave.md): Heisenberg’s uncertainty principle is not a flaw in our instruments but a basic property of waves, because squeezing a wave into a narrow spot in space forces it to contain a wide band of frequencies.
+- [Why Clocks Only Run Downhill](https://jamesoliver.xyz/papers/why-clocks-only-run-downhill.md): Microscopic laws work equally well backward and forward, yet clocks, memories and life only run one way because leaving a permanent record requires spending an energy gradient.
 
 ### Engineering
 
