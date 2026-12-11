@@ -21,6 +21,6 @@
 ### Epistemology
 
 - [Language Is Compression](https://jamesoliver.xyz/papers/language-is-compression.md): Language cuts a continuous world into discrete words, trading scope for precision and fixing a frame around what gets noticed.
-- [Friction and Thinking](https://jamesoliver.xyz/papers/friction-and-thinking.md): Every communication tool from writing to printing to software draws the same charge because people mistake the effort of encoding a thought for the work of thinking it.
-- [Two Channels in Speech](https://jamesoliver.xyz/papers/two-channels-in-speech.md): Spoken language carries chosen words on one channel and autonomic vocal tone on another, and when the two disagree listeners trust the channel that is harder to fake.
 - [What Writing Is](https://jamesoliver.xyz/papers/what-writing-is.md): Writing stores a pattern of thought in marks that outlive the speaker and let another mind rebuild the thought across centuries.
+- [Two Channels in Speech](https://jamesoliver.xyz/papers/two-channels-in-speech.md): Spoken language carries chosen words on one channel and autonomic vocal tone on another, and when the two disagree listeners trust the channel that is harder to fake.
+- [Friction and Thinking](https://jamesoliver.xyz/papers/friction-and-thinking.md): Every communication tool from writing to printing to software draws the same charge because people mistake the effort of encoding a thought for the work of thinking it.
