@@ -29,6 +29,39 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Instruments playing the same pitch share one
 fundamental frequency and differ in which integer overtones their
 physical boundaries allow to survive.</em></p>
+<figure id="timbre-figure">
+<canvas style="width:100%;aspect-ratio:1.9/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Harmonic overtone spectrum and resulting waveform for flute, clarinet, violin and brass">
+</canvas>
+<p>
+<label for="timbre-inst">Instrument</label>
+<select id="timbre-inst" style="vertical-align:middle"><option value="flute">Flute
+(fundamental heavy)</option><option value="clarinet" selected>Clarinet
+(odd harmonics only)</option><option value="violin">Violin (all
+harmonics, 1/n)</option><option value="brass">Brass (bright upper
+harmonics)</option></select>
+</p>
+<p>
+<label for="timbre-bright">Overtone strength</label>
+<input id="timbre-bright" type="range" min="0" max="100" step="2" value="100" style="vertical-align:middle">
+</p>
+<p>
+<button type="button" id="timbre-play">
+Play tone (1s)
+</button>
+</p>
+<p>
+<output for="timbre-inst timbre-bright" aria-live="off">
+</output>
+</p>
+<figcaption>
+Left: relative amplitudes of the first eight harmonics at 440 hertz
+(orange bars mark even harmonics, suppressed in a closed-open clarinet
+bore). Right: two cycles of the summed pressure wave. Drag overtone
+strength to zero to strip every instrument down to the same pure sine
+wave.
+</figcaption>
+</figure>
+<script src="why-two-instruments-sound-different.js?v=7367832a"></script>
 <p>A flute, a clarinet and a violin all play the same A at 440 hertz. In
 all three cases the air pressure repeats 440 times every second, yet a
 listener tells them apart in a fraction of a second. If the pitch is the
@@ -96,39 +129,6 @@ hammer strike or the reed burst, listeners struggle to distinguish
 instruments whose steady spectra look similar. The attack transient
 reveals how energy entered the resonator while the overtone spectrum
 reveals the resonator’s shape.</p>
-<figure id="timbre-figure">
-<canvas style="width:100%;aspect-ratio:1.9/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Harmonic overtone spectrum and resulting waveform for flute, clarinet, violin and brass">
-</canvas>
-<p>
-<label for="timbre-inst">Instrument</label>
-<select id="timbre-inst" style="vertical-align:middle"><option value="flute">Flute
-(fundamental heavy)</option><option value="clarinet" selected>Clarinet
-(odd harmonics only)</option><option value="violin">Violin (all
-harmonics, 1/n)</option><option value="brass">Brass (bright upper
-harmonics)</option></select>
-</p>
-<p>
-<label for="timbre-bright">Overtone strength</label>
-<input id="timbre-bright" type="range" min="0" max="100" step="2" value="100" style="vertical-align:middle">
-</p>
-<p>
-<button type="button" id="timbre-play">
-Play tone (1s)
-</button>
-</p>
-<p>
-<output for="timbre-inst timbre-bright" aria-live="off">
-</output>
-</p>
-<figcaption>
-Left: relative amplitudes of the first eight harmonics at 440 hertz
-(orange bars mark even harmonics, suppressed in a closed-open clarinet
-bore). Right: two cycles of the summed pressure wave. Drag overtone
-strength to zero to strip every instrument down to the same pure sine
-wave.
-</figcaption>
-</figure>
-<script src="why-two-instruments-sound-different.js?v=7367832a"></script>
 <p>The theorem covers harmonic resonators such as strings, wind pipes
 and the human vocal tract. Stiff bars, bells and drumheads vibrate in
 modes that are not integer multiples of one fundamental, which is why

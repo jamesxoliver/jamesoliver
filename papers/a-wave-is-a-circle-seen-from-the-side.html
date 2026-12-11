@@ -29,6 +29,30 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>A steady oscillation is circular motion viewed from
 one axis and Euler’s formula follows from the single fact that a turning
 point moves perpendicular to its radius.</em></p>
+<figure id="wave-figure">
+<canvas style="width:100%;aspect-ratio:2.1/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A point moving around the unit circle with its perpendicular velocity vector projecting horizontally onto a sine wave">
+</canvas>
+<p>
+<label for="wave-angle">Angle θ</label>
+<input id="wave-angle" type="range" min="0" max="360" step="2" value="45" style="vertical-align:middle">
+</p>
+<p>
+<button type="button" id="wave-toggle">
+Spin
+</button>
+</p>
+<p>
+<output for="wave-angle" aria-live="off">
+</output>
+</p>
+<figcaption>
+Left: the point z = e^(iθ) on the unit circle (blue) and its velocity
+vector iz (orange), always at a right angle to the radius. Right: the
+horizontal shadow of the same point unrolling as sin θ across one full
+turn.
+</figcaption>
+</figure>
+<script src="a-wave-is-a-circle-seen-from-the-side.js?v=073caacb"></script>
 <p>Tape a bright dot to the rim of a bicycle wheel and spin the wheel at
 a steady speed. Stand directly in front of the wheel and the motion is
 plain: the dot travels in a circle at one unchanging speed. Now step to
@@ -114,30 +138,6 @@ identities in one line. That is why engineers and physicists calculate
 waves using
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>i</mi><mi>ω</mi><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{i\omega t}</annotation></semantics></math>
 and take the shadow only at the end.</p>
-<figure id="wave-figure">
-<canvas style="width:100%;aspect-ratio:2.1/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A point moving around the unit circle with its perpendicular velocity vector projecting horizontally onto a sine wave">
-</canvas>
-<p>
-<label for="wave-angle">Angle θ</label>
-<input id="wave-angle" type="range" min="0" max="360" step="2" value="45" style="vertical-align:middle">
-</p>
-<p>
-<button type="button" id="wave-toggle">
-Spin
-</button>
-</p>
-<p>
-<output for="wave-angle" aria-live="off">
-</output>
-</p>
-<figcaption>
-Left: the point z = e^(iθ) on the unit circle (blue) and its velocity
-vector iz (orange), always at a right angle to the radius. Right: the
-horizontal shadow of the same point unrolling as sin θ across one full
-turn.
-</figcaption>
-</figure>
-<script src="a-wave-is-a-circle-seen-from-the-side.js?v=073caacb"></script>
 <p>The theorem covers steady harmonic motion, where the radius stays
 constant. Damped oscillations add a negative real part to the exponent,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mi>γ</mi><mo>+</mo><mi>i</mi><mi>ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{(-\gamma + i\omega)t}</annotation></semantics></math>,

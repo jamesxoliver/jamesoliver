@@ -5,6 +5,14 @@ claim: Entropy is the count of the arrangements that fit a description and a shu
 
 # Entropy Is a Count
 
+<figure id="deck-figure">
+<canvas style="width:100%;aspect-ratio:4/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A small deck of two suits being shuffled"></canvas>
+<p><label for="deck-n">Cards in each suit</label> <input id="deck-n" type="range" min="1" max="6" step="1" value="3" style="vertical-align:middle"></p>
+<p><output for="deck-n" aria-live="off"></output></p>
+<figcaption>A deck of two suits shuffled again and again. The readout counts how often a shuffle lands sorted into suits and sets it beside the ratio of the counts from Theorem 1. Each card added to a suit makes the sorted deck rarer.</figcaption>
+</figure>
+<script src="entropy-is-a-count.js"></script>
+
 A new deck of cards comes in suits, ace to king. One shuffle and the order is gone and no number of further shuffles brings it back. Entropy is said to measure this as growing disorder. The question is what it measures.
 
 It counts. Entropy is the number of arrangements that fit a description, written as a logarithm. The order of the new deck is one arrangement out of all that fifty-two cards can take and so is every other exact order, each as likely as the next. What differs is the description. "In suits, ace to king" fits one arrangement and "in any order" fits them all. A shuffle lands where the arrangements are and almost all of them fit no description we would call ordered. Disorder is a name for the larger count.
@@ -40,11 +48,3 @@ The rules of bonding in ice leave each molecule about three halves ways to face.
 The count belongs to a description and changes with it. For a physical body the description is fixed by what is held fixed, its energy, its volume and the number of its parts, which is why its entropy is a definite quantity. The result would be false if an isolated body at rest were found in its arrangements with unequal frequency or if a measured entropy departed from $k \ln \Omega$.
 
 The order of the new deck was one arrangement in $52!$ and so was the order that replaced it.
-
-<figure id="deck-figure">
-<canvas style="width:100%;aspect-ratio:4/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A small deck of two suits being shuffled"></canvas>
-<p><label for="deck-n">Cards in each suit</label> <input id="deck-n" type="range" min="1" max="6" step="1" value="3" style="vertical-align:middle"></p>
-<p><output for="deck-n" aria-live="off"></output></p>
-<figcaption>A deck of two suits shuffled again and again. The readout counts how often a shuffle lands sorted into suits and sets it beside the ratio of the counts from Theorem 1. Each card added to a suit makes the sorted deck rarer.</figcaption>
-</figure>
-<script src="entropy-is-a-count.js"></script>

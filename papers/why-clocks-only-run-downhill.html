@@ -29,6 +29,25 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Microscopic laws work equally well backward and
 forward, yet clocks, memories and life only run one way because leaving
 a permanent record requires spending an energy gradient.</em></p>
+<figure id="arrow-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Two chambers of gas equalizing in temperature while the available work and clock rate drop to zero at equilibrium">
+</canvas>
+<p>
+<label for="arrow-t">Time elapsed</label>
+<input id="arrow-t" type="range" min="0" max="100" step="1" value="15" style="vertical-align:middle">
+</p>
+<p>
+<output for="arrow-t" aria-live="off">
+</output>
+</p>
+<figcaption>
+Left: a hot chamber (orange) and a cold chamber (blue) connected through
+a heat engine that drives a clock. Right: as time advances, the
+temperature gap ΔT collapses exponentially toward uniform equilibrium
+and the clock slows to a stop, even though the molecules keep moving.
+</figcaption>
+</figure>
+<script src="why-clocks-only-run-downhill.js?v=0060e477"></script>
 <p>Film two billiard balls colliding on a table and play the clip in
 reverse. Nothing looks strange. The reversed collision obeys Newton’s
 laws just as cleanly as the forward one. The same holds for Maxwell’s
@@ -67,25 +86,6 @@ The atoms did not freeze or stop moving. Every molecule is still zipping
 around and bouncing off the walls at hundreds of meters per second. Yet
 no gradient remains anywhere in the box. No turbine can turn, no ink can
 dry, no bit can be reset and no clock can keep a reliable tick.</p>
-<figure id="arrow-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Two chambers of gas equalizing in temperature while the available work and clock rate drop to zero at equilibrium">
-</canvas>
-<p>
-<label for="arrow-t">Time elapsed</label>
-<input id="arrow-t" type="range" min="0" max="100" step="1" value="15" style="vertical-align:middle">
-</p>
-<p>
-<output for="arrow-t" aria-live="off">
-</output>
-</p>
-<figcaption>
-Left: a hot chamber (orange) and a cold chamber (blue) connected through
-a heat engine that drives a clock. Right: as time advances, the
-temperature gap ΔT collapses exponentially toward uniform equilibrium
-and the clock slows to a stop, even though the molecules keep moving.
-</figcaption>
-</figure>
-<script src="why-clocks-only-run-downhill.js?v=0060e477"></script>
 <p>The particles in a dead equilibrium box still obey time-symmetric
 equations. A mathematician can still write a coordinate called
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>

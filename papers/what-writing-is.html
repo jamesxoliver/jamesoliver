@@ -29,6 +29,28 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Writing stores a pattern of thought in marks that
 outlive the speaker and let another mind rebuild the thought across
 centuries.</em></p>
+<figure id="writing-figure">
+<canvas style="width:100%;aspect-ratio:2.8/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Oral transmission drift compared against written transmission across generations">
+</canvas>
+<p>
+<label for="writing-g">Generations</label>
+<input id="writing-g" type="range" min="1" max="50" step="1" value="15" style="vertical-align:middle">
+</p>
+<p>
+<label for="writing-d">Memory drift per retelling</label>
+<input id="writing-d" type="range" min="1" max="15" step="1" value="6" style="vertical-align:middle">
+</p>
+<p>
+<output for="writing-g writing-d" aria-live="off">
+</output>
+</p>
+<figcaption>
+Signal kept after repeated retellings by memory compared against reading
+from a written record. Each oral step compounds the loss, while a
+written copy pays the encoding cost once.
+</figcaption>
+</figure>
+<script src="what-writing-is.js?v=e8f968ed"></script>
 <p>Nearly two thousand years ago Marcus Aurelius sat in a camp tent
 along the Danube and wrote private notes to himself in Greek. His body,
 his empire and every person who heard his voice are long gone. Yet a
@@ -61,28 +83,6 @@ which happens once
 Even when an ancient text like the Meditations survives through periodic
 hand copying, the drift happens only at rare recopying steps rather than
 inside every human memory in between.</p>
-<figure id="writing-figure">
-<canvas style="width:100%;aspect-ratio:2.8/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Oral transmission drift compared against written transmission across generations">
-</canvas>
-<p>
-<label for="writing-g">Generations</label>
-<input id="writing-g" type="range" min="1" max="50" step="1" value="15" style="vertical-align:middle">
-</p>
-<p>
-<label for="writing-d">Memory drift per retelling</label>
-<input id="writing-d" type="range" min="1" max="15" step="1" value="6" style="vertical-align:middle">
-</p>
-<p>
-<output for="writing-g writing-d" aria-live="off">
-</output>
-</p>
-<figcaption>
-Signal kept after repeated retellings by memory compared against reading
-from a written record. Each oral step compounds the loss, while a
-written copy pays the encoding cost once.
-</figcaption>
-</figure>
-<script src="what-writing-is.js?v=e8f968ed"></script>
 <p>The marks themselves carry no meaning on their own. Black ink on
 white paper is only pigment arranged in shapes. Writing works because
 the reader’s brain already holds a dense store of sights, sounds, smells

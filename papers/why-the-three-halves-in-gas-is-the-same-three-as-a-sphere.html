@@ -29,6 +29,37 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>The 3/2 in the energy of an ideal gas and the 3 in
 the volume of a sphere are the same dimension exponent, divided by two
 because kinetic energy is quadratic in speed.</em></p>
+<figure id="radial-scale">
+<canvas width="640" height="295" aria-label="Interactive radial scaling diagram connecting spatial dimension d and energy exponent alpha">
+</canvas>
+<p>
+<label for="rs-dim">Spatial dimension
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+(<span id="rs-dim-val">3</span>):</label>
+<input id="rs-dim" type="range" min="1" max="4" step="1" value="3">
+</p>
+<p>
+<label for="rs-alpha">Energy law exponent
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>∝</mo><msup><mi>r</mi><mi>α</mi></msup></mrow><annotation encoding="application/x-tex">E \propto r^\alpha</annotation></semantics></math>
+(<span id="rs-alpha-val">2.0</span>):</label>
+<input id="rs-alpha" type="range" min="1" max="3" step="0.5" value="2">
+</p>
+<figcaption>
+Accessible phase-space volume scales as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>E</mi><mrow><mi>d</mi><mi>/</mi><mi>α</mi></mrow></msup><annotation encoding="application/x-tex">E^{d/\alpha}</annotation></semantics></math>.
+Set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>3</mn><mo>,</mo><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">d=3, \alpha=2</annotation></semantics></math>
+for an ordinary gas
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">3/2</annotation></semantics></math>),
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>3</mn><mo>,</mo><mi>α</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">d=3, \alpha=1</annotation></semantics></math>
+for relativistic light
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>).
+</figcaption>
+</figure>
+<script src="why-the-three-halves-in-gas-is-the-same-three-as-a-sphere.js?v=ac4c169f"></script>
 <p>Open a physics textbook and you meet two numbers that look unrelated.
 The volume of a sphere scales as
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>r</mi><mn>3</mn></msup><annotation encoding="application/x-tex">r^3</annotation></semantics></math>.
@@ -71,37 +102,6 @@ under a quadratic energy law
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\alpha = 2</annotation></semantics></math>),
 that ratio is
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>/</mi><mi>α</mi><mo>=</mo><mn>3</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">d / \alpha = 3 / 2</annotation></semantics></math>.</p>
-<figure id="radial-scale">
-<canvas width="640" height="295" aria-label="Interactive radial scaling diagram connecting spatial dimension d and energy exponent alpha">
-</canvas>
-<p>
-<label for="rs-dim">Spatial dimension
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
-(<span id="rs-dim-val">3</span>):</label>
-<input id="rs-dim" type="range" min="1" max="4" step="1" value="3">
-</p>
-<p>
-<label for="rs-alpha">Energy law exponent
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>
-in
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>∝</mo><msup><mi>r</mi><mi>α</mi></msup></mrow><annotation encoding="application/x-tex">E \propto r^\alpha</annotation></semantics></math>
-(<span id="rs-alpha-val">2.0</span>):</label>
-<input id="rs-alpha" type="range" min="1" max="3" step="0.5" value="2">
-</p>
-<figcaption>
-Accessible phase-space volume scales as
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>E</mi><mrow><mi>d</mi><mi>/</mi><mi>α</mi></mrow></msup><annotation encoding="application/x-tex">E^{d/\alpha}</annotation></semantics></math>.
-Set
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>3</mn><mo>,</mo><mi>α</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">d=3, \alpha=2</annotation></semantics></math>
-for an ordinary gas
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">3/2</annotation></semantics></math>),
-or
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>3</mn><mo>,</mo><mi>α</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">d=3, \alpha=1</annotation></semantics></math>
-for relativistic light
-(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>3</mn><annotation encoding="application/x-tex">3</annotation></semantics></math>).
-</figcaption>
-</figure>
-<script src="why-the-three-halves-in-gas-is-the-same-three-as-a-sphere.js?v=ac4c169f"></script>
 <p>Change either exponent and the physics changes on cue. For a photon
 gas, energy is linear in momentum
 (<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>p</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">E = pc</annotation></semantics></math>,

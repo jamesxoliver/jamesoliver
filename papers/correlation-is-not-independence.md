@@ -5,16 +5,6 @@ claim: Low historical correlation is no proof of diversification because two ass
 
 # Correlation Is Not Independence
 
-Open any portfolio textbook and diversification looks simple: find two assets whose historical correlation is close to zero, combine them and watch your risk shrink.
-
-That trick works only when the two assets are driven by genuinely separate causes. In real markets, two assets can wander independently during ninety-nine calm months while sitting on the exact same hidden fault line. A tech stock and a corporate bond look uncorrelated while credit is cheap. The afternoon liquidity dries up, margin calls hit both books at once and their correlation snaps straight to one.
-
-Write each asset's return as a mix of its own noise and a shared rare shock $S$:
-
-$$r_A = \epsilon_A + \beta S \qquad\qquad r_B = \epsilon_B + \beta S$$
-
-In calm periods $S = 0$, so $r_A$ and $r_B$ show zero measured correlation. The moment the shared shock fires, $S$ dominates both equations and the diversification you counted on vanishes on the exact day you need it.
-
 <figure id="corr-indep">
   <canvas width="640" height="300" aria-label="Interactive scatter plot of two assets in calm regime versus shared shock regime"></canvas>
   <p>
@@ -24,5 +14,15 @@ In calm periods $S = 0$, so $r_A$ and $r_B$ show zero measured correlation. The 
   <figcaption>At zero shock, the two assets look uncorrelated (r near 0). Dial up the shared causal shock and watch the cloud collapse onto a diagonal line.</figcaption>
 </figure>
 <script src="correlation-is-not-independence.js"></script>
+
+Open any portfolio textbook and diversification looks simple: find two assets whose historical correlation is close to zero, combine them and watch your risk shrink.
+
+That trick works only when the two assets are driven by genuinely separate causes. In real markets, two assets can wander independently during ninety-nine calm months while sitting on the exact same hidden fault line. A tech stock and a corporate bond look uncorrelated while credit is cheap. The afternoon liquidity dries up, margin calls hit both books at once and their correlation snaps straight to one.
+
+Write each asset's return as a mix of its own noise and a shared rare shock $S$:
+
+$$r_A = \epsilon_A + \beta S \qquad\qquad r_B = \epsilon_B + \beta S$$
+
+In calm periods $S = 0$, so $r_A$ and $r_B$ show zero measured correlation. The moment the shared shock fires, $S$ dominates both equations and the diversification you counted on vanishes on the exact day you need it.
 
 Historical correlation measures how two series moved in the weather you already saw. Real independence is a causal statement about whether the same storm can hit both roofs at once.

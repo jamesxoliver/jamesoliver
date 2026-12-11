@@ -30,6 +30,31 @@ figure p { margin: 0.45rem 0; }
 off as the inverse square of distance because any conserved flow
 spreading evenly in three dimensions crosses a sphere whose area grows
 as the square of its radius.</em></p>
+<figure id="invsq-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A conserved cone of rays spreading across expanding shells in three dimensions or two dimensions">
+</canvas>
+<p>
+<label for="invsq-dim">Space</label>
+<select id="invsq-dim" style="vertical-align:middle"><option value="3" selected>3D
+open space (1/r²)</option><option value="2">2D flat surface
+(1/r)</option></select>
+</p>
+<p>
+<label for="invsq-r">Distance r</label>
+<input id="invsq-r" type="range" min="1" max="5" step="0.1" value="2" style="vertical-align:middle">
+</p>
+<p>
+<output for="invsq-dim invsq-r" aria-live="off">
+</output>
+</p>
+<figcaption>
+The same fixed bundle of rays leaves the source on the left. At distance
+r in three dimensions the bundle spreads over r² unit patches, cutting
+intensity to 1/r². Switch to a two-dimensional surface and the bundle
+spreads over r segments, cutting intensity to 1/r.
+</figcaption>
+</figure>
+<script src="why-so-many-laws-are-inverse-square.js?v=b2867501"></script>
 <p>Step twice as far from a campfire and the heat on your face drops to
 a quarter. Step twice as far from a speaker in an open field and the
 sound intensity drops to a quarter. Double the distance between two
@@ -115,31 +140,6 @@ cone at far enough range. Light in fog falls faster than
 because droplets absorb and scatter energy out of the beam. The strong
 nuclear force falls exponentially because its carrier particles have
 mass and decay over short distances.</p>
-<figure id="invsq-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A conserved cone of rays spreading across expanding shells in three dimensions or two dimensions">
-</canvas>
-<p>
-<label for="invsq-dim">Space</label>
-<select id="invsq-dim" style="vertical-align:middle"><option value="3" selected>3D
-open space (1/r²)</option><option value="2">2D flat surface
-(1/r)</option></select>
-</p>
-<p>
-<label for="invsq-r">Distance r</label>
-<input id="invsq-r" type="range" min="1" max="5" step="0.1" value="2" style="vertical-align:middle">
-</p>
-<p>
-<output for="invsq-dim invsq-r" aria-live="off">
-</output>
-</p>
-<figcaption>
-The same fixed bundle of rays leaves the source on the left. At distance
-r in three dimensions the bundle spreads over r² unit patches, cutting
-intensity to 1/r². Switch to a two-dimensional surface and the bundle
-spreads over r segments, cutting intensity to 1/r.
-</figcaption>
-</figure>
-<script src="why-so-many-laws-are-inverse-square.js?v=b2867501"></script>
 <p>The theorem assumes flat Euclidean space, an isotropic point source
 and a conserved quantity. Near a large extended source such as a glowing
 wall or an infinite wire, the geometry is planar or cylindrical until

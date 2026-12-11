@@ -29,6 +29,27 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Any consistent rulebook strong enough to talk about
 its own statements can be forced into a diagonal contradiction, proving
 it can never decide every truth about itself.</em></p>
+<figure id="diag-figure">
+<canvas style="width:100%;aspect-ratio:1.95/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Interactive six by six diagonalization grid showing why a rebel row that flips every diagonal cell can never match any row in the table">
+</canvas>
+<p>
+<button type="button" id="diag-rand">
+Randomize table
+</button>
+</p>
+<p>
+<output aria-live="off">
+</output>
+</p>
+<figcaption>
+A table of six programs tested on six inputs (H = halts, L = loops).
+Click any cell to flip it. The rebel program D along the bottom flips
+every highlighted diagonal cell (Pᵢ on its own code). No matter how you
+edit the table, D differs from every row Pᵢ in column i and can never
+appear in the list.
+</figcaption>
+</figure>
+<script src="why-no-consistent-rulebook-can-prove-everything.js?v=3692d90c"></script>
 <p>At the start of the twentieth century, mathematicians tried to write
 down one complete rulebook for all of mathematics: a finite list of
 axioms and deduction rules that would never prove a falsehood and would
@@ -145,27 +166,6 @@ for
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mi>′</mi></mrow><annotation encoding="application/x-tex">F&#39;</annotation></semantics></math>.
 You can climb out of any single trap by stepping to a larger system,
 while the diagonal trap reappears at every higher rung.</p>
-<figure id="diag-figure">
-<canvas style="width:100%;aspect-ratio:1.95/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Interactive six by six diagonalization grid showing why a rebel row that flips every diagonal cell can never match any row in the table">
-</canvas>
-<p>
-<button type="button" id="diag-rand">
-Randomize table
-</button>
-</p>
-<p>
-<output aria-live="off">
-</output>
-</p>
-<figcaption>
-A table of six programs tested on six inputs (H = halts, L = loops).
-Click any cell to flip it. The rebel program D along the bottom flips
-every highlighted diagonal cell (Pᵢ on its own code). No matter how you
-edit the table, D differs from every row Pᵢ in column i and can never
-appear in the list.
-</figcaption>
-</figure>
-<script src="why-no-consistent-rulebook-can-prove-everything.js?v=3692d90c"></script>
 <p>The theorems apply only to formal systems strong enough to express
 arithmetic (or universal computation). Smaller systems can be both
 consistent and complete: Euclidean geometry (as formalized by Tarski)

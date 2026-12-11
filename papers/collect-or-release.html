@@ -29,6 +29,34 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>We either collect energy already in motion or
 release energy held in a store and what separates the two is whether the
 source refills faster than we draw on it.</em></p>
+<figure id="store-figure">
+<canvas style="width:100%;aspect-ratio:3/2;box-sizing:border-box;border:1px solid currentColor" aria-label="The energy held in a store over time as it is refilled and drawn on">
+</canvas>
+<p>
+<label for="store-e">Store</label>
+<input id="store-e" type="range" min="0" max="100" step="5" value="60" style="vertical-align:middle">
+</p>
+<p>
+<label for="store-r">Refill</label>
+<input id="store-r" type="range" min="0" max="10" step="0.5" value="3" style="vertical-align:middle">
+</p>
+<p>
+<label for="store-p">Draw</label>
+<input id="store-p" type="range" min="0" max="12" step="0.5" value="6" style="vertical-align:middle">
+</p>
+<p>
+<output for="store-e store-r store-p" aria-live="off">
+</output>
+</p>
+<figcaption>
+The energy in the store across forty-eight hours, stepped forward minute
+by minute. Set the store to nothing and the source can only be
+collected. Set the refill to nothing and it can only be released. The
+time until the store is empty is counted from the steps and shown beside
+the theorem’s value.
+</figcaption>
+</figure>
+<script src="collect-or-release.js?v=fa06b85c"></script>
 <p>A mill on a stream turns when the stream runs. A mill below a pond
 turns when the miller opens the gate. The first collects energy already
 in motion and the second releases energy held in a store. The question
@@ -107,33 +135,5 @@ wrong for a given source is the measure of its store and of its
 refilling.</p>
 <p>The stream sets the first mill’s hours and the miller sets the
 second’s until the pond runs low.</p>
-<figure id="store-figure">
-<canvas style="width:100%;aspect-ratio:3/2;box-sizing:border-box;border:1px solid currentColor" aria-label="The energy held in a store over time as it is refilled and drawn on">
-</canvas>
-<p>
-<label for="store-e">Store</label>
-<input id="store-e" type="range" min="0" max="100" step="5" value="60" style="vertical-align:middle">
-</p>
-<p>
-<label for="store-r">Refill</label>
-<input id="store-r" type="range" min="0" max="10" step="0.5" value="3" style="vertical-align:middle">
-</p>
-<p>
-<label for="store-p">Draw</label>
-<input id="store-p" type="range" min="0" max="12" step="0.5" value="6" style="vertical-align:middle">
-</p>
-<p>
-<output for="store-e store-r store-p" aria-live="off">
-</output>
-</p>
-<figcaption>
-The energy in the store across forty-eight hours, stepped forward minute
-by minute. Set the store to nothing and the source can only be
-collected. Set the refill to nothing and it can only be released. The
-time until the store is empty is counted from the steps and shown beside
-the theorem’s value.
-</figcaption>
-</figure>
-<script src="collect-or-release.js?v=fa06b85c"></script>
 </body>
 </html>

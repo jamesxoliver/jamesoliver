@@ -30,6 +30,21 @@ figure p { margin: 0.45rem 0; }
 denominator, so changing the reference group can flip a true statistic
 and the sample size needed to stabilize measures mechanism
 strength.</em></p>
+<figure id="denom-truth">
+<canvas width="640" height="305" aria-label="Interactive Simpson&#39;s paradox demonstration showing pooled versus split denominators">
+</canvas>
+<p>
+<label for="dt-mix">Share of severe patients assigned to Treatment A
+(<span id="dt-mix-val">85%</span>):</label>
+<input id="dt-mix" type="range" min="15" max="90" step="5" value="85">
+</p>
+<figcaption>
+Treatment A beats B in mild cases (90% vs 85%) and in severe cases (50%
+vs 40%). Slide the case mix and watch the pooled average flip in favor
+of B even though A wins inside every subgroup.
+</figcaption>
+</figure>
+<script src="every-truth-is-a-count-inside-a-denominator.js?v=e0bd292f"></script>
 <p>Suppose Treatment A beats Treatment B for mild cases and Treatment A
 also beats Treatment B for severe cases. Which treatment has the higher
 overall success rate?</p>
@@ -48,21 +63,6 @@ included in
 and the fraction can move or even flip sign. Unbounded claims like “X
 works” or “Y is rising” are unfinished fractions missing their bottom
 half.</p>
-<figure id="denom-truth">
-<canvas width="640" height="305" aria-label="Interactive Simpson&#39;s paradox demonstration showing pooled versus split denominators">
-</canvas>
-<p>
-<label for="dt-mix">Share of severe patients assigned to Treatment A
-(<span id="dt-mix-val">85%</span>):</label>
-<input id="dt-mix" type="range" min="15" max="90" step="5" value="85">
-</p>
-<figcaption>
-Treatment A beats B in mild cases (90% vs 85%) and in severe cases (50%
-vs 40%). Slide the case mix and watch the pooled average flip in favor
-of B even though A wins inside every subgroup.
-</figcaption>
-</figure>
-<script src="every-truth-is-a-count-inside-a-denominator.js?v=e0bd292f"></script>
 <p>The denominator also tells you how strong a mechanism is. Drop a
 stone once and it falls. A deterministic law settles in
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n = 1</annotation></semantics></math>

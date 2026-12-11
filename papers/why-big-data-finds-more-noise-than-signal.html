@@ -29,6 +29,29 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>In a large dataset the number of possible pairs
 grows as the square of the variables, so scanning for patterns without a
 mechanism produces far more false discoveries than real ones.</em></p>
+<figure id="noise-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="True discoveries versus false positives as the number of measured variables grows">
+</canvas>
+<p>
+<label for="noise-v">Measured variables (v)</label>
+<input id="noise-v" type="range" min="10" max="200" step="5" value="80" style="vertical-align:middle">
+</p>
+<p>
+<label for="noise-alpha">Significance cutoff (α)</label>
+<input id="noise-alpha" type="range" min="1" max="10" step="1" value="5" style="vertical-align:middle">
+</p>
+<p>
+<output for="noise-v noise-alpha" aria-live="off">
+</output>
+</p>
+<figcaption>
+Assuming 15 real causal links exist in the system (detected at 80%
+power). As you measure more variables, possible pairs grow as v(v − 1)/2
+and false positives swamp the true hits unless you tighten the cutoff or
+test a pre-specified mechanism.
+</figcaption>
+</figure>
+<script src="why-big-data-finds-more-noise-than-signal.js?v=7dace6cc"></script>
 <p>Open a spreadsheet and fill one hundred columns with pure coin flips.
 Give them names like rainfall in Boise, avocado imports, sleep hours and
 coffee prices. Now test every pair of columns for a correlation using
@@ -69,29 +92,6 @@ variables that correlation stops pointing to cause. You see more
 firefighters at bigger fires and more drownings on days when ice cream
 sells well. Adding more columns to the spreadsheet never fixes that
 problem. It multiplies it.</p>
-<figure id="noise-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="True discoveries versus false positives as the number of measured variables grows">
-</canvas>
-<p>
-<label for="noise-v">Measured variables (v)</label>
-<input id="noise-v" type="range" min="10" max="200" step="5" value="80" style="vertical-align:middle">
-</p>
-<p>
-<label for="noise-alpha">Significance cutoff (α)</label>
-<input id="noise-alpha" type="range" min="1" max="10" step="1" value="5" style="vertical-align:middle">
-</p>
-<p>
-<output for="noise-v noise-alpha" aria-live="off">
-</output>
-</p>
-<figcaption>
-Assuming 15 real causal links exist in the system (detected at 80%
-power). As you measure more variables, possible pairs grow as v(v − 1)/2
-and false positives swamp the true hits unless you tighten the cutoff or
-test a pre-specified mechanism.
-</figcaption>
-</figure>
-<script src="why-big-data-finds-more-noise-than-signal.js?v=7dace6cc"></script>
 <p>The fix is not to throw away data. The fix is to know the difference
 between exploring a dataset and testing a claim. Fishing through ten
 thousand pairs is fine for generating a hunch, as long as you treat the

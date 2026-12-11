@@ -5,14 +5,6 @@ claim: Cutting a fixed mass of food into smaller particles multiplies its surfac
 
 # The Particle Size Principle
 
-A sugar cube and the same weight of powdered sugar contain the same molecules. Drop both into water and the powder vanishes while the cube sits on the bottom. Digestion follows the same rule. Digestive enzymes can only break bonds on surfaces they can touch, while molecules locked inside an intact particle wait their turn. The question is what happens to metabolism when industrial milling shrinks food particles far below what teeth can produce.
-
-The geometry is simple. For a sphere of radius $r$, surface area is $4\pi r^2$ and volume is $\tfrac{4}{3}\pi r^3$, so the ratio of surface area to volume is
-
-$$\frac{A}{V} = \frac{3}{r}$$
-
-For a cube of side $L$ the ratio is $6/L$, with the same inverse scaling. Divide each dimension by $n$ at constant mass and you multiply the exposed surface by $n$. Grind a whole almond or grain down to fine flour and you multiply the enzyme contact area by roughly a hundred.
-
 <figure id="particle-figure">
 <canvas style="width:100%;aspect-ratio:2.2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="One fixed mass of food divided into smaller particles while exposed surface area multiplies"></canvas>
 <p><label for="particle-n">Divisions per side</label> <input id="particle-n" type="range" min="1" max="16" step="1" value="1" style="vertical-align:middle"></p>
@@ -20,6 +12,14 @@ For a cube of side $L$ the ratio is $6/L$, with the same inverse scaling. Divide
 <figcaption>One fixed mass of food divided along each axis into smaller pieces. Total mass stays constant at 1× while total exposed surface area grows in direct proportion to the number of divisions.</figcaption>
 </figure>
 <script src="particle-size-principle.js"></script>
+
+A sugar cube and the same weight of powdered sugar contain the same molecules. Drop both into water and the powder vanishes while the cube sits on the bottom. Digestion follows the same rule. Digestive enzymes can only break bonds on surfaces they can touch, while molecules locked inside an intact particle wait their turn. The question is what happens to metabolism when industrial milling shrinks food particles far below what teeth can produce.
+
+The geometry is simple. For a sphere of radius $r$, surface area is $4\pi r^2$ and volume is $\tfrac{4}{3}\pi r^3$, so the ratio of surface area to volume is
+
+$$\frac{A}{V} = \frac{3}{r}$$
+
+For a cube of side $L$ the ratio is $6/L$, with the same inverse scaling. Divide each dimension by $n$ at constant mass and you multiply the exposed surface by $n$. Grind a whole almond or grain down to fine flour and you multiply the enzyme contact area by roughly a hundred.
 
 For most of human history, teeth set the floor on particle size. Even thorough chewing rarely breaks fibrous plant tissue below roughly one millimeter, or 1,000 microns. Stone grinding pushed that floor down into the hundreds of microns. Steel roller mills reached tens of microns while modern industrial processing routinely produces particles below 50 microns.
 

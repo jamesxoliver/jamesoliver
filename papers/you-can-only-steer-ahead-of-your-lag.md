@@ -5,18 +5,6 @@ claim: Any feedback loop with round-trip delay chases the past until its predict
 
 # You Can Only Steer Ahead of Your Lag
 
-Try catching a fly ball by sprinting toward where the ball is right now. You will run in a curve and miss every time. By the time your eyes register the ball, your brain computes a path and your legs move your body, the ball is somewhere else.
-
-Every control system faces this same delay. A thermostat takes minutes to heat a room. A ship rudder takes seconds to swing a hull. A central bank changes interest rates and waits quarters to see the effect on inflation. Call that total round-trip delay from sensing to action $\tau$.
-
-If a system responds only to its latest measurement, it is always steering toward a ghost from $\tau$ seconds ago. When the target moves slowly compared to $\tau$, that delay barely shows. Once the target changes faster than the loop can close, pure reaction breaks down. You overshoot where the target was, correct too late in the opposite direction and end up oscillating around the goal.
-
-To actually steer a moving system, your model has to project ahead by a prediction lead $\Delta t$ that beats your own delay:
-
-$$\Delta t > \tau$$
-
-That single inequality is the line between reacting to history and steering the future. Below it, you are chasing effects that have already happened. Above it, you act inside the window before the outcome locks in.
-
 <figure id="lag-control">
   <canvas width="640" height="300" aria-label="Interactive control simulation comparing loop lag against prediction lead"></canvas>
   <p>
@@ -30,6 +18,18 @@ That single inequality is the line between reacting to history and steering the 
   <figcaption>The dark dot is the live target. The hollow ring is the delayed ghost your sensor sees. Raise prediction lead past loop lag to watch the tracker snap onto the path.</figcaption>
 </figure>
 <script src="you-can-only-steer-ahead-of-your-lag.js"></script>
+
+Try catching a fly ball by sprinting toward where the ball is right now. You will run in a curve and miss every time. By the time your eyes register the ball, your brain computes a path and your legs move your body, the ball is somewhere else.
+
+Every control system faces this same delay. A thermostat takes minutes to heat a room. A ship rudder takes seconds to swing a hull. A central bank changes interest rates and waits quarters to see the effect on inflation. Call that total round-trip delay from sensing to action $\tau$.
+
+If a system responds only to its latest measurement, it is always steering toward a ghost from $\tau$ seconds ago. When the target moves slowly compared to $\tau$, that delay barely shows. Once the target changes faster than the loop can close, pure reaction breaks down. You overshoot where the target was, correct too late in the opposite direction and end up oscillating around the goal.
+
+To actually steer a moving system, your model has to project ahead by a prediction lead $\Delta t$ that beats your own delay:
+
+$$\Delta t > \tau$$
+
+That single inequality is the line between reacting to history and steering the future. Below it, you are chasing effects that have already happened. Above it, you act inside the window before the outcome locks in.
 
 Good prediction has a limit too. Push $\Delta t$ far past $\tau$ and small measurement errors get amplified when you extrapolate too far forward, causing you to overshoot in the other direction. The sweet spot sits right around matching your own lag.
 

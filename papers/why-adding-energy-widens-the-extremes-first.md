@@ -5,14 +5,6 @@ claim: Adding energy to a system widens its variance and explodes the probabilit
 
 # Why Adding Energy Widens the Extremes First
 
-When people hear that average global temperature rose by one or two degrees, they picture a mild afternoon getting slightly warmer. That misses how distributions behave when you pump energy into a physical system.
-
-Bridges, levees, power grids and crop belts are designed for a historical band of variation, usually two or three standard deviations around the old mean. Engineers call that assumption stationarity: the idea that next century's extremes will stay inside last century's envelope.
-
-Now nudge both the mean $\mu$ and the spread $\sigma$ upward. In a bell curve, the probability of crossing a fixed design threshold $X$ sits in the thin exponential tail. Even a small widening of $\sigma$ multiplies the area past $X$ by ten or fifty times:
-
-$$P(x > X) = \frac{1}{2}\operatorname{erfc}\!\left(\frac{X - \mu}{\sigma\sqrt{2}}\right)$$
-
 <figure id="envelope-fig">
   <canvas width="640" height="300" aria-label="Interactive normal distribution showing tail exceedance exploding as mean and variance expand"></canvas>
   <p>
@@ -26,6 +18,14 @@ $$P(x > X) = \frac{1}{2}\operatorname{erfc}\!\left(\frac{X - \mu}{\sigma\sqrt{2}
   <figcaption>The dashed curve is the historical baseline with a 1-in-100-year design threshold at $2.33\sigma_0$. Nudge the mean and spread slightly and watch how fast the red extreme-event tail multiplies.</figcaption>
 </figure>
 <script src="why-adding-energy-widens-the-extremes-first.js"></script>
+
+When people hear that average global temperature rose by one or two degrees, they picture a mild afternoon getting slightly warmer. That misses how distributions behave when you pump energy into a physical system.
+
+Bridges, levees, power grids and crop belts are designed for a historical band of variation, usually two or three standard deviations around the old mean. Engineers call that assumption stationarity: the idea that next century's extremes will stay inside last century's envelope.
+
+Now nudge both the mean $\mu$ and the spread $\sigma$ upward. In a bell curve, the probability of crossing a fixed design threshold $X$ sits in the thin exponential tail. Even a small widening of $\sigma$ multiplies the area past $X$ by ten or fifty times:
+
+$$P(x > X) = \frac{1}{2}\operatorname{erfc}\!\left(\frac{X - \mu}{\sigma\sqrt{2}}\right)$$
 
 The average barely moves while the tails explode. A once-in-a-century flood or heatwave turns into a once-in-five-years event. Infrastructure fails at the edges, never at the mean.
 

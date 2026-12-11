@@ -5,14 +5,6 @@ claim: Physical laws do not fail at fixed absolute sizes. They tile reality acro
 
 # Why Physical Laws Tile Instead of Nest
 
-People often picture physics as Russian nesting dolls: Newtonian mechanics is a rough outer shell, relativity sits underneath it and quantum mechanics sits underneath that. That picture misses how physical laws actually meet.
-
-No law in physics stops working at an absolute size or speed. An electron moving slowly across a room obeys classical electromagnetism cleanly. A giant superconducting ring a meter wide obeys quantum phase quantization cleanly. What tells you which law governs a system is never a raw measurement in meters or seconds. It is a dimensionless ratio crossing one:
-
-$$\frac{v}{c} \sim 1 \qquad\qquad \text{Re} = \frac{\rho v L}{\mu} \sim 1 \qquad\qquad \frac{S}{\hbar} \sim 1$$
-
-When $v / c \ll 1$, Newtonian mechanics is the exact invariant of that corner of parameter space. When $v / c$ climbs toward one, Lorentz symmetry takes over. When the Reynolds number is tiny, fluid motion is smooth and reversible. When it climbs into the thousands, turbulence takes over.
-
 <figure id="laws-tile">
   <canvas width="640" height="300" aria-label="Interactive phase diagram tiled by dimensionless ratios v/c and action/hbar"></canvas>
   <p>
@@ -26,6 +18,14 @@ When $v / c \ll 1$, Newtonian mechanics is the exact invariant of that corner of
   <figcaption>Move the two dimensionless ratios across the grid to see which regime owns the physics. The borders sit where ratios approach 1, never at a fixed meter or gram.</figcaption>
 </figure>
 <script src="why-physical-laws-tile-instead-of-nest.js"></script>
+
+People often picture physics as Russian nesting dolls: Newtonian mechanics is a rough outer shell, relativity sits underneath it and quantum mechanics sits underneath that. That picture misses how physical laws actually meet.
+
+No law in physics stops working at an absolute size or speed. An electron moving slowly across a room obeys classical electromagnetism cleanly. A giant superconducting ring a meter wide obeys quantum phase quantization cleanly. What tells you which law governs a system is never a raw measurement in meters or seconds. It is a dimensionless ratio crossing one:
+
+$$\frac{v}{c} \sim 1 \qquad\qquad \text{Re} = \frac{\rho v L}{\mu} \sim 1 \qquad\qquad \frac{S}{\hbar} \sim 1$$
+
+When $v / c \ll 1$, Newtonian mechanics is the exact invariant of that corner of parameter space. When $v / c$ climbs toward one, Lorentz symmetry takes over. When the Reynolds number is tiny, fluid motion is smooth and reversible. When it climbs into the thousands, turbulence takes over.
 
 Because the seams between tiles are singular limits, new phenomena are born right on the borders. Turbulence lives at high Reynolds number, never in the smooth equations of a single molecule. Phase transitions live at the seam where thermal energy matches binding energy.
 

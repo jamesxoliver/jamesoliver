@@ -5,6 +5,14 @@ claim: Any consistent rulebook strong enough to talk about its own statements ca
 
 # Why No Consistent Rulebook Can Prove Everything
 
+<figure id="diag-figure">
+<canvas style="width:100%;aspect-ratio:1.95/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Interactive six by six diagonalization grid showing why a rebel row that flips every diagonal cell can never match any row in the table"></canvas>
+<p><button type="button" id="diag-rand">Randomize table</button></p>
+<p><output aria-live="off"></output></p>
+<figcaption>A table of six programs tested on six inputs (H = halts, L = loops). Click any cell to flip it. The rebel program D along the bottom flips every highlighted diagonal cell (Pᵢ on its own code). No matter how you edit the table, D differs from every row Pᵢ in column i and can never appear in the list.</figcaption>
+</figure>
+<script src="why-no-consistent-rulebook-can-prove-everything.js"></script>
+
 At the start of the twentieth century, mathematicians tried to write down one complete rulebook for all of mathematics: a finite list of axioms and deduction rules that would never prove a falsehood and would eventually prove every true statement. In 1931 Kurt Gödel proved that project is impossible. Five years later Alan Turing proved the same barrier for computers: no program can inspect every other program and always tell you whether it finishes or loops forever. The question is why both limits are forced by logic itself rather than by a lack of cleverness.
 
 The answer is a single trick called diagonalization. Whenever a list of rules or programs is rich enough to describe items on its own list, you can build a new item that inspects its own row and does the exact opposite. That rebel item cannot sit anywhere on the list without contradicting itself.
@@ -24,14 +32,6 @@ The proof uses the same self-reference. Gödel showed how to encode formulas and
 **Corollary 1.** *Adding the missing statement as a new axiom never finishes the rulebook.*
 
 If you append $G$ to $F$ to make a stronger rulebook $F'$, the same construction builds a new unprovable true sentence $G'$ for $F'$. You can climb out of any single trap by stepping to a larger system, while the diagonal trap reappears at every higher rung.
-
-<figure id="diag-figure">
-<canvas style="width:100%;aspect-ratio:1.95/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Interactive six by six diagonalization grid showing why a rebel row that flips every diagonal cell can never match any row in the table"></canvas>
-<p><button type="button" id="diag-rand">Randomize table</button></p>
-<p><output aria-live="off"></output></p>
-<figcaption>A table of six programs tested on six inputs (H = halts, L = loops). Click any cell to flip it. The rebel program D along the bottom flips every highlighted diagonal cell (Pᵢ on its own code). No matter how you edit the table, D differs from every row Pᵢ in column i and can never appear in the list.</figcaption>
-</figure>
-<script src="why-no-consistent-rulebook-can-prove-everything.js"></script>
 
 The theorems apply only to formal systems strong enough to express arithmetic (or universal computation). Smaller systems can be both consistent and complete: Euclidean geometry (as formalized by Tarski) and arithmetic with addition alone (Presburger arithmetic) are both decidable. The theorems also say nothing about black holes, quantum physics or everyday human opinion. They are strict results about self-referential formal languages. They would fail only if a consistent axiomatic system capable of multiplication and addition produced a valid proof of its own Gödel sentence.
 

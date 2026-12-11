@@ -30,6 +30,30 @@ figure p { margin: 0.45rem 0; }
 rather than peak firepower, so a cheaper force can outlast a superpower
 whenever its cost per effect is lower by more than the budget
 gap.</em></p>
+<figure id="burn-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="War chest depletion over time comparing a high-budget superpower against a low-cost asymmetric force">
+</canvas>
+<p>
+<label for="burn-budget">Budget advantage (Superpower : Small)</label>
+<input id="burn-budget" type="range" min="10" max="100" step="5" value="50" style="vertical-align:middle">
+</p>
+<p>
+<label for="burn-cost">Cost-per-effect ratio (Superpower :
+Small)</label>
+<input id="burn-cost" type="range" min="5" max="150" step="5" value="80" style="vertical-align:middle">
+</p>
+<p>
+<output for="burn-budget burn-cost" aria-live="off">
+</output>
+</p>
+<figcaption>
+Remaining war-chest endurance (as a share of each side’s willingness to
+pay) over time. Even with a 50:1 budget advantage, a superpower exhausts
+its budget first whenever its cost per effect exceeds 50× the
+adversary’s.
+</figcaption>
+</figure>
+<script src="why-wars-are-won-by-burn-rate.js?v=2d44ebee"></script>
 <p>When people compare two armies on paper, they add up aircraft
 carriers, defense budgets and missile inventories. By those numbers, the
 richest country should win every war in a month. History refuses to
@@ -70,30 +94,6 @@ overseas has a shallow ceiling on how much blood and money voters will
 spend before demanding an exit. A local force fighting on its own soil
 treats survival as non-negotiable, stretching its effective willingness
 to pay far beyond its raw economy.</p>
-<figure id="burn-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="War chest depletion over time comparing a high-budget superpower against a low-cost asymmetric force">
-</canvas>
-<p>
-<label for="burn-budget">Budget advantage (Superpower : Small)</label>
-<input id="burn-budget" type="range" min="10" max="100" step="5" value="50" style="vertical-align:middle">
-</p>
-<p>
-<label for="burn-cost">Cost-per-effect ratio (Superpower :
-Small)</label>
-<input id="burn-cost" type="range" min="5" max="150" step="5" value="80" style="vertical-align:middle">
-</p>
-<p>
-<output for="burn-budget burn-cost" aria-live="off">
-</output>
-</p>
-<figcaption>
-Remaining war-chest endurance (as a share of each side’s willingness to
-pay) over time. Even with a 50:1 budget advantage, a superpower exhausts
-its budget first whenever its cost per effect exceeds 50× the
-adversary’s.
-</figcaption>
-</figure>
-<script src="why-wars-are-won-by-burn-rate.js?v=2d44ebee"></script>
 <p>Peak firepower still wins short, decisive wars where one side
 collapses before burn rate matters. The moment a conflict drags into
 years, the scoreboard flips from who hits hardest to who spends least

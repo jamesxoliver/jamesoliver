@@ -29,6 +29,25 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Even in a fully deterministic system, chaos doubles
 small measurement errors until the prediction horizon grows only as the
 logarithm of your precision.</em></p>
+<figure id="chaos-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Two identical deterministic chaotic trajectories starting a tiny distance apart and diverging after a logarithmic prediction horizon">
+</canvas>
+<p>
+<label for="chaos-prec">Initial precision (decimal digits)</label>
+<input id="chaos-prec" type="range" min="1" max="8" step="1" value="3" style="vertical-align:middle">
+</p>
+<p>
+<output for="chaos-prec" aria-live="off">
+</output>
+</p>
+<figcaption>
+Two runs of the exact same deterministic rule x(t+1) = 3.95 x(t)(1 −
+x(t)), differing only in the chosen decimal place at t = 0. Each extra
+digit of precision improves your sensor tenfold, yet buys only about
+four extra steps before the two paths snap apart.
+</figcaption>
+</figure>
+<script src="deterministic-does-not-mean-predictable.js?v=7ef8f7d7"></script>
 <p>In 1814 Pierre-Simon Laplace imagined a vast intellect who knew the
 exact position and speed of every atom in the universe. Given Newton’s
 laws, Laplace argued, nothing would be uncertain to that mind. The
@@ -72,25 +91,6 @@ a day or two. Make your sensors a thousand times more accurate and you
 add three of those steps. To predict the weather a year out, you would
 need to know the motion of every air molecule down to scales where
 quantum uncertainty stops you from measuring it anyway.</p>
-<figure id="chaos-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Two identical deterministic chaotic trajectories starting a tiny distance apart and diverging after a logarithmic prediction horizon">
-</canvas>
-<p>
-<label for="chaos-prec">Initial precision (decimal digits)</label>
-<input id="chaos-prec" type="range" min="1" max="8" step="1" value="3" style="vertical-align:middle">
-</p>
-<p>
-<output for="chaos-prec" aria-live="off">
-</output>
-</p>
-<figcaption>
-Two runs of the exact same deterministic rule x(t+1) = 3.95 x(t)(1 −
-x(t)), differing only in the chosen decimal place at t = 0. Each extra
-digit of precision improves your sensor tenfold, yet buys only about
-four extra steps before the two paths snap apart.
-</figcaption>
-</figure>
-<script src="deterministic-does-not-mean-predictable.js?v=7ef8f7d7"></script>
 <p>People often get tangled up in the free-will debate because they
 treat “deterministic” and “predictable” as the same word. They are not.
 A system can obey strict physical laws at the bottom and still be

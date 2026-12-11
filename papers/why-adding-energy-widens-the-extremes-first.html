@@ -29,28 +29,6 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Adding energy to a system widens its variance and
 explodes the probability of extreme tail events long before the average
 looks alarming.</em></p>
-<p>When people hear that average global temperature rose by one or two
-degrees, they picture a mild afternoon getting slightly warmer. That
-misses how distributions behave when you pump energy into a physical
-system.</p>
-<p>Bridges, levees, power grids and crop belts are designed for a
-historical band of variation, usually two or three standard deviations
-around the old mean. Engineers call that assumption stationarity: the
-idea that next century’s extremes will stay inside last century’s
-envelope.</p>
-<p>Now nudge both the mean
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>
-and the spread
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
-upward. In a bell curve, the probability of crossing a fixed design
-threshold
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
-sits in the thin exponential tail. Even a small widening of
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
-multiplies the area past
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
-by ten or fifty times:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>&gt;</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>erfc</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>X</mi><mo>−</mo><mi>μ</mi></mrow><mrow><mi>σ</mi><msqrt><mn>2</mn></msqrt></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(x &gt; X) = \frac{1}{2}\operatorname{erfc}\!\left(\frac{X - \mu}{\sigma\sqrt{2}}\right)</annotation></semantics></math></p>
 <figure id="envelope-fig">
 <canvas width="640" height="300" aria-label="Interactive normal distribution showing tail exceedance exploding as mean and variance expand">
 </canvas>
@@ -76,6 +54,28 @@ extreme-event tail multiplies.
 </figcaption>
 </figure>
 <script src="why-adding-energy-widens-the-extremes-first.js?v=94b353b5"></script>
+<p>When people hear that average global temperature rose by one or two
+degrees, they picture a mild afternoon getting slightly warmer. That
+misses how distributions behave when you pump energy into a physical
+system.</p>
+<p>Bridges, levees, power grids and crop belts are designed for a
+historical band of variation, usually two or three standard deviations
+around the old mean. Engineers call that assumption stationarity: the
+idea that next century’s extremes will stay inside last century’s
+envelope.</p>
+<p>Now nudge both the mean
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>
+and the spread
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
+upward. In a bell curve, the probability of crossing a fixed design
+threshold
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+sits in the thin exponential tail. Even a small widening of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
+multiplies the area past
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+by ten or fifty times:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>&gt;</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>erfc</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>X</mi><mo>−</mo><mi>μ</mi></mrow><mrow><mi>σ</mi><msqrt><mn>2</mn></msqrt></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(x &gt; X) = \frac{1}{2}\operatorname{erfc}\!\left(\frac{X - \mu}{\sigma\sqrt{2}}\right)</annotation></semantics></math></p>
 <p>The average barely moves while the tails explode. A once-in-a-century
 flood or heatwave turns into a once-in-five-years event. Infrastructure
 fails at the edges, never at the mean.</p>

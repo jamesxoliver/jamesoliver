@@ -29,6 +29,28 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>When your downside is capped and survivable while
 your upside is many times larger, taking the shot beats playing it safe
 even when failure is the most likely outcome.</em></p>
+<figure id="asym-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Breakeven curve showing how large upside multiples make low-probability bets positive expected value">
+</canvas>
+<p>
+<label for="asym-p">Chance of success p (%)</label>
+<input id="asym-p" type="range" min="1" max="50" step="1" value="10" style="vertical-align:middle">
+</p>
+<p>
+<label for="asym-mult">Upside multiple (R / C)</label>
+<input id="asym-mult" type="range" min="2" max="100" step="2" value="25" style="vertical-align:middle">
+</p>
+<p>
+<output for="asym-p asym-mult" aria-live="off">
+</output>
+</p>
+<figcaption>
+Left: the breakeven curve p* = 1 / (1 + R/C). Any point in the green
+zone above the curve has positive expected value even when failure is
+far more likely than success. Right: expected return per $1 risked.
+</figcaption>
+</figure>
+<script src="bounded-downside-open-upside.js?v=6b310823"></script>
 <p>Most people judge a risk by how likely it is to fail. Tell someone a
 project has an eighty percent chance of failing and they walk away. That
 instinct works fine when wins and losses are roughly the same size. It
@@ -72,28 +94,6 @@ a small capped premium
 to chop off a catastrophic loss
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>≫</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">L \gg C</annotation></semantics></math>
 obeys the same inequality in reverse.</p>
-<figure id="asym-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Breakeven curve showing how large upside multiples make low-probability bets positive expected value">
-</canvas>
-<p>
-<label for="asym-p">Chance of success p (%)</label>
-<input id="asym-p" type="range" min="1" max="50" step="1" value="10" style="vertical-align:middle">
-</p>
-<p>
-<label for="asym-mult">Upside multiple (R / C)</label>
-<input id="asym-mult" type="range" min="2" max="100" step="2" value="25" style="vertical-align:middle">
-</p>
-<p>
-<output for="asym-p asym-mult" aria-live="off">
-</output>
-</p>
-<figcaption>
-Left: the breakeven curve p* = 1 / (1 + R/C). Any point in the green
-zone above the curve has positive expected value even when failure is
-far more likely than success. Right: expected return per $1 risked.
-</figcaption>
-</figure>
-<script src="bounded-downside-open-upside.js?v=6b310823"></script>
 <p>The catch is the word <strong>survivable</strong>. Expected value
 only works if you stay in the game long enough to take multiple shots.
 Bet your entire net worth on a ten percent chance at a hundredfold

@@ -29,6 +29,30 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>An alarm tuned to a dangerous room keeps firing in
 a safe one and fleeing every time it rings stops the brain from ever
 learning the room changed.</em></p>
+<figure id="trauma-figure">
+<canvas style="width:100%;aspect-ratio:2.1/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Optimal alarm threshold and threat belief over twenty safe encounters under avoidance versus staying">
+</canvas>
+<p>
+<label for="trauma-cost">Cost of missing a threat</label>
+<input id="trauma-cost" type="range" min="1" max="50" step="1" value="20" style="vertical-align:middle">
+</p>
+<p>
+<label for="trauma-stay">Chance of staying through alarm</label>
+<input id="trauma-stay" type="range" min="0" max="100" step="5" value="25" style="vertical-align:middle">
+</p>
+<p>
+<output for="trauma-cost trauma-stay" aria-live="off">
+</output>
+</p>
+<figcaption>
+Left: the optimal alarm threshold drops as missing a threat grows more
+costly than a false alarm. Right: twenty encounters in a safe room.
+Fleeing every time the alarm rings (dashed) freezes the threat belief in
+place. Staying through the cue (solid) lets safe observations pull the
+belief down.
+</figcaption>
+</figure>
+<script src="trauma-is-an-outdated-calibration.js?v=369b145e"></script>
 <p>A smoke detector mounted over a stove goes off every time you sear a
 steak. Nothing is wrong with its circuit. Whoever set its threshold
 cared far more about missing a fire than about waving a towel at toast.
@@ -99,30 +123,6 @@ the alarm rings and seeing nothing bad follow delivers a likelihood
 ratio below one and pulls
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>
 down. Each safe stay lowers the next alarm a little further.</p>
-<figure id="trauma-figure">
-<canvas style="width:100%;aspect-ratio:2.1/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Optimal alarm threshold and threat belief over twenty safe encounters under avoidance versus staying">
-</canvas>
-<p>
-<label for="trauma-cost">Cost of missing a threat</label>
-<input id="trauma-cost" type="range" min="1" max="50" step="1" value="20" style="vertical-align:middle">
-</p>
-<p>
-<label for="trauma-stay">Chance of staying through alarm</label>
-<input id="trauma-stay" type="range" min="0" max="100" step="5" value="25" style="vertical-align:middle">
-</p>
-<p>
-<output for="trauma-cost trauma-stay" aria-live="off">
-</output>
-</p>
-<figcaption>
-Left: the optimal alarm threshold drops as missing a threat grows more
-costly than a false alarm. Right: twenty encounters in a safe room.
-Fleeing every time the alarm rings (dashed) freezes the threat belief in
-place. Staying through the cue (solid) lets safe observations pull the
-belief down.
-</figcaption>
-</figure>
-<script src="trauma-is-an-outdated-calibration.js?v=369b145e"></script>
 <p>The model covers learned threat responses: hypervigilance, phobias,
 relational withdrawal and triggered stress loops. It does not cover
 brain injury, genetic mood disorders or threats that are still present,

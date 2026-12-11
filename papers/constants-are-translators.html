@@ -29,6 +29,28 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Universal mathematical constants like pi, e and i
 are conversion factors translating between linear, circular, discrete
 and continuous descriptions.</em></p>
+<figure id="const-trans">
+<canvas width="640" height="295" aria-label="Interactive demonstration of pi, e and i as geometric translators">
+</canvas>
+<p>
+<label for="ct-steps">Approximation steps
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+(<span id="ct-steps-val">12</span>):</label>
+<input id="ct-steps" type="range" min="3" max="60" step="1" value="12">
+</p>
+<figcaption>
+Left: a polygon with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+straight edges converging to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math>
+as it wraps a circle. Right:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>n</mi></msup><annotation encoding="application/x-tex">(1 + 1/n)^n</annotation></semantics></math>
+converging to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
+as discrete steps merge into continuous compounding.
+</figcaption>
+</figure>
+<script src="constants-are-translators.js?v=4911c7b2"></script>
 <p>Students are handed
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>π</mi><mo>≈</mo><mn>3.14159</mn></mrow><annotation encoding="application/x-tex">\pi \approx 3.14159</annotation></semantics></math>,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>e</mi><mo>≈</mo><mn>2.71828</mn></mrow><annotation encoding="application/x-tex">e \approx 2.71828</annotation></semantics></math>
@@ -67,28 +89,6 @@ does half of that flip, turning a line by
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>90</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">90^\circ</annotation></semantics></math>
 into the perpendicular axis.</li>
 </ol>
-<figure id="const-trans">
-<canvas width="640" height="295" aria-label="Interactive demonstration of pi, e and i as geometric translators">
-</canvas>
-<p>
-<label for="ct-steps">Approximation steps
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
-(<span id="ct-steps-val">12</span>):</label>
-<input id="ct-steps" type="range" min="3" max="60" step="1" value="12">
-</p>
-<figcaption>
-Left: a polygon with
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
-straight edges converging to
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math>
-as it wraps a circle. Right:
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>n</mi></msup><annotation encoding="application/x-tex">(1 + 1/n)^n</annotation></semantics></math>
-converging to
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>
-as discrete steps merge into continuous compounding.
-</figcaption>
-</figure>
-<script src="constants-are-translators.js?v=4911c7b2"></script>
 <p>That is why
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>π</mi><annotation encoding="application/x-tex">\pi</annotation></semantics></math>,
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>e</mi><annotation encoding="application/x-tex">e</annotation></semantics></math>

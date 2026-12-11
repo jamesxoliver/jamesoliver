@@ -29,6 +29,27 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Continuous states drift under small noise and
 require ongoing maintenance, whereas topological integers like winding
 numbers cannot drift and can only jump across a barrier.</em></p>
+<figure id="topo-wind">
+<canvas width="640" height="300" aria-label="Interactive closed loop winding around a pole under local noise">
+</canvas>
+<p>
+<label for="tw-wind">Winding number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+(<span id="tw-wind-val">2</span>):</label>
+<input id="tw-wind" type="range" min="0" max="4" step="1" value="2">
+</p>
+<p>
+<label for="tw-noise">Local wiggle noise (<span
+id="tw-noise-val">35%</span>):</label>
+<input id="tw-noise" type="range" min="0" max="100" step="5" value="35">
+</p>
+<figcaption>
+Crank up the local noise on the loop. Every coordinate drifts wildly,
+while the global winding integer around the center pole stays locked at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>.
+</figcaption>
+</figure>
+<script src="pay-maintenance-forever-or-be-an-integer.js?v=2b085ab1"></script>
 <p>Most things that last in nature survive by paying a continuous energy
 bill. A body burns calories every second to hold its temperature steady.
 A crystal sits in a potential well until heat shakes it apart. Any
@@ -51,27 +72,6 @@ and
 small local disturbances cannot erode it. To change the count, you have
 to cut the band or pull it over the end of the rod, paying a large
 global energy cost in one shot.</p>
-<figure id="topo-wind">
-<canvas width="640" height="300" aria-label="Interactive closed loop winding around a pole under local noise">
-</canvas>
-<p>
-<label for="tw-wind">Winding number
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
-(<span id="tw-wind-val">2</span>):</label>
-<input id="tw-wind" type="range" min="0" max="4" step="1" value="2">
-</p>
-<p>
-<label for="tw-noise">Local wiggle noise (<span
-id="tw-noise-val">35%</span>):</label>
-<input id="tw-noise" type="range" min="0" max="100" step="5" value="35">
-</p>
-<figcaption>
-Crank up the local noise on the loop. Every coordinate drifts wildly,
-while the global winding integer around the center pole stays locked at
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>.
-</figcaption>
-</figure>
-<script src="pay-maintenance-forever-or-be-an-integer.js?v=2b085ab1"></script>
 <p>Physics uses this trick at the deepest scales. Quantized vortices in
 superfluids, magnetic flux quanta in superconductors, skyrmions in
 magnets and conserved topological charges in quantum fields all survive

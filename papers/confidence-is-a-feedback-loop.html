@@ -29,6 +29,29 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Confidence is updated continuously by how other
 people respond to your bearing, which means small shifts in how a room
 treats you can lock into a different steady state.</em></p>
+<figure id="confidence-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Cobweb diagram of bearing versus room response showing two stable attractors">
+</canvas>
+<p>
+<label for="conf-start">Starting bearing</label>
+<input id="conf-start" type="range" min="5" max="95" step="5" value="40" style="vertical-align:middle">
+</p>
+<p>
+<label for="conf-bias">Room bias (status, build, title)</label>
+<input id="conf-bias" type="range" min="-30" max="30" step="2" value="0" style="vertical-align:middle">
+</p>
+<p>
+<output for="conf-start conf-bias" aria-live="off">
+</output>
+</p>
+<figcaption>
+The S-curve is the room’s response as a function of bearing. Solid dots
+are stable steady bearings and the open circle is the tipping point.
+Drag the starting bearing across the tipping point, or raise the room
+bias until the lower trap vanishes.
+</figcaption>
+</figure>
+<script src="confidence-is-a-feedback-loop.js?v=69640235"></script>
 <p>Watch a president walk down a hallway in the White House and watch a
 first-time visitor walk down the same hallway. Their posture, pace and
 eye contact look like two different species of human being. It is
@@ -125,29 +148,6 @@ interaction decays back toward
 From the outside a person appears permanently shy or permanently
 commanding, even though both states are maintained interaction by
 interaction.</p>
-<figure id="confidence-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Cobweb diagram of bearing versus room response showing two stable attractors">
-</canvas>
-<p>
-<label for="conf-start">Starting bearing</label>
-<input id="conf-start" type="range" min="5" max="95" step="5" value="40" style="vertical-align:middle">
-</p>
-<p>
-<label for="conf-bias">Room bias (status, build, title)</label>
-<input id="conf-bias" type="range" min="-30" max="30" step="2" value="0" style="vertical-align:middle">
-</p>
-<p>
-<output for="conf-start conf-bias" aria-live="off">
-</output>
-</p>
-<figcaption>
-The S-curve is the room’s response as a function of bearing. Solid dots
-are stable steady bearings and the open circle is the tipping point.
-Drag the starting bearing across the tipping point, or raise the room
-bias until the lower trap vanishes.
-</figcaption>
-</figure>
-<script src="confidence-is-a-feedback-loop.js?v=69640235"></script>
 <p>The loop is not the whole story. Temperament, sleep, health and
 private competence shift both the starting bearing and the learning rate
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>.

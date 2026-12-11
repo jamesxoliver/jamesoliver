@@ -29,6 +29,29 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Compounding is lossless recursion, which physical
 reactions cannot sustain because every cycle leaks energy, while money
 is an abstracted ledger that can run near zero friction.</em></p>
+<figure id="lossless-rec">
+<canvas width="640" height="300" aria-label="Interactive comparison of lossless abstract recursion versus leaky physical recursion">
+</canvas>
+<p>
+<label for="lr-rate">Recursion rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+(<span id="lr-rate-val">15%</span> per cycle):</label>
+<input id="lr-rate" type="range" min="5" max="30" step="1" value="15">
+</p>
+<p>
+<label for="lr-leak">Physical loss per cycle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
+(<span id="lr-leak-val">6%</span>):</label>
+<input id="lr-leak" type="range" min="0" max="20" step="1" value="6">
+</p>
+<figcaption>
+Blue: lossless recursion on an abstract ledger. Red: the same loop
+paying a per-cycle physical leak and finite capacity limit. Set physical
+loss to zero to watch the two curves merge early before capacity bends
+the physical line.
+</figcaption>
+</figure>
+<script src="compounding-is-lossless-recursion.js?v=9712d9ab"></script>
 <p>People call compound interest the eighth wonder of the world as if
 money hides some secret law of nature. Strip away the mystique and
 compounding is just recursion where the output of step
@@ -53,29 +76,6 @@ radiate heat or bump into physical walls on the paper itself. Watch a
 balance grow at five percent a year on a screen and it looks like it can
 climb forever. That is why finance is the one place humans think they
 are watching lossless recursion run uninterrupted for decades.</p>
-<figure id="lossless-rec">
-<canvas width="640" height="300" aria-label="Interactive comparison of lossless abstract recursion versus leaky physical recursion">
-</canvas>
-<p>
-<label for="lr-rate">Recursion rate
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
-(<span id="lr-rate-val">15%</span> per cycle):</label>
-<input id="lr-rate" type="range" min="5" max="30" step="1" value="15">
-</p>
-<p>
-<label for="lr-leak">Physical loss per cycle
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
-(<span id="lr-leak-val">6%</span>):</label>
-<input id="lr-leak" type="range" min="0" max="20" step="1" value="6">
-</p>
-<figcaption>
-Blue: lossless recursion on an abstract ledger. Red: the same loop
-paying a per-cycle physical leak and finite capacity limit. Set physical
-loss to zero to watch the two curves merge early before capacity bends
-the physical line.
-</figcaption>
-</figure>
-<script src="compounding-is-lossless-recursion.js?v=9712d9ab"></script>
 <p>Even a ledger cannot escape reality forever. Fees, taxes, inflation,
 leverage blowups and the finite size of the physical economy underneath
 eventually reintroduce leakage into financial compounding too.

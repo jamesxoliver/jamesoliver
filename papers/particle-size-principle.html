@@ -30,6 +30,24 @@ figure p { margin: 0.45rem 0; }
 multiplies its surface area as 3/r, accelerating enzymatic digestion and
 nutrient delivery past the rates human chewing evolved to
 produce.</em></p>
+<figure id="particle-figure">
+<canvas style="width:100%;aspect-ratio:2.2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="One fixed mass of food divided into smaller particles while exposed surface area multiplies">
+</canvas>
+<p>
+<label for="particle-n">Divisions per side</label>
+<input id="particle-n" type="range" min="1" max="16" step="1" value="1" style="vertical-align:middle">
+</p>
+<p>
+<output for="particle-n" aria-live="off">
+</output>
+</p>
+<figcaption>
+One fixed mass of food divided along each axis into smaller pieces.
+Total mass stays constant at 1× while total exposed surface area grows
+in direct proportion to the number of divisions.
+</figcaption>
+</figure>
+<script src="particle-size-principle.js?v=b7b23ed6"></script>
 <p>A sugar cube and the same weight of powdered sugar contain the same
 molecules. Drop both into water and the powder vanishes while the cube
 sits on the bottom. Digestion follows the same rule. Digestive enzymes
@@ -55,24 +73,6 @@ at constant mass and you multiply the exposed surface by
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>.
 Grind a whole almond or grain down to fine flour and you multiply the
 enzyme contact area by roughly a hundred.</p>
-<figure id="particle-figure">
-<canvas style="width:100%;aspect-ratio:2.2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="One fixed mass of food divided into smaller particles while exposed surface area multiplies">
-</canvas>
-<p>
-<label for="particle-n">Divisions per side</label>
-<input id="particle-n" type="range" min="1" max="16" step="1" value="1" style="vertical-align:middle">
-</p>
-<p>
-<output for="particle-n" aria-live="off">
-</output>
-</p>
-<figcaption>
-One fixed mass of food divided along each axis into smaller pieces.
-Total mass stays constant at 1× while total exposed surface area grows
-in direct proportion to the number of divisions.
-</figcaption>
-</figure>
-<script src="particle-size-principle.js?v=b7b23ed6"></script>
 <p>For most of human history, teeth set the floor on particle size. Even
 thorough chewing rarely breaks fibrous plant tissue below roughly one
 millimeter, or 1,000 microns. Stone grinding pushed that floor down into

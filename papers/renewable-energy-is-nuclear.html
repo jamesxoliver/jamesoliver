@@ -29,6 +29,25 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Sunlight, wind, falling water, wood and coal are
 one source, the fusion of hydrogen in the Sun, reaching us after
 different delays.</em></p>
+<figure id="delay-figure">
+<canvas style="width:100%;aspect-ratio:3/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Sources of power placed on a scale of the delay since their energy left the Sun">
+</canvas>
+<p>
+<label for="delay-pick">Source</label>
+<input id="delay-pick" type="range" min="0" max="4" step="1" value="0" style="vertical-align:middle">
+</p>
+<p>
+<output for="delay-pick" aria-live="off">
+</output>
+</p>
+<figcaption>
+Each source placed by the time since its energy left the Sun, on a scale
+where each step is ten times the last. The delay for sunlight is
+computed from the distance to the Sun and the speed of light. The others
+are typical values.
+</figcaption>
+</figure>
+<script src="renewable-energy-is-nuclear.js?v=bdc7ab65"></script>
 <p>A wheel turns under falling water. The water fell as rain, the rain
 rose as vapor and the vapor was lifted by sunlight. The question is
 where the energy of each source of power comes from when it is traced to
@@ -120,24 +139,5 @@ than sunlight or if the Sun’s output came from something other than
 fusion.</p>
 <p>The wheel under the falling water is turned by a reaction 150 million
 kilometers away.</p>
-<figure id="delay-figure">
-<canvas style="width:100%;aspect-ratio:3/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Sources of power placed on a scale of the delay since their energy left the Sun">
-</canvas>
-<p>
-<label for="delay-pick">Source</label>
-<input id="delay-pick" type="range" min="0" max="4" step="1" value="0" style="vertical-align:middle">
-</p>
-<p>
-<output for="delay-pick" aria-live="off">
-</output>
-</p>
-<figcaption>
-Each source placed by the time since its energy left the Sun, on a scale
-where each step is ten times the last. The delay for sunlight is
-computed from the distance to the Sun and the speed of light. The others
-are typical values.
-</figcaption>
-</figure>
-<script src="renewable-energy-is-nuclear.js?v=bdc7ab65"></script>
 </body>
 </html>

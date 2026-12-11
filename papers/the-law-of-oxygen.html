@@ -29,6 +29,32 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>In any supply network structured as a tree,
 severing one upstream bottleneck cuts off all downstream units at once,
 while a distributed mesh survives single cuts.</em></p>
+<figure id="oxygen-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Interactive supply network comparing a centralized tree against a distributed mesh when nodes are clicked to knock them out">
+</canvas>
+<p>
+<label for="oxy-topo">Network shape</label>
+<select id="oxy-topo" style="vertical-align:middle"><option value="tree" selected>Centralized
+tree (shared bottlenecks)</option><option value="mesh">Distributed mesh
+(redundant paths)</option></select>
+</p>
+<p>
+<button type="button" id="oxy-reset">
+Reset network
+</button>
+</p>
+<p>
+<output for="oxy-topo" aria-live="off">
+</output>
+</p>
+<figcaption>
+Click any node (source, hub or frontline unit) to knock it out. In a
+centralized tree, knocking out one upstream hub starves half the
+frontline units in a single click. Switch to a distributed mesh and flow
+reroutes around single cuts.
+</figcaption>
+</figure>
+<script src="the-law-of-oxygen.js?v=0aec639c"></script>
 <p>You do not need to shoot every soldier in an armored division to stop
 it from moving. Stop the fuel trains fifty miles behind the line and
 every tank becomes a cold iron pillbox by Thursday. In 1944 Allied
@@ -66,32 +92,6 @@ trunk line saves money. That same tree shape makes it fragile under
 targeted disruption. A distributed insurgency or a decentralized
 microgrid wastes efficiency on duplication, yet survives almost any
 single strike because there is no single neck to squeeze.</p>
-<figure id="oxygen-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Interactive supply network comparing a centralized tree against a distributed mesh when nodes are clicked to knock them out">
-</canvas>
-<p>
-<label for="oxy-topo">Network shape</label>
-<select id="oxy-topo" style="vertical-align:middle"><option value="tree" selected>Centralized
-tree (shared bottlenecks)</option><option value="mesh">Distributed mesh
-(redundant paths)</option></select>
-</p>
-<p>
-<button type="button" id="oxy-reset">
-Reset network
-</button>
-</p>
-<p>
-<output for="oxy-topo" aria-live="off">
-</output>
-</p>
-<figcaption>
-Click any node (source, hub or frontline unit) to knock it out. In a
-centralized tree, knocking out one upstream hub starves half the
-frontline units in a single click. Switch to a distributed mesh and flow
-reroutes around single cuts.
-</figcaption>
-</figure>
-<script src="the-law-of-oxygen.js?v=0aec639c"></script>
 <p>Stockpiles, repair crews and backup generators buy time, which is why
 real systems soften the tree with buffers. Still, the underlying
 tradeoff never goes away. Centralization buys efficiency by creating

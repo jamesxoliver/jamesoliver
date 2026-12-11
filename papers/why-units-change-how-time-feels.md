@@ -5,12 +5,6 @@ claim: Changing the unit used to count a fixed span of time changes how scarce o
 
 # Why Units Change How Time Feels
 
-Tell someone they have fifty years left and they relax. Fifty sounds like a sprawling, distant horizon. Tell the same person they have six hundred months or roughly eighteen thousand days left and the room goes quiet.
-
-Both numbers measure the exact same physical duration. Nothing about the clock changed. Only the unit of measurement changed.
-
-Human brains do not feel raw durations directly. They feel the count of visible tiles on a mental grid. Coarse units like decades or years hide the daily drain of time inside a single big block, making a wasted afternoon invisible. Fine units like weeks or days put each tile on the table in front of you so every spent unit registers immediately.
-
 <figure id="temp-res">
   <canvas width="640" height="295" aria-label="Interactive life grid switching between decades, years, months and weeks"></canvas>
   <p>
@@ -29,5 +23,11 @@ Human brains do not feel raw durations directly. They feel the count of visible 
   <figcaption>The shaded fraction is identical across all four views. Notice how switching from decades to months or weeks changes the immediate psychological weight of the exact same lifespan.</figcaption>
 </figure>
 <script src="why-units-change-how-time-feels.js"></script>
+
+Tell someone they have fifty years left and they relax. Fifty sounds like a sprawling, distant horizon. Tell the same person they have six hundred months or roughly eighteen thousand days left and the room goes quiet.
+
+Both numbers measure the exact same physical duration. Nothing about the clock changed. Only the unit of measurement changed.
+
+Human brains do not feel raw durations directly. They feel the count of visible tiles on a mental grid. Coarse units like decades or years hide the daily drain of time inside a single big block, making a wasted afternoon invisible. Fine units like weeks or days put each tile on the table in front of you so every spent unit registers immediately.
 
 The same resolution effect shows up in budgets and attention. A subscription priced at two dollars a day sounds trivial, while seven hundred thirty dollars a year triggers an immediate pause. Choice of unit is never neutral. It sets the lens through which your nervous system prices scarcity.

@@ -29,26 +29,6 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>A composite becomes a stable building block for the
 next scale up only when its binding energy gap exceeds the ambient
 thermal noise around it.</em></p>
-<p>You can do chemistry without solving quarks. You can write software
-without solving electrons. You can design a bridge without tracking
-individual iron atoms. Almost every science works because the level
-below it stays quiet and acts like a simple, rigid brick.</p>
-<p>That silence is bought by an energy gap. When smaller parts bind
-together, they settle into a lower-energy state separated from their
-excited states by a step of size
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mtext mathvariant="normal">gap</mtext></msub><annotation encoding="application/x-tex">E_{\text{gap}}</annotation></semantics></math>.
-Meanwhile, the surrounding environment keeps kicking the structure with
-random thermal energy of scale
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mtext mathvariant="normal">noise</mtext></msub><mo>≈</mo><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><annotation encoding="application/x-tex">E_{\text{noise}} \approx k_B T</annotation></semantics></math>.</p>
-<p>Whether the composite behaves like a clean unit depends on one
-ratio:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mtext mathvariant="normal">gap</mtext></msub><mo>&gt;</mo><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><annotation encoding="application/x-tex">E_{\text{gap}} &gt; k_B T</annotation></semantics></math></p>
-<p>When the gap is much wider than thermal noise, random kicks almost
-never have enough energy to shake the interior awake. The probability of
-an unwanted excitation drops exponentially as
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>E</mi><mtext mathvariant="normal">gap</mtext></msub><mi>/</mi><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-E_{\text{gap}} / k_B T}</annotation></semantics></math>.
-The interior freezes out, leaving only a few clean external handles for
-the next scale up to grab.</p>
 <figure id="gap-units">
 <canvas width="640" height="300" aria-label="Interactive energy gap versus ambient thermal noise simulation">
 </canvas>
@@ -73,6 +53,26 @@ melts back into its parts.
 </figcaption>
 </figure>
 <script src="why-the-world-comes-in-clean-building-blocks.js?v=55276213"></script>
+<p>You can do chemistry without solving quarks. You can write software
+without solving electrons. You can design a bridge without tracking
+individual iron atoms. Almost every science works because the level
+below it stays quiet and acts like a simple, rigid brick.</p>
+<p>That silence is bought by an energy gap. When smaller parts bind
+together, they settle into a lower-energy state separated from their
+excited states by a step of size
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mtext mathvariant="normal">gap</mtext></msub><annotation encoding="application/x-tex">E_{\text{gap}}</annotation></semantics></math>.
+Meanwhile, the surrounding environment keeps kicking the structure with
+random thermal energy of scale
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mtext mathvariant="normal">noise</mtext></msub><mo>≈</mo><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><annotation encoding="application/x-tex">E_{\text{noise}} \approx k_B T</annotation></semantics></math>.</p>
+<p>Whether the composite behaves like a clean unit depends on one
+ratio:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mtext mathvariant="normal">gap</mtext></msub><mo>&gt;</mo><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><annotation encoding="application/x-tex">E_{\text{gap}} &gt; k_B T</annotation></semantics></math></p>
+<p>When the gap is much wider than thermal noise, random kicks almost
+never have enough energy to shake the interior awake. The probability of
+an unwanted excitation drops exponentially as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>E</mi><mtext mathvariant="normal">gap</mtext></msub><mi>/</mi><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-E_{\text{gap}} / k_B T}</annotation></semantics></math>.
+The interior freezes out, leaving only a few clean external handles for
+the next scale up to grab.</p>
 <p>Raise the temperature past the gap and the abstraction breaks. Heat
 water hot enough and molecules split into atoms. Heat atoms hotter and
 electrons strip off into plasma. Heat plasma hotter still and nuclei

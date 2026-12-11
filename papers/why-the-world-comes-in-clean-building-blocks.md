@@ -5,16 +5,6 @@ claim: A composite becomes a stable building block for the next scale up only wh
 
 # Why the World Comes in Clean Building Blocks
 
-You can do chemistry without solving quarks. You can write software without solving electrons. You can design a bridge without tracking individual iron atoms. Almost every science works because the level below it stays quiet and acts like a simple, rigid brick.
-
-That silence is bought by an energy gap. When smaller parts bind together, they settle into a lower-energy state separated from their excited states by a step of size $E_{\text{gap}}$. Meanwhile, the surrounding environment keeps kicking the structure with random thermal energy of scale $E_{\text{noise}} \approx k_B T$.
-
-Whether the composite behaves like a clean unit depends on one ratio:
-
-$$E_{\text{gap}} > k_B T$$
-
-When the gap is much wider than thermal noise, random kicks almost never have enough energy to shake the interior awake. The probability of an unwanted excitation drops exponentially as $e^{-E_{\text{gap}} / k_B T}$. The interior freezes out, leaving only a few clean external handles for the next scale up to grab.
-
 <figure id="gap-units">
   <canvas width="640" height="300" aria-label="Interactive energy gap versus ambient thermal noise simulation"></canvas>
   <p>
@@ -28,6 +18,16 @@ When the gap is much wider than thermal noise, random kicks almost never have en
   <figcaption>Raise ambient noise toward the binding gap and the Boltzmann excitation factor $e^{-E_{\text{gap}}/k_B T}$ wakes up the interior. Once the gap fails, the clean building block melts back into its parts.</figcaption>
 </figure>
 <script src="why-the-world-comes-in-clean-building-blocks.js"></script>
+
+You can do chemistry without solving quarks. You can write software without solving electrons. You can design a bridge without tracking individual iron atoms. Almost every science works because the level below it stays quiet and acts like a simple, rigid brick.
+
+That silence is bought by an energy gap. When smaller parts bind together, they settle into a lower-energy state separated from their excited states by a step of size $E_{\text{gap}}$. Meanwhile, the surrounding environment keeps kicking the structure with random thermal energy of scale $E_{\text{noise}} \approx k_B T$.
+
+Whether the composite behaves like a clean unit depends on one ratio:
+
+$$E_{\text{gap}} > k_B T$$
+
+When the gap is much wider than thermal noise, random kicks almost never have enough energy to shake the interior awake. The probability of an unwanted excitation drops exponentially as $e^{-E_{\text{gap}} / k_B T}$. The interior freezes out, leaving only a few clean external handles for the next scale up to grab.
 
 Raise the temperature past the gap and the abstraction breaks. Heat water hot enough and molecules split into atoms. Heat atoms hotter and electrons strip off into plasma. Heat plasma hotter still and nuclei break into protons and neutrons.
 

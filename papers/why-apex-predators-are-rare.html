@@ -29,6 +29,27 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Each step up a food chain loses roughly nine tenths
 of its energy to heat and metabolism, shrinking available biomass
 geometrically and capping ecosystems at four or five tiers.</em></p>
+<figure id="trophic-pyramid">
+<canvas width="640" height="320" aria-label="Interactive trophic energy pyramid showing exponential energy loss across five levels">
+</canvas>
+<p>
+<label for="tp-eff">Transfer efficiency (<span
+id="tp-eff-val">10%</span>):</label>
+<input id="tp-eff" type="range" min="5" max="25" step="1" value="10">
+</p>
+<p>
+<label for="tp-base">Base plant energy (<span
+id="tp-base-val">100,000</span> units):</label>
+<input id="tp-base" type="range" min="20000" max="200000" step="10000" value="100000">
+</p>
+<figcaption>
+Each trophic step retains only the fraction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math>
+of the energy below it. Lower the transfer efficiency or base
+productivity and the top tier vanishes first.
+</figcaption>
+</figure>
+<script src="why-apex-predators-are-rare.js?v=0015ed72"></script>
 <p>Walk across an African savanna and count what you see. You see miles
 of grass, thousands of grazers and only a handful of lions. Dive into
 the open ocean and the same ratio holds. Tons of plankton feed shoals of
@@ -55,27 +76,6 @@ thousand units of plant energy support roughly ten thousand units of
 herbivores, one thousand units of small predators, one hundred units of
 larger predators and ten units of apex predators. By the fifth link, you
 are down to one ten-thousandth of the original harvest.</p>
-<figure id="trophic-pyramid">
-<canvas width="640" height="320" aria-label="Interactive trophic energy pyramid showing exponential energy loss across five levels">
-</canvas>
-<p>
-<label for="tp-eff">Transfer efficiency (<span
-id="tp-eff-val">10%</span>):</label>
-<input id="tp-eff" type="range" min="5" max="25" step="1" value="10">
-</p>
-<p>
-<label for="tp-base">Base plant energy (<span
-id="tp-base-val">100,000</span> units):</label>
-<input id="tp-base" type="range" min="20000" max="200000" step="10000" value="100000">
-</p>
-<figcaption>
-Each trophic step retains only the fraction
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>η</mi><annotation encoding="application/x-tex">\eta</annotation></semantics></math>
-of the energy below it. Lower the transfer efficiency or base
-productivity and the top tier vanishes first.
-</figcaption>
-</figure>
-<script src="why-apex-predators-are-rare.js?v=0015ed72"></script>
 <p>This explains why food chains almost never grow past four or five
 links. There is no biological rule forbidding a predator that hunts only
 tigers or great white sharks. There is just not enough energy left at

@@ -5,6 +5,15 @@ claim: Gravity, electric fields, light and sound all fall off as the inverse squ
 
 # Why So Many Laws Are Inverse-Square
 
+<figure id="invsq-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A conserved cone of rays spreading across expanding shells in three dimensions or two dimensions"></canvas>
+<p><label for="invsq-dim">Space</label> <select id="invsq-dim" style="vertical-align:middle"><option value="3" selected>3D open space (1/r²)</option><option value="2">2D flat surface (1/r)</option></select></p>
+<p><label for="invsq-r">Distance r</label> <input id="invsq-r" type="range" min="1" max="5" step="0.1" value="2" style="vertical-align:middle"></p>
+<p><output for="invsq-dim invsq-r" aria-live="off"></output></p>
+<figcaption>The same fixed bundle of rays leaves the source on the left. At distance r in three dimensions the bundle spreads over r² unit patches, cutting intensity to 1/r². Switch to a two-dimensional surface and the bundle spreads over r segments, cutting intensity to 1/r.</figcaption>
+</figure>
+<script src="why-so-many-laws-are-inverse-square.js"></script>
+
 Step twice as far from a campfire and the heat on your face drops to a quarter. Step twice as far from a speaker in an open field and the sound intensity drops to a quarter. Double the distance between two planets and the pull of gravity drops to a quarter. Double the distance between two electric charges and the force drops to a quarter. Four separate branches of physics share the exact same exponent. The question is why nature keeps picking $1/r^2$ instead of $1/r$ or $1/r^3$.
 
 The answer is geometry rather than any quirk of light, sound or gravity. Anything conserved that radiates evenly outward from a point in three-dimensional space must pass through every imaginary sphere centered on that point. The total flow stays fixed while the surface area of the sphere grows as $r^2$, so the flow per unit area must fall as $1/r^2$.
@@ -30,15 +39,6 @@ Drop a pebble into a flat pond. The ripple spreads across a two-dimensional surf
 **Corollary 2.** *Where the exponent departs from $1/r^2$ in open three-dimensional space, something is either absorbing the flow or shaping the source.*
 
 A laser beam avoids $1/r^2$ over short distances because it is collimated rather than isotropic, though diffraction eventually widens every beam into an inverse-square cone at far enough range. Light in fog falls faster than $1/r^2$ because droplets absorb and scatter energy out of the beam. The strong nuclear force falls exponentially because its carrier particles have mass and decay over short distances.
-
-<figure id="invsq-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A conserved cone of rays spreading across expanding shells in three dimensions or two dimensions"></canvas>
-<p><label for="invsq-dim">Space</label> <select id="invsq-dim" style="vertical-align:middle"><option value="3" selected>3D open space (1/r²)</option><option value="2">2D flat surface (1/r)</option></select></p>
-<p><label for="invsq-r">Distance r</label> <input id="invsq-r" type="range" min="1" max="5" step="0.1" value="2" style="vertical-align:middle"></p>
-<p><output for="invsq-dim invsq-r" aria-live="off"></output></p>
-<figcaption>The same fixed bundle of rays leaves the source on the left. At distance r in three dimensions the bundle spreads over r² unit patches, cutting intensity to 1/r². Switch to a two-dimensional surface and the bundle spreads over r segments, cutting intensity to 1/r.</figcaption>
-</figure>
-<script src="why-so-many-laws-are-inverse-square.js"></script>
 
 The theorem assumes flat Euclidean space, an isotropic point source and a conserved quantity. Near a large extended source such as a glowing wall or an infinite wire, the geometry is planar or cylindrical until you step far enough away for the source to look like a point. The law would fail if a conserved, massless, isotropic field in open three-dimensional space fell off at a power other than $1/r^2$, which is why precision tests of the inverse-square law of gravity are used to search for extra spatial dimensions.
 

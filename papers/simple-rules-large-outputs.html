@@ -29,6 +29,33 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>A short rule applied over and over can generate an
 arbitrarily large and unpredictable output, so an intricate surface
 never proves an intricate rule.</em></p>
+<figure id="ca-figure">
+<canvas style="width:100%;aspect-ratio:1.85/1;box-sizing:border-box;border:1px solid currentColor" aria-label="An eight-bit cellular automaton rule table and the pattern it generates over time">
+</canvas>
+<p>
+<label for="ca-rule">Rule</label>
+<select id="ca-rule" style="vertical-align:middle"><option value="30">Rule
+30 (chaotic)</option><option value="90">Rule 90
+(fractal)</option><option value="110">Rule 110
+(universal)</option><option value="184">Rule 184 (traffic
+flow)</option></select>
+</p>
+<p>
+<label for="ca-steps">Steps (t)</label>
+<input id="ca-steps" type="range" min="4" max="64" step="2" value="44" style="vertical-align:middle">
+</p>
+<p>
+<output for="ca-rule ca-steps" aria-live="off">
+</output>
+</p>
+<figcaption>
+Top: all eight bits of the update rule, mapping each three-cell
+neighborhood to one output cell. Bottom: the grid unfolding from a
+single dark cell. The rule never grows past eight bits while the output
+expands as the square of the steps.
+</figcaption>
+</figure>
+<script src="simple-rules-large-outputs.js?v=be4c4dcc"></script>
 <p>Look at the shell of a cone snail, the swirls behind a bridge pier or
 a row of cells updated by a handful of switches. The surface looks messy
 enough to demand a thick book of laws. Yet a rule eight bits long can
@@ -92,33 +119,6 @@ even with the full rule in hand, the fastest known way to find row
 is to run the rule step by step. Hard to predict is a statement about
 computation time, never a proof that the underlying rule is
 complicated.</p>
-<figure id="ca-figure">
-<canvas style="width:100%;aspect-ratio:1.85/1;box-sizing:border-box;border:1px solid currentColor" aria-label="An eight-bit cellular automaton rule table and the pattern it generates over time">
-</canvas>
-<p>
-<label for="ca-rule">Rule</label>
-<select id="ca-rule" style="vertical-align:middle"><option value="30">Rule
-30 (chaotic)</option><option value="90">Rule 90
-(fractal)</option><option value="110">Rule 110
-(universal)</option><option value="184">Rule 184 (traffic
-flow)</option></select>
-</p>
-<p>
-<label for="ca-steps">Steps (t)</label>
-<input id="ca-steps" type="range" min="4" max="64" step="2" value="44" style="vertical-align:middle">
-</p>
-<p>
-<output for="ca-rule ca-steps" aria-live="off">
-</output>
-</p>
-<figcaption>
-Top: all eight bits of the update rule, mapping each three-cell
-neighborhood to one output cell. Bottom: the grid unfolding from a
-single dark cell. The rule never grows past eight bits while the output
-expands as the square of the steps.
-</figcaption>
-</figure>
-<script src="simple-rules-large-outputs.js?v=be4c4dcc"></script>
 <p>The theorem does not say that every messy signal hides a short rule.
 A genuinely random string of
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>

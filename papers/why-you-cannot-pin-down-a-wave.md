@@ -5,6 +5,14 @@ claim: Heisenberg's uncertainty principle is not a flaw in our instruments but a
 
 # Why You Cannot Pin Down a Wave
 
+<figure id="uncert-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A wave packet in space on the left and its Fourier frequency spectrum on the right showing their inverse width tradeoff"></canvas>
+<p><label for="uncert-dx">Spatial width Δx</label> <input id="uncert-dx" type="range" min="15" max="100" step="1" value="45" style="vertical-align:middle"></p>
+<p><output for="uncert-dx" aria-live="off"></output></p>
+<figcaption>Left: a Gaussian wave packet in space with width Δx. Right: the exact Fourier spectrum of wave numbers needed to build it, with width Δk = 1/(2Δx). Squeeze the pulse narrower on the left and watch the required band of frequencies widen automatically on the right.</figcaption>
+</figure>
+<script src="why-you-cannot-pin-down-a-wave.js"></script>
+
 People often hear that Heisenberg's uncertainty principle happens because measuring an electron bumps into it and knocks it off course. That picture makes uncertainty sound like a clumsy microscope problem. If we just built a gentler sensor, we could measure a particle's exact position and exact momentum at the same time.
 
 We cannot, even with an imaginary perfect sensor. The limit has nothing to do with clumsy instruments. It is a basic mathematical fact about waves.
@@ -22,14 +30,6 @@ In quantum mechanics, a particle's momentum is proportional to its wave number: 
 $$\Delta x \cdot \Delta p \ge \frac{\hbar}{2}.$$
 
 Musicians run into the same law in time and frequency. Play a pure note on a flute for two seconds and any listener can name the pitch cleanly, because the wave had time to complete hundreds of cycles. Now play a five-millisecond click. You know the exact instant the click happened, yet it has no definite pitch, because a five-millisecond burst has to be built from a smear of frequencies ($\Delta t \cdot \Delta f \ge \frac{1}{4\pi}$).
-
-<figure id="uncert-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A wave packet in space on the left and its Fourier frequency spectrum on the right showing their inverse width tradeoff"></canvas>
-<p><label for="uncert-dx">Spatial width Δx</label> <input id="uncert-dx" type="range" min="15" max="100" step="1" value="45" style="vertical-align:middle"></p>
-<p><output for="uncert-dx" aria-live="off"></output></p>
-<figcaption>Left: a Gaussian wave packet in space with width Δx. Right: the exact Fourier spectrum of wave numbers needed to build it, with width Δk = 1/(2Δx). Squeeze the pulse narrower on the left and watch the required band of frequencies widen automatically on the right.</figcaption>
-</figure>
-<script src="why-you-cannot-pin-down-a-wave.js"></script>
 
 Squeezing a wave does not hide its momentum behind a curtain. A localized pulse does not possess a single wavelength until it spreads out. That is why firing electrons through a narrower slit makes them fan out wider on the far screen. No future upgrade to our microscopes will ever beat $\hbar/2$.
 

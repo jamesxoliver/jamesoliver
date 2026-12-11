@@ -29,6 +29,28 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Any feedback loop with round-trip delay chases the
 past until its prediction lead exceeds its lag, crossing the line from
 reactive oscillation to anticipatory control.</em></p>
+<figure id="lag-control">
+<canvas width="640" height="300" aria-label="Interactive control simulation comparing loop lag against prediction lead">
+</canvas>
+<p>
+<label for="lc-lag">Loop lag
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
+(<span id="lc-lag-val">450</span> ms):</label>
+<input id="lc-lag" type="range" min="0" max="800" step="25" value="450">
+</p>
+<p>
+<label for="lc-lead">Prediction lead
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
+(<span id="lc-lead-val">100</span> ms):</label>
+<input id="lc-lead" type="range" min="0" max="800" step="25" value="100">
+</p>
+<figcaption>
+The dark dot is the live target. The hollow ring is the delayed ghost
+your sensor sees. Raise prediction lead past loop lag to watch the
+tracker snap onto the path.
+</figcaption>
+</figure>
+<script src="you-can-only-steer-ahead-of-your-lag.js?v=4038c312"></script>
 <p>Try catching a fly ball by sprinting toward where the ball is right
 now. You will run in a curve and miss every time. By the time your eyes
 register the ball, your brain computes a path and your legs move your
@@ -56,28 +78,6 @@ that beats your own delay:</p>
 steering the future. Below it, you are chasing effects that have already
 happened. Above it, you act inside the window before the outcome locks
 in.</p>
-<figure id="lag-control">
-<canvas width="640" height="300" aria-label="Interactive control simulation comparing loop lag against prediction lead">
-</canvas>
-<p>
-<label for="lc-lag">Loop lag
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
-(<span id="lc-lag-val">450</span> ms):</label>
-<input id="lc-lag" type="range" min="0" max="800" step="25" value="450">
-</p>
-<p>
-<label for="lc-lead">Prediction lead
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
-(<span id="lc-lead-val">100</span> ms):</label>
-<input id="lc-lead" type="range" min="0" max="800" step="25" value="100">
-</p>
-<figcaption>
-The dark dot is the live target. The hollow ring is the delayed ghost
-your sensor sees. Raise prediction lead past loop lag to watch the
-tracker snap onto the path.
-</figcaption>
-</figure>
-<script src="you-can-only-steer-ahead-of-your-lag.js?v=4038c312"></script>
 <p>Good prediction has a limit too. Push
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
 far past

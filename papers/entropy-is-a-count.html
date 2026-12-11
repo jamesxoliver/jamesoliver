@@ -29,6 +29,25 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Entropy is the count of the arrangements that fit a
 description and a shuffled system is found where the count is
 largest.</em></p>
+<figure id="deck-figure">
+<canvas style="width:100%;aspect-ratio:4/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A small deck of two suits being shuffled">
+</canvas>
+<p>
+<label for="deck-n">Cards in each suit</label>
+<input id="deck-n" type="range" min="1" max="6" step="1" value="3" style="vertical-align:middle">
+</p>
+<p>
+<output for="deck-n" aria-live="off">
+</output>
+</p>
+<figcaption>
+A deck of two suits shuffled again and again. The readout counts how
+often a shuffle lands sorted into suits and sets it beside the ratio of
+the counts from Theorem 1. Each card added to a suit makes the sorted
+deck rarer.
+</figcaption>
+</figure>
+<script src="entropy-is-a-count.js?v=5797f384"></script>
 <p>A new deck of cards comes in suits, ace to king. One shuffle and the
 order is gone and no number of further shuffles brings it back. Entropy
 is said to measure this as growing disorder. The question is what it
@@ -143,24 +162,5 @@ measured entropy departed from
 <p>The order of the new deck was one arrangement in
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>52</mn><mi>!</mi></mrow><annotation encoding="application/x-tex">52!</annotation></semantics></math>
 and so was the order that replaced it.</p>
-<figure id="deck-figure">
-<canvas style="width:100%;aspect-ratio:4/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A small deck of two suits being shuffled">
-</canvas>
-<p>
-<label for="deck-n">Cards in each suit</label>
-<input id="deck-n" type="range" min="1" max="6" step="1" value="3" style="vertical-align:middle">
-</p>
-<p>
-<output for="deck-n" aria-live="off">
-</output>
-</p>
-<figcaption>
-A deck of two suits shuffled again and again. The readout counts how
-often a shuffle lands sorted into suits and sets it beside the ratio of
-the counts from Theorem 1. Each card added to a suit makes the sorted
-deck rarer.
-</figcaption>
-</figure>
-<script src="entropy-is-a-count.js?v=5797f384"></script>
 </body>
 </html>

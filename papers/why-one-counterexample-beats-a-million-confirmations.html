@@ -29,6 +29,30 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Routine confirmations barely move belief because
 many competing stories predict them, while a single failed prediction
 cuts sharply against the hypothesis that made it.</em></p>
+<figure id="falsify-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Posterior belief climbing slowly under routine confirmations versus dropping sharply on a single counterexample">
+</canvas>
+<p>
+<label for="fal-conf">Routine confirmations</label>
+<input id="fal-conf" type="range" min="0" max="40" step="1" value="15" style="vertical-align:middle">
+</p>
+<p>
+<label for="fal-miss">Failed risky predictions</label>
+<input id="fal-miss" type="range" min="0" max="3" step="1" value="1" style="vertical-align:middle">
+</p>
+<p>
+<output for="fal-conf fal-miss" aria-live="off">
+</output>
+</p>
+<figcaption>
+Starting from 50% belief. Each routine confirmation has a weak
+likelihood ratio (1.10) because competing explanations also predict it.
+Each failed risky prediction has a strong ratio (1/12). Watch how many
+easy confirmations it takes to climb, and how fast one sharp miss knocks
+the curve back down.
+</figcaption>
+</figure>
+<script src="why-one-counterexample-beats-a-million-confirmations.js?v=8786f120"></script>
 <p>You can spend fifty years counting white swans across Europe and
 still never prove that every swan is white. The first sailor who spots
 one black swan in Australia settles the question in an afternoon. That
@@ -72,30 +96,6 @@ confirmations feels productive, like stacking bricks, while each brick
 adds almost zero information. One honest attempt to break the idea tells
 you more in an hour than a hundred friendly examples tell you in a
 year.</p>
-<figure id="falsify-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Posterior belief climbing slowly under routine confirmations versus dropping sharply on a single counterexample">
-</canvas>
-<p>
-<label for="fal-conf">Routine confirmations</label>
-<input id="fal-conf" type="range" min="0" max="40" step="1" value="15" style="vertical-align:middle">
-</p>
-<p>
-<label for="fal-miss">Failed risky predictions</label>
-<input id="fal-miss" type="range" min="0" max="3" step="1" value="1" style="vertical-align:middle">
-</p>
-<p>
-<output for="fal-conf fal-miss" aria-live="off">
-</output>
-</p>
-<figcaption>
-Starting from 50% belief. Each routine confirmation has a weak
-likelihood ratio (1.10) because competing explanations also predict it.
-Each failed risky prediction has a strong ratio (1/12). Watch how many
-easy confirmations it takes to climb, and how fast one sharp miss knocks
-the curve back down.
-</figcaption>
-</figure>
-<script src="why-one-counterexample-beats-a-million-confirmations.js?v=8786f120"></script>
 <p>This does not mean a single messy observation should make you throw
 away a well-tested physical law. When a lab sees a neutrino appear to
 outrun light, the odds of a loose fiber-optic cable are much higher than

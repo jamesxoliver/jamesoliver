@@ -5,14 +5,6 @@ claim: Every communication tool from writing to printing to software draws the s
 
 # Friction and Thinking
 
-In Plato's Phaedrus, Socrates warns that writing will ruin memory and leave students with only the appearance of wisdom. Centuries later the printing press drew the same charge. Pocket calculators, word processors and software that drafts text each met the same objection in turn. The question is why the same fear repeats at every step in the history of communication.
-
-Putting a thought into shareable form takes two different kinds of work inside one fixed budget of time:
-
-$$T_{\text{total}} = T_{\text{encode}} + T_{\text{think}}$$
-
-First you have to form the idea, test it against what you know and throw away the weak parts. Then you have to encode it into neat sentences, spelling, formatting and copies. When $T_{\text{encode}}$ is slow and hard, the two kinds of work blur together. People begin to treat the sweat of transcription as proof that real thinking took place.
-
 <figure id="friction-figure">
 <canvas style="width:100%;aspect-ratio:3/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Split of a fixed hour between encoding friction and thinking"></canvas>
 <p><label for="friction-lvl">Encoding friction</label> <input id="friction-lvl" type="range" min="10" max="90" step="5" value="65" style="vertical-align:middle"></p>
@@ -20,6 +12,14 @@ First you have to form the idea, test it against what you know and throw away th
 <figcaption>A fixed hour of work split between mechanical encoding and active thinking. Lowering transcription friction frees time for testing ideas, provided the thinker keeps doing the judgment.</figcaption>
 </figure>
 <script src="friction-and-thinking.js"></script>
+
+In Plato's Phaedrus, Socrates warns that writing will ruin memory and leave students with only the appearance of wisdom. Centuries later the printing press drew the same charge. Pocket calculators, word processors and software that drafts text each met the same objection in turn. The question is why the same fear repeats at every step in the history of communication.
+
+Putting a thought into shareable form takes two different kinds of work inside one fixed budget of time:
+
+$$T_{\text{total}} = T_{\text{encode}} + T_{\text{think}}$$
+
+First you have to form the idea, test it against what you know and throw away the weak parts. Then you have to encode it into neat sentences, spelling, formatting and copies. When $T_{\text{encode}}$ is slow and hard, the two kinds of work blur together. People begin to treat the sweat of transcription as proof that real thinking took place.
 
 The critics are half right about one thing. Every tool that removes a mechanical skill lets that specific skill fade. Writing shrank verbatim oral memory while calculators made people slower at long division by hand. What the critics miss is the trade. Once calculators arrived, mathematicians stopped spending hours on arithmetic tables and spent those hours on harder problems.
 

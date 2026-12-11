@@ -29,6 +29,29 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>We adapt fast to new gains and slowly to ongoing
 friction, so removing one persistent irritant raises baseline well-being
 more than adding many pleasures.</em></p>
+<figure id="subtract-figure">
+<canvas style="width:100%;aspect-ratio:2.1/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Twelve-month well-being comparing repeated adaptable pleasures against removing one chronic friction">
+</canvas>
+<p>
+<label for="sub-friction">Chronic friction size</label>
+<input id="sub-friction" type="range" min="1" max="10" step="1" value="6" style="vertical-align:middle">
+</p>
+<p>
+<label for="sub-gains">New pleasures added per year</label>
+<input id="sub-gains" type="range" min="0" max="6" step="1" value="3" style="vertical-align:middle">
+</p>
+<p>
+<output for="sub-friction sub-gains" aria-live="off">
+</output>
+</p>
+<figcaption>
+Twelve months of daily well-being. Dashed: adding new pleasures while
+keeping a chronic friction creates brief spikes that decay back to the
+floor. Solid: removing the chronic friction lifts the baseline once and
+holds it there.
+</figcaption>
+</figure>
+<script src="why-subtraction-beats-addition.js?v=35a23249"></script>
 <p>Buy a nicer car and the lift lasts a few weeks before the cabin feels
 like normal air. Add thirty minutes of stop-and-go traffic to your daily
 commute and it still grinds on you three years later. People chase
@@ -99,29 +122,6 @@ Clearing them raises well-being steeply. Once basic needs are met, extra
 purchases mostly enter the fast-adapting channel, which is why
 well-being rises rapidly out of poverty and flattens into a logarithm at
 higher incomes.</p>
-<figure id="subtract-figure">
-<canvas style="width:100%;aspect-ratio:2.1/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Twelve-month well-being comparing repeated adaptable pleasures against removing one chronic friction">
-</canvas>
-<p>
-<label for="sub-friction">Chronic friction size</label>
-<input id="sub-friction" type="range" min="1" max="10" step="1" value="6" style="vertical-align:middle">
-</p>
-<p>
-<label for="sub-gains">New pleasures added per year</label>
-<input id="sub-gains" type="range" min="0" max="6" step="1" value="3" style="vertical-align:middle">
-</p>
-<p>
-<output for="sub-friction sub-gains" aria-live="off">
-</output>
-</p>
-<figcaption>
-Twelve months of daily well-being. Dashed: adding new pleasures while
-keeping a chronic friction creates brief spikes that decay back to the
-floor. Solid: removing the chronic friction lifts the baseline once and
-holds it there.
-</figcaption>
-</figure>
-<script src="why-subtraction-beats-addition.js?v=35a23249"></script>
 <p>Not every positive addition adapts away. Close relationships,
 absorbing work and physical health generate fresh variation every day
 rather than sitting still like a purchase, so they carry a positive

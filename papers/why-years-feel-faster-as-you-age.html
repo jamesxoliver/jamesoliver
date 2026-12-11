@@ -29,6 +29,28 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Each new year is a smaller fraction of your lived
 memory, so subjective time grows logarithmically like the harmonic
 series while routine compresses repeated days.</em></p>
+<figure id="log-time">
+<canvas width="640" height="270" aria-label="Comparison of linear calendar age versus logarithmic perceived time">
+</canvas>
+<p>
+<label for="lt-age">Current age (<span
+id="lt-age-val">35</span>):</label>
+<input id="lt-age" type="range" min="5" max="90" step="1" value="35">
+</p>
+<p>
+<label for="lt-span">Lifespan (<span id="lt-span-val">80</span>
+years):</label>
+<input id="lt-span" type="range" min="60" max="100" step="5" value="80">
+</p>
+<figcaption>
+Top bar: calendar years. Bottom bar: cumulative subjective time weighted
+by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">1/k</annotation></semantics></math>
+starting from age 3. Notice how early the perceived halfway mark
+arrives.
+</figcaption>
+</figure>
+<script src="why-years-feel-faster-as-you-age.js?v=577f2a02"></script>
 <p>A summer at age eight felt endless. A whole year at age forty slips
 by in a blink. Almost everyone notices this. Almost everyone blames it
 on being busy.</p>
@@ -54,28 +76,6 @@ grows, the midpoint of your felt life arrives far earlier than the
 midpoint of your calendar life. Measured from early memory around age
 three to a lifespan of eighty, half of your subjective life passes
 before you turn twenty.</p>
-<figure id="log-time">
-<canvas width="640" height="270" aria-label="Comparison of linear calendar age versus logarithmic perceived time">
-</canvas>
-<p>
-<label for="lt-age">Current age (<span
-id="lt-age-val">35</span>):</label>
-<input id="lt-age" type="range" min="5" max="90" step="1" value="35">
-</p>
-<p>
-<label for="lt-span">Lifespan (<span id="lt-span-val">80</span>
-years):</label>
-<input id="lt-span" type="range" min="60" max="100" step="5" value="80">
-</p>
-<figcaption>
-Top bar: calendar years. Bottom bar: cumulative subjective time weighted
-by
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">1/k</annotation></semantics></math>
-starting from age 3. Notice how early the perceived halfway mark
-arrives.
-</figcaption>
-</figure>
-<script src="why-years-feel-faster-as-you-age.js?v=577f2a02"></script>
 <p>Routine compounds the effect. Memory compresses repeated days into a
 single file and keeps separate timestamps mainly for novel events. A
 decade of identical Tuesdays takes up less mental shelf space than one

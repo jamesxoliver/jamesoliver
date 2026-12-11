@@ -29,6 +29,31 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Consonance is overtone alignment rather than energy
 conservation and no fixed keyboard can tune every interval to pure
 ratios because powers of three never equal powers of two.</em></p>
+<figure id="ratio-figure">
+<canvas style="width:100%;aspect-ratio:1.9/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Overtone alignment and sensory roughness across frequency ratios from unison to octave">
+</canvas>
+<p>
+<label for="ratio-val">Frequency ratio</label>
+<input id="ratio-val" type="range" min="100" max="200" step="1" value="150" style="vertical-align:middle">
+</p>
+<p>
+<button type="button" id="ratio-play">
+Play interval (1s)
+</button>
+</p>
+<p>
+<output for="ratio-val" aria-live="off">
+</output>
+</p>
+<figcaption>
+Top: the first six harmonics of two notes. Green bars mark aligned
+overtones and orange bars mark clashing overtones inside the ear’s
+critical band. Bottom: the Plomp and Levelt sensory roughness curve
+across one octave, dipping at 5:4, 4:3, 3:2 and 2:1. Click anywhere on
+the curve to jump to a ratio.
+</figcaption>
+</figure>
+<script src="why-simple-ratios-sound-consonant.js?v=8e17221a"></script>
 <p>Play two piano keys next to each other and the sound grinds. Play two
 keys seven semitones apart, which is a fifth. The sound locks together
 cleanly. People sometimes say consonant notes reinforce each other’s
@@ -122,31 +147,6 @@ the octave into twelve equal steps of
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>2</mn><mrow><mn>1</mn><mi>/</mi><mn>12</mn></mrow></msup><annotation encoding="application/x-tex">2^{1/12}</annotation></semantics></math>,
 shaving two cents off every fifth so the circle closes and a musician
 can change keys freely.</p>
-<figure id="ratio-figure">
-<canvas style="width:100%;aspect-ratio:1.9/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Overtone alignment and sensory roughness across frequency ratios from unison to octave">
-</canvas>
-<p>
-<label for="ratio-val">Frequency ratio</label>
-<input id="ratio-val" type="range" min="100" max="200" step="1" value="150" style="vertical-align:middle">
-</p>
-<p>
-<button type="button" id="ratio-play">
-Play interval (1s)
-</button>
-</p>
-<p>
-<output for="ratio-val" aria-live="off">
-</output>
-</p>
-<figcaption>
-Top: the first six harmonics of two notes. Green bars mark aligned
-overtones and orange bars mark clashing overtones inside the ear’s
-critical band. Bottom: the Plomp and Levelt sensory roughness curve
-across one octave, dipping at 5:4, 4:3, 3:2 and 2:1. Click anywhere on
-the curve to jump to a ratio.
-</figcaption>
-</figure>
-<script src="why-simple-ratios-sound-consonant.js?v=8e17221a"></script>
 <p>The mechanism depends on harmonic overtones. Instruments with stiff
 metal bars or bells, such as Indonesian gamelan, produce non-integer
 overtones, so their roughness minima shift away from

@@ -5,6 +5,15 @@ claim: A steady oscillation is circular motion viewed from one axis and Euler's 
 
 # A Wave Is a Circle Seen From the Side
 
+<figure id="wave-figure">
+<canvas style="width:100%;aspect-ratio:2.1/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A point moving around the unit circle with its perpendicular velocity vector projecting horizontally onto a sine wave"></canvas>
+<p><label for="wave-angle">Angle θ</label> <input id="wave-angle" type="range" min="0" max="360" step="2" value="45" style="vertical-align:middle"></p>
+<p><button type="button" id="wave-toggle">Spin</button></p>
+<p><output for="wave-angle" aria-live="off"></output></p>
+<figcaption>Left: the point z = e^(iθ) on the unit circle (blue) and its velocity vector iz (orange), always at a right angle to the radius. Right: the horizontal shadow of the same point unrolling as sin θ across one full turn.</figcaption>
+</figure>
+<script src="a-wave-is-a-circle-seen-from-the-side.js"></script>
+
 Tape a bright dot to the rim of a bicycle wheel and spin the wheel at a steady speed. Stand directly in front of the wheel and the motion is plain: the dot travels in a circle at one unchanging speed. Now step to the side so you see the wheel edge-on. The same dot appears to pause at the top, rush through the middle, pause at the bottom and rush back up. Unroll that edge-on motion across time and it draws a sine wave. The question is why one simple rotation produces the curves that govern pendulums, springs, radio waves and alternating current.
 
 The answer is that a sine wave is a shadow of circular motion. Circular motion is defined by one geometric rule: the velocity of a point on a circle is always perpendicular to its radius.
@@ -28,15 +37,6 @@ A snapshot of the dot from the side gives only its height, $y = \sin\theta$. Tha
 **Corollary 2.** *Multiplying rotations adds their angles.*
 
 Because $e^{i\alpha} e^{i\beta} = e^{i(\alpha+\beta)}$, combining two rotations is ordinary addition in the exponent. Expanding both sides into cosines and sines yields the standard angle-addition identities in one line. That is why engineers and physicists calculate waves using $e^{i\omega t}$ and take the shadow only at the end.
-
-<figure id="wave-figure">
-<canvas style="width:100%;aspect-ratio:2.1/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A point moving around the unit circle with its perpendicular velocity vector projecting horizontally onto a sine wave"></canvas>
-<p><label for="wave-angle">Angle θ</label> <input id="wave-angle" type="range" min="0" max="360" step="2" value="45" style="vertical-align:middle"></p>
-<p><button type="button" id="wave-toggle">Spin</button></p>
-<p><output for="wave-angle" aria-live="off"></output></p>
-<figcaption>Left: the point z = e^(iθ) on the unit circle (blue) and its velocity vector iz (orange), always at a right angle to the radius. Right: the horizontal shadow of the same point unrolling as sin θ across one full turn.</figcaption>
-</figure>
-<script src="a-wave-is-a-circle-seen-from-the-side.js"></script>
 
 The theorem covers steady harmonic motion, where the radius stays constant. Damped oscillations add a negative real part to the exponent, $e^{(-\gamma + i\omega)t}$, turning the circle into an inward spiral. Driven nonlinear systems depart from circles altogether. The mathematical identity itself holds for every real angle $\theta$ and would fail only if a tangent to a circle were not perpendicular to its radius.
 

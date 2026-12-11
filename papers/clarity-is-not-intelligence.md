@@ -5,14 +5,6 @@ claim: Intelligence is processing speed while clarity is picking the right bindi
 
 # Clarity Is Not Intelligence
 
-Everyone has met a brilliant person who builds an airtight, twelve-step argument that misses the one fact that actually decides the problem. They are fast, articulate and armed with data, yet they end up further from the answer than someone with a simpler model.
-
-The split is identical to vectors in physics. Work done along a target direction depends on both the size of the force $F$ and the cosine of the angle $\theta$ between your push and the real constraint:
-
-$$W = F \cos(\theta)$$
-
-Intelligence is the magnitude $F$: raw processing speed, memory and analytical horsepower. Clarity is the angle $\theta$: seeing which single variable actually governs the outcome. Aim enormous horsepower ninety degrees off the real constraint and $\cos(90^\circ) = 0$. You burn huge energy and move nothing. Aim past ninety degrees and higher intelligence actually drives you backward faster.
-
 <figure id="clarity-vec">
   <canvas width="640" height="295" aria-label="Interactive vector projection showing useful work F cos(theta) versus raw force F"></canvas>
   <p>
@@ -26,5 +18,13 @@ Intelligence is the magnitude $F$: raw processing speed, memory and analytical h
   <figcaption>Blue arrow: raw effort $F$. Green projection: actual useful work $F \cos\theta$ along the true constraint. Lowering the angle beats doubling the force.</figcaption>
 </figure>
 <script src="clarity-is-not-intelligence.js"></script>
+
+Everyone has met a brilliant person who builds an airtight, twelve-step argument that misses the one fact that actually decides the problem. They are fast, articulate and armed with data, yet they end up further from the answer than someone with a simpler model.
+
+The split is identical to vectors in physics. Work done along a target direction depends on both the size of the force $F$ and the cosine of the angle $\theta$ between your push and the real constraint:
+
+$$W = F \cos(\theta)$$
+
+Intelligence is the magnitude $F$: raw processing speed, memory and analytical horsepower. Clarity is the angle $\theta$: seeing which single variable actually governs the outcome. Aim enormous horsepower ninety degrees off the real constraint and $\cos(90^\circ) = 0$. You burn huge energy and move nothing. Aim past ninety degrees and higher intelligence actually drives you backward faster.
 
 Modest horsepower aimed straight at the binding constraint beats genius aimed at a side quest every time. Before adding more compute, check the angle.

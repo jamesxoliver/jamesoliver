@@ -5,6 +5,14 @@ claim: Sunlight, wind, falling water, wood and coal are one source, the fusion o
 
 # Renewable Energy Is Nuclear
 
+<figure id="delay-figure">
+<canvas style="width:100%;aspect-ratio:3/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Sources of power placed on a scale of the delay since their energy left the Sun"></canvas>
+<p><label for="delay-pick">Source</label> <input id="delay-pick" type="range" min="0" max="4" step="1" value="0" style="vertical-align:middle"></p>
+<p><output for="delay-pick" aria-live="off"></output></p>
+<figcaption>Each source placed by the time since its energy left the Sun, on a scale where each step is ten times the last. The delay for sunlight is computed from the distance to the Sun and the speed of light. The others are typical values.</figcaption>
+</figure>
+<script src="renewable-energy-is-nuclear.js"></script>
+
 A wheel turns under falling water. The water fell as rain, the rain rose as vapor and the vapor was lifted by sunlight. The question is where the energy of each source of power comes from when it is traced to its start.
 
 Nearly all of it comes from the fusion of hydrogen in the Sun. Sunlight is that energy eight minutes after it leaves the Sun. Wind is the same energy days later, falling water weeks to years later, wood years to decades later and coal hundreds of millions of years later. The heat within the Earth comes in part from the decay of heavy nuclei, which is also nuclear. Only the tides and the heat left from the Earth's forming are not. The sources called renewable and the source called nuclear draw on the same kind of energy. They differ in where the reaction runs and in how long its energy has waited.
@@ -38,11 +46,3 @@ Coal is sunlight held for hundreds of millions of years and wind is sunlight hel
 The claim concerns where the energy comes from. It says nothing of cost, of risk or of which source suits which need. It would be false if the wind or the cycle of water were driven mainly by something other than sunlight or if the Sun's output came from something other than fusion.
 
 The wheel under the falling water is turned by a reaction 150 million kilometers away.
-
-<figure id="delay-figure">
-<canvas style="width:100%;aspect-ratio:3/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Sources of power placed on a scale of the delay since their energy left the Sun"></canvas>
-<p><label for="delay-pick">Source</label> <input id="delay-pick" type="range" min="0" max="4" step="1" value="0" style="vertical-align:middle"></p>
-<p><output for="delay-pick" aria-live="off"></output></p>
-<figcaption>Each source placed by the time since its energy left the Sun, on a scale where each step is ten times the last. The delay for sunlight is computed from the distance to the Sun and the speed of light. The others are typical values.</figcaption>
-</figure>
-<script src="renewable-energy-is-nuclear.js"></script>

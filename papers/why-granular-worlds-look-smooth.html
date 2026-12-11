@@ -29,6 +29,25 @@ figure p { margin: 0.45rem 0; }
 <p class="claim"><em>Discrete, jittery events look perfectly smooth at
 human scale because averaging N independent fluctuations shrinks
 relative noise as 1 over the square root of N.</em></p>
+<figure id="avg-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A noisy discrete signal smoothing out as the number of averaged samples N increases from 1 to 10000">
+</canvas>
+<p>
+<label for="avg-n">Averaged samples N (log scale)</label>
+<input id="avg-n" type="range" min="0" max="40" step="1" value="10" style="vertical-align:middle">
+</p>
+<p>
+<output for="avg-n" aria-live="off">
+</output>
+</p>
+<figcaption>
+Left: the same underlying wave reconstructed by averaging N noisy
+discrete measurements at each point. Right: relative noise collapsing as
+1/√N. Every tenfold increase in N cuts visible jaggedness by a factor of
+3.16.
+</figcaption>
+</figure>
+<script src="why-granular-worlds-look-smooth.js?v=7f06c1e5"></script>
 <p>Look at the glass of water on your desk. Its surface looks like a
 seamless sheet of continuous glass. Its temperature reads a steady
 twenty-two degrees. Yet zoom in far enough and every bit of that
@@ -73,25 +92,6 @@ molecules. Taking the square root shrinks relative pressure fluctuations
 to about one part in five billion. To any human eye or laboratory gauge,
 a storm of discrete collisions becomes indistinguishable from a smooth,
 continuous fluid.</p>
-<figure id="avg-figure">
-<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A noisy discrete signal smoothing out as the number of averaged samples N increases from 1 to 10000">
-</canvas>
-<p>
-<label for="avg-n">Averaged samples N (log scale)</label>
-<input id="avg-n" type="range" min="0" max="40" step="1" value="10" style="vertical-align:middle">
-</p>
-<p>
-<output for="avg-n" aria-live="off">
-</output>
-</p>
-<figcaption>
-Left: the same underlying wave reconstructed by averaging N noisy
-discrete measurements at each point. Right: relative noise collapsing as
-1/√N. Every tenfold increase in N cuts visible jaggedness by a factor of
-3.16.
-</figcaption>
-</figure>
-<script src="why-granular-worlds-look-smooth.js?v=7f06c1e5"></script>
 <p>The same
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mi>N</mi></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt{N}</annotation></semantics></math>
 law tells you exactly when smooth models break. Whenever a system
