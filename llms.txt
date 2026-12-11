@@ -12,29 +12,29 @@
 - [Simple Rules, Large Outputs](https://jamesoliver.xyz/papers/simple-rules-large-outputs.md): A short rule applied over and over can generate an arbitrarily large and unpredictable output, so an intricate surface never proves an intricate rule.
 - [Why So Many Laws Are Inverse-Square](https://jamesoliver.xyz/papers/why-so-many-laws-are-inverse-square.md): Gravity, electric fields, light and sound all fall off as the inverse square of distance because any conserved flow spreading evenly in three dimensions crosses a sphere whose area grows as the square of its radius.
 - [Deterministic Does Not Mean Predictable](https://jamesoliver.xyz/papers/deterministic-does-not-mean-predictable.md): Even in a fully deterministic system, chaos doubles small measurement errors until the prediction horizon grows only as the logarithm of your precision.
-- [Why You Cannot Pin Down a Wave](https://jamesoliver.xyz/papers/why-you-cannot-pin-down-a-wave.md): Heisenberg’s uncertainty principle is not a flaw in our instruments but a basic property of waves, because squeezing a wave into a narrow spot in space forces it to contain a wide band of frequencies.
 - [Why Clocks Only Run Downhill](https://jamesoliver.xyz/papers/why-clocks-only-run-downhill.md): Microscopic laws work equally well backward and forward, yet clocks, memories and life only run one way because leaving a permanent record requires spending an energy gradient.
+- [Why You Cannot Pin Down a Wave](https://jamesoliver.xyz/papers/why-you-cannot-pin-down-a-wave.md): Heisenberg’s uncertainty principle is not a flaw in our instruments but a basic property of waves, because squeezing a wave into a narrow spot in space forces it to contain a wide band of frequencies.
 - [Why Granular Worlds Look Smooth](https://jamesoliver.xyz/papers/why-granular-worlds-look-smooth.md): Discrete, jittery events look perfectly smooth at human scale because averaging N independent fluctuations shrinks relative noise as 1 over the square root of N.
-- [Pay Maintenance Forever, or Be an Integer](https://jamesoliver.xyz/papers/pay-maintenance-forever-or-be-an-integer.md): Continuous states drift under small noise and require ongoing maintenance, whereas topological integers like winding numbers cannot drift and can only jump across a barrier.
 - [Why the World Comes in Clean Building Blocks](https://jamesoliver.xyz/papers/why-the-world-comes-in-clean-building-blocks.md): A composite becomes a stable building block for the next scale up only when its binding energy gap exceeds the ambient thermal noise around it.
 - [Why Physical Laws Tile Instead of Nest](https://jamesoliver.xyz/papers/why-physical-laws-tile-instead-of-nest.md): Physical laws do not fail at fixed absolute sizes. They tile reality across boundaries where dimensionless ratios like v/c or the Reynolds number cross one.
+- [Pay Maintenance Forever, or Be an Integer](https://jamesoliver.xyz/papers/pay-maintenance-forever-or-be-an-integer.md): Continuous states drift under small noise and require ongoing maintenance, whereas topological integers like winding numbers cannot drift and can only jump across a barrier.
 
 ### Engineering
 
 - [The Buildable Sphere](https://jamesoliver.xyz/papers/geodesic-dome.md): The sphere encloses a volume with the least surface, a sphere cannot be built from flat parts and geodesic domes approach it without limit.
 - [The Area-Energy Principle](https://jamesoliver.xyz/papers/area-energy-principle.md): To exchange the most energy a thing presents the most surface and to exchange the least it presents the least.
 - [Moving Mass Over Land](https://jamesoliver.xyz/papers/moving-mass-over-land.md): Moving mass over level land costs only friction with the ground and with the air, which hard wheels on hard rails and cars coupled in one line each drive toward zero.
-- [Renewable Energy Is Nuclear](https://jamesoliver.xyz/papers/renewable-energy-is-nuclear.md): Sunlight, wind, falling water, wood and coal are one source, the fusion of hydrogen in the Sun, reaching us after different delays.
 - [Collect or Release](https://jamesoliver.xyz/papers/collect-or-release.md): We either collect energy already in motion or release energy held in a store and what separates the two is whether the source refills faster than we draw on it.
+- [Renewable Energy Is Nuclear](https://jamesoliver.xyz/papers/renewable-energy-is-nuclear.md): Sunlight, wind, falling water, wood and coal are one source, the fusion of hydrogen in the Sun, reaching us after different delays.
 - [The Law of Oxygen](https://jamesoliver.xyz/papers/the-law-of-oxygen.md): In any supply network structured as a tree, severing one upstream bottleneck cuts off all downstream units at once, while a distributed mesh survives single cuts.
 - [You Can Only Steer Ahead of Your Lag](https://jamesoliver.xyz/papers/you-can-only-steer-ahead-of-your-lag.md): Any feedback loop with round-trip delay chases the past until its prediction lead exceeds its lag, crossing the line from reactive oscillation to anticipatory control.
 
 ### Mathematics
 
 - [A Wave Is a Circle Seen From the Side](https://jamesoliver.xyz/papers/a-wave-is-a-circle-seen-from-the-side.md): A steady oscillation is circular motion viewed from one axis and Euler’s formula follows from the single fact that a turning point moves perpendicular to its radius.
-- [Why Compounding Always Hits a Ceiling](https://jamesoliver.xyz/papers/why-compounding-always-hits-a-ceiling.md): Unconstrained compounding assumes zero drag, while any size-dependent limit bends exponential growth into a ceiling and any volatility drags multiplicative growth below its arithmetic average.
-- [The Hardest Number to Approximate](https://jamesoliver.xyz/papers/the-hardest-number-to-approximate.md): The golden ratio is the hardest irrational number to approximate with simple fractions, which is why plants use it to pack seeds without lining them up into wasted spokes.
 - [Why No Consistent Rulebook Can Prove Everything](https://jamesoliver.xyz/papers/why-no-consistent-rulebook-can-prove-everything.md): Any consistent rulebook strong enough to talk about its own statements can be forced into a diagonal contradiction, proving it can never decide every truth about itself.
+- [The Hardest Number to Approximate](https://jamesoliver.xyz/papers/the-hardest-number-to-approximate.md): The golden ratio is the hardest irrational number to approximate with simple fractions, which is why plants use it to pack seeds without lining them up into wasted spokes.
+- [Why Compounding Always Hits a Ceiling](https://jamesoliver.xyz/papers/why-compounding-always-hits-a-ceiling.md): Unconstrained compounding assumes zero drag, while any size-dependent limit bends exponential growth into a ceiling and any volatility drags multiplicative growth below its arithmetic average.
 - [Why the 3/2 in Gas Is the Same 3 as a Sphere](https://jamesoliver.xyz/papers/why-the-three-halves-in-gas-is-the-same-three-as-a-sphere.md): The 3/2 in the energy of an ideal gas and the 3 in the volume of a sphere are the same dimension exponent, divided by two because kinetic energy is quadratic in speed.
 
 ### Biology
@@ -49,17 +49,17 @@
 
 ### Psychology
 
+- [Confidence Is a Feedback Loop](https://jamesoliver.xyz/papers/confidence-is-a-feedback-loop.md): Confidence is updated continuously by how other people respond to your bearing, which means small shifts in how a room treats you can lock into a different steady state.
 - [Trauma Is an Outdated Calibration](https://jamesoliver.xyz/papers/trauma-is-an-outdated-calibration.md): An alarm tuned to a dangerous room keeps firing in a safe one and fleeing every time it rings stops the brain from ever learning the room changed.
 - [Why Subtraction Beats Addition](https://jamesoliver.xyz/papers/why-subtraction-beats-addition.md): We adapt fast to new gains and slowly to ongoing friction, so removing one persistent irritant raises baseline well-being more than adding many pleasures.
-- [Confidence Is a Feedback Loop](https://jamesoliver.xyz/papers/confidence-is-a-feedback-loop.md): Confidence is updated continuously by how other people respond to your bearing, which means small shifts in how a room treats you can lock into a different steady state.
 - [Why Societies Converge on the Same Basic Rules](https://jamesoliver.xyz/papers/why-societies-converge-on-the-same-basic-rules.md): Societies converge on honesty, reciprocity and non-violence because repeated interaction makes cooperation pay more than cheating whenever people expect to meet again.
 - [Why Years Feel Faster as You Age](https://jamesoliver.xyz/papers/why-years-feel-faster-as-you-age.md): Each new year is a smaller fraction of your lived memory, so subjective time grows logarithmically like the harmonic series while routine compresses repeated days.
 
 ### Economics
 
-- [Too Integrated to Fail](https://jamesoliver.xyz/papers/too-integrated-to-fail.md): Systemic risk in a financial network scales with how much flow passes through a node rather than how many assets sit on its balance sheet.
-- [Why Wars Are Won by Burn Rate](https://jamesoliver.xyz/papers/why-wars-are-won-by-burn-rate.md): In a protracted conflict, victory follows endurance rather than peak firepower, so a cheaper force can outlast a superpower whenever its cost per effect is lower by more than the budget gap.
 - [The Symptom Trap](https://jamesoliver.xyz/papers/the-symptom-trap.md): When clients cannot verify whether a permanent cure exists, recurring symptom management earns more than a cure and annual insurer churn stops payers from funding prevention.
+- [Why Wars Are Won by Burn Rate](https://jamesoliver.xyz/papers/why-wars-are-won-by-burn-rate.md): In a protracted conflict, victory follows endurance rather than peak firepower, so a cheaper force can outlast a superpower whenever its cost per effect is lower by more than the budget gap.
+- [Too Integrated to Fail](https://jamesoliver.xyz/papers/too-integrated-to-fail.md): Systemic risk in a financial network scales with how much flow passes through a node rather than how many assets sit on its balance sheet.
 - [Money Is Option Space](https://jamesoliver.xyz/papers/money-is-option-space.md): Money does not create happiness on its own; it only expands the set of options you can afford while well-being depends on what you do inside that space.
 - [Bounded Downside, Open Upside](https://jamesoliver.xyz/papers/bounded-downside-open-upside.md): When your downside is capped and survivable while your upside is many times larger, taking the shot beats playing it safe even when failure is the most likely outcome.
 - [Loss Aversion Is Not a Bias](https://jamesoliver.xyz/papers/loss-aversion-is-not-a-bias.md): In a compounding system a loss demands a steeper percentage gain to break even, so weighing losses heavier than equal gains is survival arithmetic rather than a cognitive bias.
@@ -74,9 +74,9 @@
 ### Language
 
 - [Language Is Compression](https://jamesoliver.xyz/papers/language-is-compression.md): Language cuts a world that looks continuous at human scale into discrete words, trading scope for precision and fixing a frame around what gets noticed.
-- [Friction and Thinking](https://jamesoliver.xyz/papers/friction-and-thinking.md): Every communication tool from writing to printing to software draws the same charge because people mistake the effort of encoding a thought for the work of thinking it.
-- [Two Channels in Speech](https://jamesoliver.xyz/papers/two-channels-in-speech.md): Spoken language carries chosen words on one channel and autonomic vocal tone on another, and when the two disagree listeners trust the channel that is harder to fake.
 - [What Writing Is](https://jamesoliver.xyz/papers/what-writing-is.md): Writing stores a pattern of thought in marks that outlive the speaker and let another mind rebuild the thought across centuries.
+- [Two Channels in Speech](https://jamesoliver.xyz/papers/two-channels-in-speech.md): Spoken language carries chosen words on one channel and autonomic vocal tone on another, and when the two disagree listeners trust the channel that is harder to fake.
+- [Friction and Thinking](https://jamesoliver.xyz/papers/friction-and-thinking.md): Every communication tool from writing to printing to software draws the same charge because people mistake the effort of encoding a thought for the work of thinking it.
 
 ### Music
 
