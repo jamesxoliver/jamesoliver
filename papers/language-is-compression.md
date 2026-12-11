@@ -9,6 +9,14 @@ Light runs smoothly from violet to red with no line anywhere between them. Every
 
 A thought cannot travel directly from one brain to another. It has to pass through sound in the air or marks on a page. Continuous signals smear under noise and cannot be copied cleanly. Discrete symbols survive the trip because a listener only has to tell one symbol from another. A word works by collapsing a wide range of things into one token.
 
+<figure id="spectrum-figure">
+<canvas style="width:100%;aspect-ratio:3/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Continuous visible spectrum above discrete color word buckets"></canvas>
+<p><label for="spectrum-n">Number of words</label> <input id="spectrum-n" type="range" min="2" max="24" step="1" value="6" style="vertical-align:middle"></p>
+<p><output for="spectrum-n" aria-live="off"></output></p>
+<figcaption>The continuous visible spectrum above the same range cut into discrete words. Fewer words widen the scope of each label and increase the error at every cut. More words buy precision by shrinking what each word covers.</figcaption>
+</figure>
+<script src="language-is-compression.js"></script>
+
 That collapse always throws detail away. The word tree covers oaks, pines, saplings and fallen logs. Every word trades scope for precision. A broad word like work can mean digging a ditch, holding a job, painting a wall or force times distance, so it says little until context narrows it. A narrow word points to one thing and fits nowhere else. Adding modifiers or definitions buys precision back by shrinking what the word can stand for.
 
 Once a mind has separate words for red and orange, it starts treating the cut as a feature of light instead of a feature of the word. The same mistake happens everywhere else. One person is a parent, a coworker, a neighbor and an animal at the same time. Each label is a valid fraction built from the same numerator divided by a different denominator. Many arguments are just two people dividing the same thing by different denominators and mistaking the two answers for a contradiction.

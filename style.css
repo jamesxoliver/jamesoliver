@@ -10,3 +10,4 @@ img { max-width: 100%; }
 .notes h2:first-child { margin-top: 0; }
 .notes ul { margin: 0.35rem 0 1.25rem; }
 .notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }

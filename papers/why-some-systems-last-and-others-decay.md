@@ -9,6 +9,14 @@ A wooden ship left at anchor rots within a human lifetime. The same ship with a 
 
 The answer is one number. Every such system gains errors at some rate and removes them at some rate. The ratio of removal to arrival decides its fate. Below one, the system has a lifespan, fixed by how many errors it can carry. Above one, it has no lifespan at all. It can still fail by chance, but its chance of failing is the same at every age, and the expected wait grows exponentially with the errors it can carry. The ship and the body obey the same law because the ratio has no units.
 
+<figure id="decay-figure">
+<canvas style="width:100%;aspect-ratio:2.6/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Ten random walks of error count against the failure margin"></canvas>
+<p><label for="decay-r">Removal rate r (arrivals a = 1/day)</label> <input id="decay-r" type="range" min="0" max="2" step="0.05" value="0.5" style="vertical-align:middle"> &nbsp; <label for="decay-m">Margin M</label> <input id="decay-m" type="range" min="5" max="30" step="1" value="20" style="vertical-align:middle"></p>
+<p><output for="decay-r decay-m" aria-live="off"></output></p>
+<figcaption>Ten runs of errors arriving at one per day against a failure margin M. Below r = 1 the walks climb steadily to M in a predictable lifespan. Above r = 1 they hug zero and fail only on a rare unbroken run of bad luck.</figcaption>
+</figure>
+<script src="why-some-systems-last-and-others-decay.js"></script>
+
 This paper presents no new data. The mechanisms described here are established across information theory, reliability theory, probability and thermodynamics. The contribution is integration: making explicit the chain that connects them, so the unified pattern becomes visible and usable. Shannon showed that messages survive a noisy channel with any desired reliability below a critical rate [1]. Von Neumann showed that reliable systems can be built from unreliable parts below a critical fault rate [2]. Landauer showed that erasing information has a minimum cost in energy [3]. We join these into one threshold for the persistence of any system through time.
 
 **Definition 1 (system and reference).** A system is anything that can be in one of many distinguishable states. Its reference is the state, or set of states, in which it does what it is for.

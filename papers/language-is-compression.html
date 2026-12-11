@@ -19,6 +19,7 @@ img { max-width: 100%; }
 .notes h2:first-child { margin-top: 0; }
 .notes ul { margin: 0.35rem 0 1.25rem; }
 .notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
 </style>
 </head>
 <body>
@@ -38,6 +39,25 @@ pass through sound in the air or marks on a page. Continuous signals
 smear under noise and cannot be copied cleanly. Discrete symbols survive
 the trip because a listener only has to tell one symbol from another. A
 word works by collapsing a wide range of things into one token.</p>
+<figure id="spectrum-figure">
+<canvas style="width:100%;aspect-ratio:3/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Continuous visible spectrum above discrete color word buckets">
+</canvas>
+<p>
+<label for="spectrum-n">Number of words</label>
+<input id="spectrum-n" type="range" min="2" max="24" step="1" value="6" style="vertical-align:middle">
+</p>
+<p>
+<output for="spectrum-n" aria-live="off">
+</output>
+</p>
+<figcaption>
+The continuous visible spectrum above the same range cut into discrete
+words. Fewer words widen the scope of each label and increase the error
+at every cut. More words buy precision by shrinking what each word
+covers.
+</figcaption>
+</figure>
+<script src="language-is-compression.js?v=975f80ae"></script>
 <p>That collapse always throws detail away. The word tree covers oaks,
 pines, saplings and fallen logs. Every word trades scope for precision.
 A broad word like work can mean digging a ditch, holding a job, painting
