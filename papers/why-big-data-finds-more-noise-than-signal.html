@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Big Data Finds More Noise Than Signal</title>
+<meta name="description" content="In a large dataset the number of possible pairs grows as the square of the variables, so scanning for patterns without a mechanism produces far more false discoveries than real ones.">
+<link rel="alternate" type="text/markdown" href="why-big-data-finds-more-noise-than-signal.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why Big Data Finds More Noise Than Signal</h1>
+<p class="claim"><em>In a large dataset the number of possible pairs
+grows as the square of the variables, so scanning for patterns without a
+mechanism produces far more false discoveries than real ones.</em></p>
+<p>Open a spreadsheet and fill one hundred columns with pure coin flips.
+Give them names like rainfall in Boise, avocado imports, sleep hours and
+coffee prices. Now test every pair of columns for a correlation using
+the standard scientific cutoff of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&lt;</mo><mn>0.05</mn></mrow><annotation encoding="application/x-tex">p &lt; 0.05</annotation></semantics></math>.
+Before lunch your computer will hand you roughly two hundred and fifty
+“statistically significant” discoveries. Every single one of them is
+garbage.</p>
+<p>Nothing went wrong with the software. You ran straight into the
+geometry of pairs. With
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+variables in a dataset, the number of pairs you can test is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">r</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>v</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>v</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mn>2</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">N_{\mathrm{pairs}} = \frac{v(v - 1)}{2}.</annotation></semantics></math></p>
+<p>A five percent false-positive rate sounds strict when you test one
+hypothesis. You have a one-in-twenty chance of fooling yourself. Test
+ten variables and you have forty-five pairs, which yields about two
+false hits by pure luck. Test one hundred variables and you have 4,950
+pairs, yielding about 248 false hits. Test one thousand variables and
+you have nearly half a million pairs, yielding almost twenty-five
+thousand false hits.</p>
+<p>Meanwhile, the number of real causal links inside a system does not
+explode as the square of everything you decided to measure. Real causes
+are sparse. Random coincidences are quadratic.</p>
+<p>That is why big observational datasets so often drown in noise.
+Suppose a field has twenty real relationships buried inside a dataset of
+two hundred variables, which has 19,900 pairs. Even if your test catches
+eighty percent of the real effects (sixteen true hits), a five percent
+cutoff also flags nearly a thousand false pairs by chance. More than
+ninety-eight percent of your “significant” results are false. John
+Ioannidis laid out this exact arithmetic in 2005 to explain why most
+published findings in complex, noisy fields fail to replicate.</p>
+<p>It also explains the precision-scope trap in empirical science. A
+small, tightly controlled lab experiment holds everything still so you
+can isolate one cause, at the price of a narrow setting that may not
+carry over to messy real life. A huge observational dataset captures
+real life in all its breadth, at the price of so many entangled
+variables that correlation stops pointing to cause. You see more
+firefighters at bigger fires and more drownings on days when ice cream
+sells well. Adding more columns to the spreadsheet never fixes that
+problem. It multiplies it.</p>
+<figure id="noise-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="True discoveries versus false positives as the number of measured variables grows">
+</canvas>
+<p>
+<label for="noise-v">Measured variables (v)</label>
+<input id="noise-v" type="range" min="10" max="200" step="5" value="80" style="vertical-align:middle">
+</p>
+<p>
+<label for="noise-alpha">Significance cutoff (α)</label>
+<input id="noise-alpha" type="range" min="1" max="10" step="1" value="5" style="vertical-align:middle">
+</p>
+<p>
+<output for="noise-v noise-alpha" aria-live="off">
+</output>
+</p>
+<figcaption>
+Assuming 15 real causal links exist in the system (detected at 80%
+power). As you measure more variables, possible pairs grow as v(v − 1)/2
+and false positives swamp the true hits unless you tighten the cutoff or
+test a pre-specified mechanism.
+</figcaption>
+</figure>
+<script src="why-big-data-finds-more-noise-than-signal.js?v=7dace6cc"></script>
+<p>The fix is not to throw away data. The fix is to know the difference
+between exploring a dataset and testing a claim. Fishing through ten
+thousand pairs is fine for generating a hunch, as long as you treat the
+hunch as unproved until you test it on fresh data with a pre-registered
+prediction or a physical mechanism. If you keep the same five percent
+cutoff while letting the computer search millions of combinations, the
+math guarantees that most of what you publish will be noise.</p>
+<p>More data only beats noise when you know what question you are asking
+before you look.</p>
+</body>
+</html>

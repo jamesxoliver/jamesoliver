@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Societies Converge on the Same Basic Rules</title>
+<meta name="description" content="Societies converge on honesty, reciprocity and non-violence because repeated interaction makes cooperation pay more than cheating whenever people expect to meet again.">
+<link rel="alternate" type="text/markdown" href="why-societies-converge-on-the-same-basic-rules.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why Societies Converge on the Same Basic Rules</h1>
+<p class="claim"><em>Societies converge on honesty, reciprocity and
+non-violence because repeated interaction makes cooperation pay more
+than cheating whenever people expect to meet again.</em></p>
+<p>Walk into almost any human culture in history, from Bronze Age
+Mesopotamia to a rural village to a modern city. You find the same four
+core rules written into custom and law: do not murder, do not steal,
+keep your word, return a favor. People argue endlessly over whether
+those rules are handed down from above or invented arbitrarily by
+culture. Game theory offers a plainer explanation. Any group of people
+who have to live with each other tomorrow keeps rediscovering the same
+math.</p>
+<p>Start with two people making a trade. If both play fair, each walks
+away with a solid reward
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>.
+If one cheats while the other plays fair, the cheater grabs a bigger
+windfall
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>&gt;</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">T &gt; R</annotation></semantics></math>
+and leaves the partner with the sucker’s payoff
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>.
+If both expect betrayal and cheat, they end up in mutual distrust with a
+poor payoff
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>&lt;</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">P &lt; R</annotation></semantics></math>.</p>
+<p>In a single one-shot encounter with a stranger you will never see
+again, cheating dominates. No matter what the other person does, you
+come out ahead by defecting. That is the classic Prisoner’s Dilemma. It
+looks grim.</p>
+<p>Now change one detail: you might meet the same person again, with
+probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>
+on each future round. Suppose both sides play a simple reciprocal
+strategy like tit-for-tat, cooperating as long as the other person does
+and pulling back if cheated. If you cheat today, you pocket a one-time
+gain of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>−</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">T - R</annotation></semantics></math>.
+In return, you lose the ongoing advantage of mutual cooperation,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>−</mo><mi>P</mi></mrow><annotation encoding="application/x-tex">R - P</annotation></semantics></math>,
+on every future round you would have shared. Comparing the one-time
+temptation against the stream of future trades gives a sharp
+threshold:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>&gt;</mo><mfrac><mrow><mi>T</mi><mo>−</mo><mi>R</mi></mrow><mrow><mi>T</mi><mo>−</mo><mi>P</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\delta &gt; \frac{T - R}{T - P}.</annotation></semantics></math></p>
+<p>Whenever the chance of meeting again clears that line, cooperation
+beats cheating. You do not need saints to make honesty and non-violence
+stable. You only need a long enough shadow of the future.</p>
+<p>That single inequality explains why small towns and large cities
+build different tools to get the same result. In a small band of a
+hundred people,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>
+is naturally high because you see the same faces every morning. Cheat
+your neighbor once and nobody lends you a hand in winter. In a city of
+millions, most encounters are between strangers, so raw
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>
+drops near zero. Large societies survive by inventing reputation:
+gossip, brands, credit scores, legal records and shared moral codes.
+Reputation makes a stranger carry their past with them, turning one-shot
+meetings back into a repeated game so the same inequality holds at
+scale.</p>
+<figure id="coop-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Cooperation versus defection phase map as a function of temptation to cheat and chance of meeting again">
+</canvas>
+<p>
+<label for="coop-delta">Chance of meeting again (δ)</label>
+<input id="coop-delta" type="range" min="10" max="95" step="5" value="75" style="vertical-align:middle">
+</p>
+<p>
+<label for="coop-tempt">Temptation to cheat (T)</label>
+<input id="coop-tempt" type="range" min="4" max="10" step="0.5" value="5" style="vertical-align:middle">
+</p>
+<p>
+<output for="coop-delta coop-tempt" aria-live="off">
+</output>
+</p>
+<figcaption>
+Payoffs fixed at mutual cooperation R = 3 and mutual distrust P = 1.
+Left: the phase map separating where cooperation wins (green) from where
+cheating wins (orange). Right: total payoff over 20 rounds for staying
+honest versus cheating on round one and triggering retaliation.
+</figcaption>
+</figure>
+<script src="why-societies-converge-on-the-same-basic-rules.js?v=297b9bf2"></script>
+<p>The model covers basic coordination rules, not every moral question.
+Cultures still disagree sharply over family structure, status, ritual
+and rights, because many different customs can clear the same stability
+bar. And whenever the shadow of the future collapses, as in a dying
+institution, an anonymous online mob or a society expecting war,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>
+falls below the line and trust unravels fast.</p>
+<p>Basic moral rules show up everywhere for the same reason wheels are
+round. Once people have to live together past today, almost nothing else
+works.</p>
+</body>
+</html>

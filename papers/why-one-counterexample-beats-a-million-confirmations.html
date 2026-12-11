@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why One Counterexample Beats a Million Confirmations</title>
+<meta name="description" content="Routine confirmations barely move belief because many competing stories predict them, while a single failed prediction cuts sharply against the hypothesis that made it.">
+<link rel="alternate" type="text/markdown" href="why-one-counterexample-beats-a-million-confirmations.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why One Counterexample Beats a Million Confirmations</h1>
+<p class="claim"><em>Routine confirmations barely move belief because
+many competing stories predict them, while a single failed prediction
+cuts sharply against the hypothesis that made it.</em></p>
+<p>You can spend fifty years counting white swans across Europe and
+still never prove that every swan is white. The first sailor who spots
+one black swan in Australia settles the question in an afternoon. That
+asymmetry is strange when you stop to think about it. Nature makes it
+almost impossible to prove a broad rule by piling up examples, yet hands
+you a clean disproof on a single sighting.</p>
+<p>In pure logic the reason is blunt. A universal claim says every case
+obeys the rule, so confirming it demands checking every case everywhere.
+A single exception breaks “every” on the spot.</p>
+<p>Real life is messier than pure logic because measurements can be
+noisy and single sightings can be mistakes. Even there, the exact same
+asymmetry shows up inside Bayes’ rule. When you observe a piece of
+evidence
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>,
+your odds in favor of a hypothesis
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>H</mi><annotation encoding="application/x-tex">H</annotation></semantics></math>
+update by one multiplier, the likelihood ratio:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo>∣</mo><mi>E</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mo>¬</mo><mi>H</mi><mo>∣</mo><mi>E</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>=</mo><mfrac><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mo>¬</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mo>⋅</mo><mfrac><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo>∣</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo>∣</mo><mo>¬</mo><mi>H</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac{P(H \mid E)}{P(\neg H \mid E)} = \frac{P(H)}{P(\neg H)} \cdot \frac{P(E \mid H)}{P(E \mid \neg H)}.</annotation></semantics></math></p>
+<p>Look closely at that fraction on the right. The top asks how likely
+the evidence is if your idea is right. The bottom asks how likely the
+same evidence is if your idea is wrong.</p>
+<p>Now see why most confirmations are weak. Suppose you think a new
+vitamin prevents colds. Your friend takes it and does not get sick this
+week. If the vitamin works, staying healthy this week is likely (say
+ninety percent). If the vitamin does nothing, staying healthy in any
+random week is also likely (say eighty-five percent). The ratio is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.90</mn><mi>/</mi><mn>0.85</mn><mo>≈</mo><mn>1.06</mn></mrow><annotation encoding="application/x-tex">0.90 / 0.85 \approx 1.06</annotation></semantics></math>.
+You barely learned anything, because a boring world where the vitamin
+does nothing predicts almost the exact same observation.</p>
+<p>Now flip it. Suppose a theory makes a sharp, risky prediction: “This
+medicine cures the infection in ninety-five percent of patients within
+three days.” You give it to a patient and nothing happens. If the theory
+is right, that failure had only a five percent chance. If the medicine
+is useless, failure is routine (say eighty percent). The likelihood
+ratio is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.05</mn><mi>/</mi><mn>0.80</mn><mo>=</mo><mn>1</mn><mi>/</mi><mn>16</mn></mrow><annotation encoding="application/x-tex">0.05 / 0.80 = 1/16</annotation></semantics></math>.
+One clean miss cuts your odds by a factor of sixteen.</p>
+<p>That is why Karl Popper told scientists to hunt for tests that could
+kill their own ideas instead of tests that flatter them. Collecting easy
+confirmations feels productive, like stacking bricks, while each brick
+adds almost zero information. One honest attempt to break the idea tells
+you more in an hour than a hundred friendly examples tell you in a
+year.</p>
+<figure id="falsify-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Posterior belief climbing slowly under routine confirmations versus dropping sharply on a single counterexample">
+</canvas>
+<p>
+<label for="fal-conf">Routine confirmations</label>
+<input id="fal-conf" type="range" min="0" max="40" step="1" value="15" style="vertical-align:middle">
+</p>
+<p>
+<label for="fal-miss">Failed risky predictions</label>
+<input id="fal-miss" type="range" min="0" max="3" step="1" value="1" style="vertical-align:middle">
+</p>
+<p>
+<output for="fal-conf fal-miss" aria-live="off">
+</output>
+</p>
+<figcaption>
+Starting from 50% belief. Each routine confirmation has a weak
+likelihood ratio (1.10) because competing explanations also predict it.
+Each failed risky prediction has a strong ratio (1/12). Watch how many
+easy confirmations it takes to climb, and how fast one sharp miss knocks
+the curve back down.
+</figcaption>
+</figure>
+<script src="why-one-counterexample-beats-a-million-confirmations.js?v=8786f120"></script>
+<p>This does not mean a single messy observation should make you throw
+away a well-tested physical law. When a lab sees a neutrino appear to
+outrun light, the odds of a loose fiber-optic cable are much higher than
+the odds that relativity is broken. You check the cable first. What the
+asymmetry does mean is that evidence is only as strong as what it rules
+out. A prediction that cannot fail cannot teach you anything when it
+succeeds.</p>
+<p>Knowledge grows less like stacking stones and more like carving
+marble. You find out what is true by chipping away what breaks.</p>
+</body>
+</html>

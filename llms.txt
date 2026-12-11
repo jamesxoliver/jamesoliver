@@ -11,6 +11,7 @@
 - [Why Some Systems Last and Others Decay](https://jamesoliver.xyz/papers/why-some-systems-last-and-others-decay.md): A system that removes errors more slowly than they arrive has a lifespan and one that removes them faster has only a half-life.
 - [Simple Rules, Large Outputs](https://jamesoliver.xyz/papers/simple-rules-large-outputs.md): A short rule applied over and over can generate an arbitrarily large and unpredictable output, so an intricate surface never proves an intricate rule.
 - [Why So Many Laws Are Inverse-Square](https://jamesoliver.xyz/papers/why-so-many-laws-are-inverse-square.md): Gravity, electric fields, light and sound all fall off as the inverse square of distance because any conserved flow spreading evenly in three dimensions crosses a sphere whose area grows as the square of its radius.
+- [Deterministic Does Not Mean Predictable](https://jamesoliver.xyz/papers/deterministic-does-not-mean-predictable.md): Even in a fully deterministic system, chaos doubles small measurement errors until the prediction horizon grows only as the logarithm of your precision.
 
 ### Engineering
 
@@ -23,9 +24,11 @@
 ### Mathematics
 
 - [A Wave Is a Circle Seen From the Side](https://jamesoliver.xyz/papers/a-wave-is-a-circle-seen-from-the-side.md): A steady oscillation is circular motion viewed from one axis and Euler’s formula follows from the single fact that a turning point moves perpendicular to its radius.
-- [The Hardest Number to Approximate](https://jamesoliver.xyz/papers/the-hardest-number-to-approximate.md): The golden ratio is the hardest irrational number to approximate with simple fractions, which is why plants use it to pack seeds without lining them up into wasted spokes.
 - [Why Compounding Always Hits a Ceiling](https://jamesoliver.xyz/papers/why-compounding-always-hits-a-ceiling.md): Unconstrained compounding assumes zero drag, while any size-dependent limit bends exponential growth into a ceiling and any volatility drags multiplicative growth below its arithmetic average.
+- [The Hardest Number to Approximate](https://jamesoliver.xyz/papers/the-hardest-number-to-approximate.md): The golden ratio is the hardest irrational number to approximate with simple fractions, which is why plants use it to pack seeds without lining them up into wasted spokes.
 - [Why No Consistent Rulebook Can Prove Everything](https://jamesoliver.xyz/papers/why-no-consistent-rulebook-can-prove-everything.md): Any consistent rulebook strong enough to talk about its own statements can be forced into a diagonal contradiction, proving it can never decide every truth about itself.
+- [Why One Counterexample Beats a Million Confirmations](https://jamesoliver.xyz/papers/why-one-counterexample-beats-a-million-confirmations.md): Routine confirmations barely move belief because many competing stories predict them, while a single failed prediction cuts sharply against the hypothesis that made it.
+- [Why Big Data Finds More Noise Than Signal](https://jamesoliver.xyz/papers/why-big-data-finds-more-noise-than-signal.md): In a large dataset the number of possible pairs grows as the square of the variables, so scanning for patterns without a mechanism produces far more false discoveries than real ones.
 
 ### Biology
 
@@ -35,18 +38,19 @@
 
 ### Psychology
 
-- [Why Subtraction Beats Addition](https://jamesoliver.xyz/papers/why-subtraction-beats-addition.md): We adapt fast to new gains and slowly to ongoing friction, so removing one persistent irritant raises baseline well-being more than adding many pleasures.
 - [Trauma Is an Outdated Calibration](https://jamesoliver.xyz/papers/trauma-is-an-outdated-calibration.md): An alarm tuned to a dangerous room keeps firing in a safe one and fleeing every time it rings stops the brain from ever learning the room changed.
+- [Why Subtraction Beats Addition](https://jamesoliver.xyz/papers/why-subtraction-beats-addition.md): We adapt fast to new gains and slowly to ongoing friction, so removing one persistent irritant raises baseline well-being more than adding many pleasures.
 - [Confidence Is a Feedback Loop](https://jamesoliver.xyz/papers/confidence-is-a-feedback-loop.md): Confidence is updated continuously by how other people respond to your bearing, which means small shifts in how a room treats you can lock into a different steady state.
+- [Why Societies Converge on the Same Basic Rules](https://jamesoliver.xyz/papers/why-societies-converge-on-the-same-basic-rules.md): Societies converge on honesty, reciprocity and non-violence because repeated interaction makes cooperation pay more than cheating whenever people expect to meet again.
 
 ### Epistemology
 
 - [Language Is Compression](https://jamesoliver.xyz/papers/language-is-compression.md): Language cuts a continuous world into discrete words, trading scope for precision and fixing a frame around what gets noticed.
+- [Friction and Thinking](https://jamesoliver.xyz/papers/friction-and-thinking.md): Every communication tool from writing to printing to software draws the same charge because people mistake the effort of encoding a thought for the work of thinking it.
 - [Two Channels in Speech](https://jamesoliver.xyz/papers/two-channels-in-speech.md): Spoken language carries chosen words on one channel and autonomic vocal tone on another, and when the two disagree listeners trust the channel that is harder to fake.
 - [What Writing Is](https://jamesoliver.xyz/papers/what-writing-is.md): Writing stores a pattern of thought in marks that outlive the speaker and let another mind rebuild the thought across centuries.
-- [Friction and Thinking](https://jamesoliver.xyz/papers/friction-and-thinking.md): Every communication tool from writing to printing to software draws the same charge because people mistake the effort of encoding a thought for the work of thinking it.
 
 ### Music
 
-- [Why Two Instruments Playing the Same Note Sound Different](https://jamesoliver.xyz/papers/why-two-instruments-sound-different.md): Instruments playing the same pitch share one fundamental frequency and differ in which integer overtones their physical boundaries allow to survive.
 - [Why Simple Ratios Sound Consonant](https://jamesoliver.xyz/papers/why-simple-ratios-sound-consonant.md): Consonance is overtone alignment rather than energy conservation and no fixed keyboard can tune every interval to pure ratios because powers of three never equal powers of two.
+- [Why Two Instruments Playing the Same Note Sound Different](https://jamesoliver.xyz/papers/why-two-instruments-sound-different.md): Instruments playing the same pitch share one fundamental frequency and differ in which integer overtones their physical boundaries allow to survive.
