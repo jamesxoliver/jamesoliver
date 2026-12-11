@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why So Many Laws Are Inverse-Square</title>
+<meta name="description" content="Gravity, electric fields, light and sound all fall off as the inverse square of distance because any conserved flow spreading evenly in three dimensions crosses a sphere whose area grows as the square of its radius.">
+<link rel="alternate" type="text/markdown" href="why-so-many-laws-are-inverse-square.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why So Many Laws Are Inverse-Square</h1>
+<p class="claim"><em>Gravity, electric fields, light and sound all fall
+off as the inverse square of distance because any conserved flow
+spreading evenly in three dimensions crosses a sphere whose area grows
+as the square of its radius.</em></p>
+<p>Step twice as far from a campfire and the heat on your face drops to
+a quarter. Step twice as far from a speaker in an open field and the
+sound intensity drops to a quarter. Double the distance between two
+planets and the pull of gravity drops to a quarter. Double the distance
+between two electric charges and the force drops to a quarter. Four
+separate branches of physics share the exact same exponent. The question
+is why nature keeps picking
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1/r^2</annotation></semantics></math>
+instead of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>r</mi></mrow><annotation encoding="application/x-tex">1/r</annotation></semantics></math>
+or
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msup><mi>r</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">1/r^3</annotation></semantics></math>.</p>
+<p>The answer is geometry rather than any quirk of light, sound or
+gravity. Anything conserved that radiates evenly outward from a point in
+three-dimensional space must pass through every imaginary sphere
+centered on that point. The total flow stays fixed while the surface
+area of the sphere grows as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>r</mi><mn>2</mn></msup><annotation encoding="application/x-tex">r^2</annotation></semantics></math>,
+so the flow per unit area must fall as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1/r^2</annotation></semantics></math>.</p>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>
+be the total conserved output of a point source per unit time, whether
+watts of light, acoustic power or field lines. Assume the medium neither
+absorbs nor creates the quantity and that the source radiates equally in
+all directions.</p>
+<p><strong>Definition 1.</strong> The <em>intensity</em> (or flux
+density)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">I(r)</annotation></semantics></math>
+at distance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+is the amount of flow crossing each unit of area on the boundary at
+distance
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>.</p>
+<p><strong>Theorem 1.</strong> <em>In
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>-dimensional
+Euclidean space, a conserved isotropic flow from a point source falls
+off as</em></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mi>Q</mi><mrow><msub><mi>S</mi><mi>d</mi></msub><mspace width="0.167em"></mspace><msup><mi>r</mi><mrow><mi>d</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">I(r) = \frac{Q}{S_d\,r^{d-1}}</annotation></semantics></math></p>
+<p><em>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>d</mi></msub><mspace width="0.167em"></mspace><msup><mi>r</mi><mrow><mi>d</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">S_d\,r^{d-1}</annotation></semantics></math>
+is the boundary area of a sphere of radius
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>.
+In three dimensions,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mn>3</mn></msub><mo>=</mo><mn>4</mn><mi>π</mi></mrow><annotation encoding="application/x-tex">S_3 = 4\pi</annotation></semantics></math>
+and</em></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mi>Q</mi><mrow><mn>4</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">I(r) = \frac{Q}{4\pi r^2}.</annotation></semantics></math></p>
+<p><em>Proof.</em> Because the quantity is conserved and nothing is
+absorbed between two concentric spheres of radii
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mn>1</mn></msub><annotation encoding="application/x-tex">r_1</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mn>2</mn></msub><annotation encoding="application/x-tex">r_2</annotation></semantics></math>,
+the total flow crossing both spheres is equal to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Q</mi><annotation encoding="application/x-tex">Q</annotation></semantics></math>.
+By isotropy the intensity is uniform over each sphere, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>⋅</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>S</mi><mi>d</mi></msub><mspace width="0.167em"></mspace><msup><mi>r</mi><mrow><mi>d</mi><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>Q</mi></mrow><annotation encoding="application/x-tex">I(r) \cdot (S_d\,r^{d-1}) = Q</annotation></semantics></math>.
+Dividing by the boundary area gives
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>Q</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>S</mi><mi>d</mi></msub><mspace width="0.167em"></mspace><msup><mi>r</mi><mrow><mi>d</mi><mo>−</mo><mn>1</mn></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">I(r) = Q/(S_d\,r^{d-1})</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
+<p><strong>Corollary 1.</strong> <em>Confining the flow to fewer
+dimensions changes the exponent immediately.</em></p>
+<p>Drop a pebble into a flat pond. The ripple spreads across a
+two-dimensional surface whose boundary is a circle of circumference
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>π</mi><mi>r</mi></mrow><annotation encoding="application/x-tex">2\pi r</annotation></semantics></math>,
+so the wave’s energy per unit length falls as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>r</mi></mrow><annotation encoding="application/x-tex">1/r</annotation></semantics></math>
+(and its height, the square root of energy, falls as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mi>r</mi></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt{r}</annotation></semantics></math>).
+Send a signal down a one-dimensional wire or optical fiber whose
+cross-section stays constant
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>r</mi><mn>0</mn></msup><annotation encoding="application/x-tex">r^0</annotation></semantics></math>)
+and geometric spreading vanishes, leaving only material absorption.</p>
+<p><strong>Corollary 2.</strong> <em>Where the exponent departs from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1/r^2</annotation></semantics></math>
+in open three-dimensional space, something is either absorbing the flow
+or shaping the source.</em></p>
+<p>A laser beam avoids
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1/r^2</annotation></semantics></math>
+over short distances because it is collimated rather than isotropic,
+though diffraction eventually widens every beam into an inverse-square
+cone at far enough range. Light in fog falls faster than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1/r^2</annotation></semantics></math>
+because droplets absorb and scatter energy out of the beam. The strong
+nuclear force falls exponentially because its carrier particles have
+mass and decay over short distances.</p>
+<figure id="invsq-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A conserved cone of rays spreading across expanding shells in three dimensions or two dimensions">
+</canvas>
+<p>
+<label for="invsq-dim">Space</label>
+<select id="invsq-dim" style="vertical-align:middle"><option value="3" selected>3D
+open space (1/r²)</option><option value="2">2D flat surface
+(1/r)</option></select>
+</p>
+<p>
+<label for="invsq-r">Distance r</label>
+<input id="invsq-r" type="range" min="1" max="5" step="0.1" value="2" style="vertical-align:middle">
+</p>
+<p>
+<output for="invsq-dim invsq-r" aria-live="off">
+</output>
+</p>
+<figcaption>
+The same fixed bundle of rays leaves the source on the left. At distance
+r in three dimensions the bundle spreads over r² unit patches, cutting
+intensity to 1/r². Switch to a two-dimensional surface and the bundle
+spreads over r segments, cutting intensity to 1/r.
+</figcaption>
+</figure>
+<script src="why-so-many-laws-are-inverse-square.js?v=b2867501"></script>
+<p>The theorem assumes flat Euclidean space, an isotropic point source
+and a conserved quantity. Near a large extended source such as a glowing
+wall or an infinite wire, the geometry is planar or cylindrical until
+you step far enough away for the source to look like a point. The law
+would fail if a conserved, massless, isotropic field in open
+three-dimensional space fell off at a power other than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">1/r^2</annotation></semantics></math>,
+which is why precision tests of the inverse-square law of gravity are
+used to search for extra spatial dimensions.</p>
+<p>Light, sound, gravity and charge share the same exponent because they
+all travel through the same three-dimensional room.</p>
+</body>
+</html>

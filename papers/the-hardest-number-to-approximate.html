@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hardest Number to Approximate</title>
+<meta name="description" content="The golden ratio is the hardest irrational number to approximate with simple fractions, which is why plants use it to pack seeds without lining them up into wasted spokes.">
+<link rel="alternate" type="text/markdown" href="the-hardest-number-to-approximate.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>The Hardest Number to Approximate</h1>
+<p class="claim"><em>The golden ratio is the hardest irrational number
+to approximate with simple fractions, which is why plants use it to pack
+seeds without lining them up into wasted spokes.</em></p>
+<p>Look closely at the center of a sunflower head. Hundreds of seeds sit
+packed edge to edge with no radial gaps and no crowding at the rim. Each
+new seed grows at the center and gets pushed outward after a fixed turn
+angle from the seed before it. If the plant turned by a quarter of a
+circle
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>90</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">90^\circ</annotation></semantics></math>),
+every fourth seed would land on the same ray and the head would form
+four thin spokes separated by empty wedges. The question is which single
+turn angle avoids spokes better than every other.</p>
+<p>The answer is the golden angle, roughly
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mn>137.508</mn><mo>∘</mo></msup><annotation encoding="application/x-tex">137.508^\circ</annotation></semantics></math>,
+which is a full turn divided by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>ϕ</mi><mn>2</mn></msup><annotation encoding="application/x-tex">\phi^2</annotation></semantics></math>
+where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><msqrt><mn>5</mn></msqrt><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mo>≈</mo><mn>1.618</mn></mrow><annotation encoding="application/x-tex">\phi = (1 + \sqrt{5})/2 \approx 1.618</annotation></semantics></math>.
+The reason has nothing to do with beauty or mysticism. It is a theorem
+about fractions:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math>
+is the irrational number that stays farthest away from every simple
+fraction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mi>/</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">p/q</annotation></semantics></math>.</p>
+<p>Any positive real number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+can be written as a continued fraction by repeatedly taking its integer
+part and inverting the remainder:</p>
+<p><span class="math display">$$x = a_0 + \cfrac{1}{a_1 + \cfrac{1}{a_2
++ \cfrac{1}{a_3 + \cdots}}}$$</span></p>
+<p>Truncating this chain produces the best rational approximations
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mi>/</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">p/q</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>.
+A large denominator
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>a</mi><mi>k</mi></msub><annotation encoding="application/x-tex">a_k</annotation></semantics></math>
+means the remainder was tiny, so the fraction just before it was a close
+hit.</p>
+<p><strong>Definition 1.</strong> The <em>golden ratio</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math>
+is the unique positive solution to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ϕ</mi><mo>=</mo><mn>1</mn><mo>+</mo><mn>1</mn><mi>/</mi><mi>ϕ</mi></mrow><annotation encoding="application/x-tex">\phi = 1 + 1/\phi</annotation></semantics></math>,
+whose continued fraction has every denominator equal to one:</p>
+<p><span class="math display">$$\phi = 1 + \cfrac{1}{1 + \cfrac{1}{1 +
+\cfrac{1}{1 + \cdots}}}.$$</span></p>
+<p><strong>Theorem 1 (Hurwitz).</strong> <em>For every irrational number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>,
+there are infinitely many fractions
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mi>/</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">p/q</annotation></semantics></math>
+satisfying</em></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">|</mo><mi>x</mi><mo>−</mo><mfrac><mi>p</mi><mi>q</mi></mfrac><mo stretchy="true" form="postfix">|</mo></mrow><mo>&lt;</mo><mfrac><mn>1</mn><mrow><msqrt><mn>5</mn></msqrt><mspace width="0.167em"></mspace><msup><mi>q</mi><mn>2</mn></msup></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\left|x - \frac{p}{q}\right| &lt; \frac{1}{\sqrt{5}\,q^2}.</annotation></semantics></math></p>
+<p><em>No larger constant than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mn>5</mn></msqrt><annotation encoding="application/x-tex">\sqrt{5}</annotation></semantics></math>
+works for all irrationals. The number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math>
+is the one that forces this worst-case bound.</em></p>
+<p>Because every integer
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>a</mi><mi>k</mi></msub><annotation encoding="application/x-tex">a_k</annotation></semantics></math>
+in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math>’s
+continued fraction is as small as a positive integer can be, its
+remainders are always as large as possible. Stopping the chain at any
+step gives a ratio of consecutive Fibonacci numbers
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>1</mn><mo>,</mo><mn>2</mn><mi>/</mi><mn>1</mn><mo>,</mo><mn>3</mn><mi>/</mi><mn>2</mn><mo>,</mo><mn>5</mn><mi>/</mi><mn>3</mn><mo>,</mo><mn>8</mn><mi>/</mi><mn>5</mn><mo>,</mo><mn>13</mn><mi>/</mi><mn>8</mn><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">1/1, 2/1, 3/2, 5/3, 8/5, 13/8, \dots</annotation></semantics></math>),
+which converges more slowly than the continued fraction of any other
+irrational number.</p>
+<p><strong>Corollary 1.</strong> <em>Turning by the golden angle packs
+new growth more uniformly than any other fixed angle.</em></p>
+<p>Suppose a plant places seed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+at angle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mi>θ</mi></mrow><annotation encoding="application/x-tex">n\theta</annotation></semantics></math>
+and radius proportional to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>n</mi></msqrt><annotation encoding="application/x-tex">\sqrt{n}</annotation></semantics></math>
+so each seed gets equal area. Whenever
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mi>/</mi><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\theta / 360^\circ</annotation></semantics></math>
+lies close to a simple fraction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mi>/</mi><mi>q</mi></mrow><annotation encoding="application/x-tex">p/q</annotation></semantics></math>,
+seeds separated by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+steps line up into
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>
+curved or straight spokes, leaving gaps between them. Choosing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mo>=</mo><msup><mn>360</mn><mo>∘</mo></msup><mi>/</mi><msup><mi>ϕ</mi><mn>2</mn></msup><mo>≈</mo><msup><mn>137.508</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\theta = 360^\circ / \phi^2 \approx 137.508^\circ</annotation></semantics></math>
+keeps
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>θ</mi><mi>/</mi><msup><mn>360</mn><mo>∘</mo></msup></mrow><annotation encoding="application/x-tex">\theta/360^\circ</annotation></semantics></math>
+as far as possible from every low-denominator fraction at once. As the
+head grows, the eye sees twin sets of spirals whose counts are
+consecutive Fibonacci numbers (such as 21 and 34, or 34 and 55), because
+those are the least-bad rational hits along the way.</p>
+<figure id="phi-figure">
+<canvas style="width:100%;aspect-ratio:1.9/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Three hundred seeds placed at a chosen turn angle showing spokes at rational angles and uniform packing at the golden angle">
+</canvas>
+<p>
+<label for="phi-preset">Preset</label>
+<select id="phi-preset" style="vertical-align:middle"><option value="137.508" selected>Golden
+angle (137.508°)</option><option value="120">One third turn
+(120°)</option><option value="144">Two fifths turn
+(144°)</option><option value="135">Three eighths turn
+(135°)</option><option value="137.0">Near golden
+(137.0°)</option><option value="138.0">Near golden
+(138.0°)</option></select>
+</p>
+<p>
+<label for="phi-angle">Turn angle</label>
+<input id="phi-angle" type="range" min="110" max="160" step="0.1" value="137.5" style="vertical-align:middle">
+</p>
+<p>
+<output for="phi-preset phi-angle" aria-live="off">
+</output>
+</p>
+<figcaption>
+Three hundred seeds placed at radius proportional to √n and angle n
+times the turn angle. Move the slider even half a degree off 137.5° and
+curved spokes open up. At exact simple fractions like 120° or 144°, the
+whole head collapses into straight lines.
+</figcaption>
+</figure>
+<script src="the-hardest-number-to-approximate.js?v=756c2030"></script>
+<p>The golden ratio does not govern everything spiral. Nautilus shells,
+hurricanes and spiral galaxies do not grow at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ϕ</mi><annotation encoding="application/x-tex">\phi</annotation></semantics></math>.
+The theorem explains phyllotaxis in sunflowers, pinecones and leaf
+arrangements because packing discrete elements around a center penalizes
+rational alignment. It would be false if another fixed turn angle
+produced tighter uniform packing across arbitrary seed counts than
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>360</mn><mo>∘</mo></msup><mi>/</mi><msup><mi>ϕ</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">360^\circ/\phi^2</annotation></semantics></math>,
+which direct computation refutes.</p>
+<p>Sunflowers do not know geometry. They simply avoid lining up. The
+golden ratio is the number that refuses to line up with any
+fraction.</p>
+</body>
+</html>
