@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trauma Is an Outdated Calibration</title>
+<meta name="description" content="An alarm tuned to a dangerous room keeps firing in a safe one and fleeing every time it rings stops the brain from ever learning the room changed.">
+<link rel="alternate" type="text/markdown" href="trauma-is-an-outdated-calibration.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Trauma Is an Outdated Calibration</h1>
+<p class="claim"><em>An alarm tuned to a dangerous room keeps firing in
+a safe one and fleeing every time it rings stops the brain from ever
+learning the room changed.</em></p>
+<p>A smoke detector mounted over a stove goes off every time you sear a
+steak. Nothing is wrong with its circuit. Whoever set its threshold
+cared far more about missing a fire than about waving a towel at toast.
+A person who grew up in an unpredictable house carries the same kind of
+calibration. A raised voice, a late reply or a closed door sets off the
+alarm even in a safe room. The question is why an alarm set in one
+decade keeps ringing in another.</p>
+<p>The answer is two rules working together. First, when missing a
+threat costs far more than a false alarm, the rational threshold sits
+near zero. Second, when the alarm makes you flee, appease or shut down,
+you leave before finding out whether the cue was harmless. Every
+avoidance spares you discomfort in the moment and censors the evidence
+that would have updated the threshold.</p>
+<p>We model a cue whose meaning is uncertain. Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>
+be the brain’s prior probability that the cue signals danger. Missing a
+real threat carries a cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">s</mi></mrow></msub><annotation encoding="application/x-tex">C_{\mathrm{miss}}</annotation></semantics></math>
+and reacting to a false alarm carries a cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mrow><mi mathvariant="normal">f</mi><mi mathvariant="normal">a</mi></mrow></msub><annotation encoding="application/x-tex">C_{\mathrm{fa}}</annotation></semantics></math>,
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>&gt;</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">f</mi><mi mathvariant="normal">a</mi></mrow></msub></mrow><annotation encoding="application/x-tex">C_{\mathrm{miss}} &gt; C_{\mathrm{fa}}</annotation></semantics></math>.</p>
+<p><strong>Definition 1.</strong> The <em>alarm threshold</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>p</mi><mo>*</mo></msup><annotation encoding="application/x-tex">p^*</annotation></semantics></math>
+is the probability of danger above which reacting costs less in
+expectation than staying still.</p>
+<p><strong>Theorem 1.</strong> <em>The expected-cost-minimizing alarm
+threshold is</em></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>p</mi><mo>*</mo></msup><mo>=</mo><mfrac><msub><mi>C</mi><mrow><mi mathvariant="normal">f</mi><mi mathvariant="normal">a</mi></mrow></msub><mrow><msub><mi>C</mi><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>+</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">f</mi><mi mathvariant="normal">a</mi></mrow></msub></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">p^* = \frac{C_{\mathrm{fa}}}{C_{\mathrm{miss}} + C_{\mathrm{fa}}}.</annotation></semantics></math></p>
+<p><em>Proof.</em> Staying still risks the threat and has expected cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mspace width="0.167em"></mspace><msub><mi>C</mi><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">s</mi></mrow></msub></mrow><annotation encoding="application/x-tex">p\,C_{\mathrm{miss}}</annotation></semantics></math>.
+Reacting pays the false-alarm cost when the cue is safe, with expected
+cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>C</mi><mrow><mi mathvariant="normal">f</mi><mi mathvariant="normal">a</mi></mrow></msub></mrow><annotation encoding="application/x-tex">(1 - p)\,C_{\mathrm{fa}}</annotation></semantics></math>.
+Reacting is cheaper whenever
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>C</mi><mrow><mi mathvariant="normal">f</mi><mi mathvariant="normal">a</mi></mrow></msub><mo>&lt;</mo><mi>p</mi><mspace width="0.167em"></mspace><msub><mi>C</mi><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">s</mi></mrow></msub></mrow><annotation encoding="application/x-tex">(1 - p)\,C_{\mathrm{fa}} &lt; p\,C_{\mathrm{miss}}</annotation></semantics></math>,
+which rearranges to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&gt;</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">f</mi><mi mathvariant="normal">a</mi></mrow></msub><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">s</mi></mrow></msub><mo>+</mo><msub><mi>C</mi><mrow><mi mathvariant="normal">f</mi><mi mathvariant="normal">a</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">p &gt; C_{\mathrm{fa}} / (C_{\mathrm{miss}} + C_{\mathrm{fa}})</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
+<p>When missing a threat costs ninety-nine times as much as a false
+alarm, the optimal system fires whenever the chance of danger exceeds
+one percent. In a dangerous childhood, where a missed blow or a sudden
+blowup carries a steep cost, hypervigilance is sound calibration. The
+logic is intact. Only the room changes.</p>
+<p><strong>Corollary 1.</strong> <em>If the person avoids the situation
+whenever the alarm fires, moving to a safe room cannot update the
+prior.</em></p>
+<p><em>Proof.</em> Suppose the environment shifts so the cue is now
+safe. If the person flees whenever the alarm rings, the observation is
+only that they fled and survived. That happens with probability one
+whether the cue was dangerous or safe, so the likelihood ratio of the
+observation is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mn>1</mn><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">1/1 = 1</annotation></semantics></math>.
+By Bayes’ rule the posterior equals the prior,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>p</mi><mi>t</mi></msub></mrow><annotation encoding="application/x-tex">p_{t+1} = p_t</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
+<p>Avoidance turns a safe room into a mirror of the old one. A person
+who leaves every party early never learns that staying was safe. A
+person who pushes partners away before they can leave never observes
+someone staying. The calibration locks itself in place by censoring its
+own test data.</p>
+<p><strong>Corollary 2.</strong> <em>Lowering the alarm requires
+uncensored safe trials rather than verbal argument.</em></p>
+<p>Telling a person that the room is safe updates what they can say out
+loud. Threat conditioning updates on prediction error, which is the gap
+between expecting harm and observing none. Staying through a cue while
+the alarm rings and seeing nothing bad follow delivers a likelihood
+ratio below one and pulls
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>p</mi><mi>t</mi></msub><annotation encoding="application/x-tex">p_t</annotation></semantics></math>
+down. Each safe stay lowers the next alarm a little further.</p>
+<figure id="trauma-figure">
+<canvas style="width:100%;aspect-ratio:2.1/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Optimal alarm threshold and threat belief over twenty safe encounters under avoidance versus staying">
+</canvas>
+<p>
+<label for="trauma-cost">Cost of missing a threat</label>
+<input id="trauma-cost" type="range" min="1" max="50" step="1" value="20" style="vertical-align:middle">
+</p>
+<p>
+<label for="trauma-stay">Chance of staying through alarm</label>
+<input id="trauma-stay" type="range" min="0" max="100" step="5" value="25" style="vertical-align:middle">
+</p>
+<p>
+<output for="trauma-cost trauma-stay" aria-live="off">
+</output>
+</p>
+<figcaption>
+Left: the optimal alarm threshold drops as missing a threat grows more
+costly than a false alarm. Right: twenty encounters in a safe room.
+Fleeing every time the alarm rings (dashed) freezes the threat belief in
+place. Staying through the cue (solid) lets safe observations pull the
+belief down.
+</figcaption>
+</figure>
+<script src="trauma-is-an-outdated-calibration.js?v=369b145e"></script>
+<p>The model covers learned threat responses: hypervigilance, phobias,
+relational withdrawal and triggered stress loops. It does not cover
+brain injury, genetic mood disorders or threats that are still present,
+where fleeing is still the right move. It would be false if people in
+safe environments reliably lowered their threat sensitivity through pure
+avoidance without exposure, or if raising the cost of a missed threat
+failed to lower detection thresholds in signal-detection
+experiments.</p>
+<p>The alarm is loud because it was tuned to save you once and you have
+never stayed in the room long enough to retune it.</p>
+</body>
+</html>

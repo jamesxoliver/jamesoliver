@@ -24,6 +24,12 @@
 - [The Particle Size Principle](https://jamesoliver.xyz/papers/particle-size-principle.md): Cutting a fixed mass of food into smaller particles multiplies its surface area as 3/r, accelerating enzymatic digestion and nutrient delivery past the rates human chewing evolved to produce.
 - [The Portable Equator](https://jamesoliver.xyz/papers/the-portable-equator.md): Humans are equatorial primates whose naked bodies require 27 to 31 degrees Celsius and bright daytime light, so living at high latitudes or indoors depends on carrying an artificial equator around the body.
 
+### Psychology
+
+- [Trauma Is an Outdated Calibration](https://jamesoliver.xyz/papers/trauma-is-an-outdated-calibration.md): An alarm tuned to a dangerous room keeps firing in a safe one and fleeing every time it rings stops the brain from ever learning the room changed.
+- [Why Subtraction Beats Addition](https://jamesoliver.xyz/papers/why-subtraction-beats-addition.md): We adapt fast to new gains and slowly to ongoing friction, so removing one persistent irritant raises baseline well-being more than adding many pleasures.
+- [Confidence Is a Feedback Loop](https://jamesoliver.xyz/papers/confidence-is-a-feedback-loop.md): Confidence is updated continuously by how other people respond to your bearing, which means small shifts in how a room treats you can lock into a different steady state.
+
 ### Epistemology
 
 - [Language Is Compression](https://jamesoliver.xyz/papers/language-is-compression.md): Language cuts a continuous world into discrete words, trading scope for precision and fixing a frame around what gets noticed.

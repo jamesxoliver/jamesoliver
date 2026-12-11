@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidence Is a Feedback Loop</title>
+<meta name="description" content="Confidence is updated continuously by how other people respond to your bearing, which means small shifts in how a room treats you can lock into a different steady state.">
+<link rel="alternate" type="text/markdown" href="confidence-is-a-feedback-loop.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Confidence Is a Feedback Loop</h1>
+<p class="claim"><em>Confidence is updated continuously by how other
+people respond to your bearing, which means small shifts in how a room
+treats you can lock into a different steady state.</em></p>
+<p>Watch a president walk down a hallway in the White House and watch a
+first-time visitor walk down the same hallway. Their posture, pace and
+eye contact look like two different species of human being. It is
+tempting to think the president was born with an internal reserve of
+confidence that the visitor lacks. Now watch what happens around them.
+Every person in the hallway stands, clears the path and defers before
+the president says a word. The visitor meets polite indifference. The
+question is how much of confidence lives inside a person and how much
+lives in the loop between a person and the room.</p>
+<p>Confidence is calibrated by social feedback. Your bearing shapes how
+other people respond to you. Their response updates your expectation of
+where you stand, which shapes your bearing in the next room. When the
+room amplifies small cues of bearing, the loop has two stable steady
+states. Two people with the same temperament can settle into opposite
+bearings simply because their histories pushed them to opposite sides of
+the tipping point.</p>
+<p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mi>t</mi></msub><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">c_t \in [0, 1]</annotation></semantics></math>
+be a person’s outward bearing at interaction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+and let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>t</mi></msub><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">r_t \in [0, 1]</annotation></semantics></math>
+be the room’s response, from dismissal to deference. We model the room’s
+response as an increasing S-shaped function of bearing plus an external
+bias
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+from visible status, role, build or familiarity:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>c</mi><mo>,</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mi>−</mi><mi>k</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>c</mi><mo>+</mo><mi>b</mi><mo>−</mo><mn>0.5</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">r(c, b) = \frac{1}{1 + e^{-k(c + b - 0.5)}}</annotation></semantics></math></p>
+<p>where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k &gt; 0</annotation></semantics></math>
+measures how steeply the room amplifies bearing. After each interaction
+the person updates their bearing toward the room’s response at learning
+rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi><mo>∈</mo><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="false" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">\alpha \in (0, 1]</annotation></semantics></math>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>α</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>c</mi><mi>t</mi></msub><mo>+</mo><mi>α</mi><mspace width="0.167em"></mspace><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>c</mi><mi>t</mi></msub><mo>,</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">c_{t+1} = (1 - \alpha)\,c_t + \alpha\,r(c_t, b).</annotation></semantics></math></p>
+<p><strong>Definition 1.</strong> A <em>steady bearing</em> is a fixed
+point
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>c</mi><mo>*</mo></msup><annotation encoding="application/x-tex">c^*</annotation></semantics></math>
+where the room’s response matches the bearing that produced it,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>c</mi><mo>*</mo></msup><mo>,</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>c</mi><mo>*</mo></msup></mrow><annotation encoding="application/x-tex">r(c^*, b) = c^*</annotation></semantics></math>.</p>
+<p><strong>Theorem 1.</strong> <em>When the room’s amplification exceeds
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">k = 4</annotation></semantics></math>,
+the unbiased loop
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b = 0</annotation></semantics></math>)
+splits into two stable steady bearings separated by an unstable tipping
+point at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">c = 0.5</annotation></semantics></math>.</em></p>
+<p><em>Proof.</em> At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b = 0</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0.5</mn></mrow><annotation encoding="application/x-tex">r(0.5, 0) = 0.5</annotation></semantics></math>
+is always a fixed point. Its slope there is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mi>′</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0.5</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>k</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">r&#39;(0.5, 0) = k/4</annotation></semantics></math>.
+When
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">k &gt; 4</annotation></semantics></math>,
+the slope exceeds one, so small departures from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.5</mn><annotation encoding="application/x-tex">0.5</annotation></semantics></math>
+grow on each step and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.5</mn><annotation encoding="application/x-tex">0.5</annotation></semantics></math>
+is unstable. Since
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">r(0, 0) &gt; 0</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">r(1, 0) &lt; 1</annotation></semantics></math>
+while
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+is continuous and bounded in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0, 1)</annotation></semantics></math>,
+the curve crosses the line
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">r = c</annotation></semantics></math>
+again once below
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.5</mn><annotation encoding="application/x-tex">0.5</annotation></semantics></math>
+and once above
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.5</mn><annotation encoding="application/x-tex">0.5</annotation></semantics></math>,
+each with slope below one, giving two stable attractors.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
+<p><strong>Corollary 1.</strong> <em>Changing how the room treats you
+shifts the steady state without changing your temperament.</em></p>
+<p>Lifting weights, wearing a uniform, holding a title or moving into a
+room that respects your craft raises the external bias
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>.
+People make space on the sidewalk, listen without interrupting and meet
+your eye. That shifts the curve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>c</mi><mo>,</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">r(c, b)</annotation></semantics></math>
+upward. Once
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+passes a critical threshold, the low steady state disappears and the
+loop climbs on its own toward the high one. The confidence feels
+internal because you experience it from the inside, even though the room
+carried half the loop.</p>
+<p><strong>Corollary 2.</strong> <em>Near either steady state, a
+feedback loop looks like a fixed personality trait.</em></p>
+<p>Because both attractors are stable, a single good day or a single bad
+interaction decays back toward
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>c</mi><mo>*</mo></msup><annotation encoding="application/x-tex">c^*</annotation></semantics></math>.
+From the outside a person appears permanently shy or permanently
+commanding, even though both states are maintained interaction by
+interaction.</p>
+<figure id="confidence-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Cobweb diagram of bearing versus room response showing two stable attractors">
+</canvas>
+<p>
+<label for="conf-start">Starting bearing</label>
+<input id="conf-start" type="range" min="5" max="95" step="5" value="40" style="vertical-align:middle">
+</p>
+<p>
+<label for="conf-bias">Room bias (status, build, title)</label>
+<input id="conf-bias" type="range" min="-30" max="30" step="2" value="0" style="vertical-align:middle">
+</p>
+<p>
+<output for="conf-start conf-bias" aria-live="off">
+</output>
+</p>
+<figcaption>
+The S-curve is the room’s response as a function of bearing. Solid dots
+are stable steady bearings and the open circle is the tipping point.
+Drag the starting bearing across the tipping point, or raise the room
+bias until the lower trap vanishes.
+</figcaption>
+</figure>
+<script src="confidence-is-a-feedback-loop.js?v=69640235"></script>
+<p>The loop is not the whole story. Temperament, sleep, health and
+private competence shift both the starting bearing and the learning rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math>.
+People with deep internal standards weight external feedback less
+heavily. The claim would be false if sustained changes in social
+deference, inclusion or status cues produced no measurable change in
+posture, vocal steadiness or self-rated confidence.</p>
+<p>The president walks like a president because ten thousand rooms have
+answered him like one.</p>
+</body>
+</html>
