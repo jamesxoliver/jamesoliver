@@ -26,9 +26,9 @@
 
 ### Psychology
 
+- [Confidence Is a Feedback Loop](https://jamesoliver.xyz/papers/confidence-is-a-feedback-loop.md): Confidence is updated continuously by how other people respond to your bearing, which means small shifts in how a room treats you can lock into a different steady state.
 - [Trauma Is an Outdated Calibration](https://jamesoliver.xyz/papers/trauma-is-an-outdated-calibration.md): An alarm tuned to a dangerous room keeps firing in a safe one and fleeing every time it rings stops the brain from ever learning the room changed.
 - [Why Subtraction Beats Addition](https://jamesoliver.xyz/papers/why-subtraction-beats-addition.md): We adapt fast to new gains and slowly to ongoing friction, so removing one persistent irritant raises baseline well-being more than adding many pleasures.
-- [Confidence Is a Feedback Loop](https://jamesoliver.xyz/papers/confidence-is-a-feedback-loop.md): Confidence is updated continuously by how other people respond to your bearing, which means small shifts in how a room treats you can lock into a different steady state.
 
 ### Epistemology
 
