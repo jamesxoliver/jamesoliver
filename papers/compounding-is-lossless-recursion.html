@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compounding Is Lossless Recursion</title>
+<meta name="description" content="Compounding is lossless recursion, which physical reactions cannot sustain because every cycle leaks energy, while money is an abstracted ledger that can run near zero friction.">
+<link rel="alternate" type="text/markdown" href="compounding-is-lossless-recursion.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Compounding Is Lossless Recursion</h1>
+<p class="claim"><em>Compounding is lossless recursion, which physical
+reactions cannot sustain because every cycle leaks energy, while money
+is an abstracted ledger that can run near zero friction.</em></p>
+<p>People call compound interest the eighth wonder of the world as if
+money hides some secret law of nature. Strip away the mystique and
+compounding is just recursion where the output of step
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+becomes the input of step
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n + 1</annotation></semantics></math>
+with zero leakage:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>x</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">x_{n+1} = (1 + r)\,x_n</annotation></semantics></math></p>
+<p>Pure compounding never happens in physical reality. Every real
+physical reaction loses energy on every cycle. A fire radiates waste
+heat and runs out of wood. A rolling snowball drags against friction and
+runs out of hill. A colony of bacteria burns calories staying alive,
+crowds its own flask and runs out of sugar. Add any real per-cycle loss
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
+or finite carrying ceiling
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+and physical recursion leaks, slows and flattens:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>x</mi><mi>n</mi></msub><mo>+</mo><mi>r</mi><mspace width="0.167em"></mspace><msub><mi>x</mi><mi>n</mi></msub><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mfrac><msub><mi>x</mi><mi>n</mi></msub><mi>K</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><mi>λ</mi><mspace width="0.167em"></mspace><msub><mi>x</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">x_{n+1} = x_n + r\,x_n\!\left(1 - \frac{x_n}{K}\right) - \lambda\,x_n</annotation></semantics></math></p>
+<p>Money is different because a financial ledger is an abstracted
+system. Adding a zero to an account balance does not generate friction,
+radiate heat or bump into physical walls on the paper itself. Watch a
+balance grow at five percent a year on a screen and it looks like it can
+climb forever. That is why finance is the one place humans think they
+are watching lossless recursion run uninterrupted for decades.</p>
+<figure id="lossless-rec">
+<canvas width="640" height="300" aria-label="Interactive comparison of lossless abstract recursion versus leaky physical recursion">
+</canvas>
+<p>
+<label for="lr-rate">Recursion rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+(<span id="lr-rate-val">15%</span> per cycle):</label>
+<input id="lr-rate" type="range" min="5" max="30" step="1" value="15">
+</p>
+<p>
+<label for="lr-leak">Physical loss per cycle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
+(<span id="lr-leak-val">6%</span>):</label>
+<input id="lr-leak" type="range" min="0" max="20" step="1" value="6">
+</p>
+<figcaption>
+Blue: lossless recursion on an abstract ledger. Red: the same loop
+paying a per-cycle physical leak and finite capacity limit. Set physical
+loss to zero to watch the two curves merge early before capacity bends
+the physical line.
+</figcaption>
+</figure>
+<script src="compounding-is-lossless-recursion.js?v=9712d9ab"></script>
+<p>Even a ledger cannot escape reality forever. Fees, taxes, inflation,
+leverage blowups and the finite size of the physical economy underneath
+eventually reintroduce leakage into financial compounding too.
+Compounding feels miraculous only because we spend our lives inside
+leaky physical systems and forget how fast recursion runs when you
+remove the drag.</p>
+</body>
+</html>
