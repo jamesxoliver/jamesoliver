@@ -1,5 +1,5 @@
 ---
-subject: epistemology
+subject: language
 claim: Writing stores a pattern of thought in marks that outlive the speaker and let another mind rebuild the thought across centuries.
 ---
 

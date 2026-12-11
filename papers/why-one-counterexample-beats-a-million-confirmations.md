@@ -1,5 +1,5 @@
 ---
-subject: mathematics
+subject: epistemology
 claim: Routine confirmations barely move belief because many competing stories predict them, while a single failed prediction cuts sharply against the hypothesis that made it.
 ---
 

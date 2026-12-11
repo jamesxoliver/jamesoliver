@@ -1,5 +1,5 @@
 ---
-subject: epistemology
+subject: language
 claim: Every communication tool from writing to printing to software draws the same charge because people mistake the effort of encoding a thought for the work of thinking it.
 ---
 

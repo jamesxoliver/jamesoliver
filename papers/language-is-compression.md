@@ -1,5 +1,5 @@
 ---
-subject: epistemology
+subject: language
 claim: Language cuts a continuous world into discrete words, trading scope for precision and fixing a frame around what gets noticed.
 ---
 

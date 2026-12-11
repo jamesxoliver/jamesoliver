@@ -1,5 +1,5 @@
 ---
-subject: epistemology
+subject: language
 claim: Spoken language carries chosen words on one channel and autonomic vocal tone on another, and when the two disagree listeners trust the channel that is harder to fake.
 ---
 

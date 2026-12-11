@@ -1,5 +1,5 @@
 ---
-subject: mathematics
+subject: epistemology
 claim: In a large dataset the number of possible pairs grows as the square of the variables, so scanning for patterns without a mechanism produces far more false discoveries than real ones.
 ---
 
