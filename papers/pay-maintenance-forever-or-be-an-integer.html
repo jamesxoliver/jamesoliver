@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pay Maintenance Forever, or Be an Integer</title>
+<meta name="description" content="Continuous states drift under small noise and require ongoing maintenance, whereas topological integers like winding numbers cannot drift and can only jump across a barrier.">
+<link rel="alternate" type="text/markdown" href="pay-maintenance-forever-or-be-an-integer.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Pay Maintenance Forever, or Be an Integer</h1>
+<p class="claim"><em>Continuous states drift under small noise and
+require ongoing maintenance, whereas topological integers like winding
+numbers cannot drift and can only jump across a barrier.</em></p>
+<p>Most things that last in nature survive by paying a continuous energy
+bill. A body burns calories every second to hold its temperature steady.
+A crystal sits in a potential well until heat shakes it apart. Any
+quantity that can vary smoothly can also drift smoothly under tiny
+nudges from the environment.</p>
+<p>There is one striking exception: integers locked into the global
+shape of a system. Take a closed rubber band wrapped twice around a
+steel rod. You can shake, stretch, dent or heat that rubber band
+anywhere along its length. None of those local wiggles can turn two
+wraps into
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1.99</mn><annotation encoding="application/x-tex">1.99</annotation></semantics></math>
+wraps. The winding number is an integer:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>∮</mo><mi>d</mi><mi>θ</mi><mo>∈</mo><mi>ℤ</mi></mrow><annotation encoding="application/x-tex">W = \frac{1}{2\pi} \oint d\theta \in \mathbb{Z}</annotation></semantics></math></p>
+<p>Because
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+has no values between
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1</mn><annotation encoding="application/x-tex">1</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>2</mn><annotation encoding="application/x-tex">2</annotation></semantics></math>,
+small local disturbances cannot erode it. To change the count, you have
+to cut the band or pull it over the end of the rod, paying a large
+global energy cost in one shot.</p>
+<figure id="topo-wind">
+<canvas width="640" height="300" aria-label="Interactive closed loop winding around a pole under local noise">
+</canvas>
+<p>
+<label for="tw-wind">Winding number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
+(<span id="tw-wind-val">2</span>):</label>
+<input id="tw-wind" type="range" min="0" max="4" step="1" value="2">
+</p>
+<p>
+<label for="tw-noise">Local wiggle noise (<span
+id="tw-noise-val">35%</span>):</label>
+<input id="tw-noise" type="range" min="0" max="100" step="5" value="35">
+</p>
+<figcaption>
+Crank up the local noise on the loop. Every coordinate drifts wildly,
+while the global winding integer around the center pole stays locked at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>.
+</figcaption>
+</figure>
+<script src="pay-maintenance-forever-or-be-an-integer.js?v=2b085ab1"></script>
+<p>Physics uses this trick at the deepest scales. Quantized vortices in
+superfluids, magnetic flux quanta in superconductors, skyrmions in
+magnets and conserved topological charges in quantum fields all survive
+local thermal noise for the same reason. No local probe can even see the
+integer by looking at one tiny patch of the curve. It lives only in how
+the whole loop glues back onto itself.</p>
+<p>Persistence in a noisy universe comes down to two prices. Pay
+continuous work to fight drift, or encode what matters as an integer
+that noise cannot nudge.</p>
+</body>
+</html>

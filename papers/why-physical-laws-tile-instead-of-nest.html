@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Physical Laws Tile Instead of Nest</title>
+<meta name="description" content="Physical laws do not fail at fixed absolute sizes. They tile reality across boundaries where dimensionless ratios like v/c or the Reynolds number cross one.">
+<link rel="alternate" type="text/markdown" href="why-physical-laws-tile-instead-of-nest.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why Physical Laws Tile Instead of Nest</h1>
+<p class="claim"><em>Physical laws do not fail at fixed absolute sizes.
+They tile reality across boundaries where dimensionless ratios like v/c
+or the Reynolds number cross one.</em></p>
+<p>People often picture physics as Russian nesting dolls: Newtonian
+mechanics is a rough outer shell, relativity sits underneath it and
+quantum mechanics sits underneath that. That picture misses how physical
+laws actually meet.</p>
+<p>No law in physics stops working at an absolute size or speed. An
+electron moving slowly across a room obeys classical electromagnetism
+cleanly. A giant superconducting ring a meter wide obeys quantum phase
+quantization cleanly. What tells you which law governs a system is never
+a raw measurement in meters or seconds. It is a dimensionless ratio
+crossing one:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>v</mi><mi>c</mi></mfrac><mo>∼</mo><mn>1</mn><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mtext mathvariant="normal">Re</mtext><mo>=</mo><mfrac><mrow><mi>ρ</mi><mi>v</mi><mi>L</mi></mrow><mi>μ</mi></mfrac><mo>∼</mo><mn>1</mn><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mfrac><mi>S</mi><mi>ℏ</mi></mfrac><mo>∼</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\frac{v}{c} \sim 1 \qquad\qquad \text{Re} = \frac{\rho v L}{\mu} \sim 1 \qquad\qquad \frac{S}{\hbar} \sim 1</annotation></semantics></math></p>
+<p>When
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mi>/</mi><mi>c</mi><mo>≪</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">v / c \ll 1</annotation></semantics></math>,
+Newtonian mechanics is the exact invariant of that corner of parameter
+space. When
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mi>/</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">v / c</annotation></semantics></math>
+climbs toward one, Lorentz symmetry takes over. When the Reynolds number
+is tiny, fluid motion is smooth and reversible. When it climbs into the
+thousands, turbulence takes over.</p>
+<figure id="laws-tile">
+<canvas width="640" height="300" aria-label="Interactive phase diagram tiled by dimensionless ratios v/c and action/hbar">
+</canvas>
+<p>
+<label for="lt-vc">Speed ratio
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>log</mo><mn>10</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>v</mi><mi>/</mi><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\log_{10}(v / c)</annotation></semantics></math>
+(<span id="lt-vc-val">-6.0</span>):</label>
+<input id="lt-vc" type="range" min="-8" max="0" step="0.2" value="-6">
+</p>
+<p>
+<label for="lt-sh">Action ratio
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>log</mo><mn>10</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>S</mi><mi>/</mi><mi>ℏ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\log_{10}(S / \hbar)</annotation></semantics></math>
+(<span id="lt-sh-val">8.0</span>):</label>
+<input id="lt-sh" type="range" min="0" max="12" step="0.2" value="8">
+</p>
+<figcaption>
+Move the two dimensionless ratios across the grid to see which regime
+owns the physics. The borders sit where ratios approach 1, never at a
+fixed meter or gram.
+</figcaption>
+</figure>
+<script src="why-physical-laws-tile-instead-of-nest.js?v=77649453"></script>
+<p>Because the seams between tiles are singular limits, new phenomena
+are born right on the borders. Turbulence lives at high Reynolds number,
+never in the smooth equations of a single molecule. Phase transitions
+live at the seam where thermal energy matches binding energy.</p>
+<p>Physics is a mosaic of exact local invariants stitched together at
+dimensionless seams. Knowing which law applies starts by dividing one
+scale by another until the units cancel.</p>
+</body>
+</html>

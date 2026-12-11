@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every Truth Is a Count Inside a Denominator</title>
+<meta name="description" content="Every empirical claim is a count divided by a denominator, so changing the reference group can flip a true statistic and the sample size needed to stabilize measures mechanism strength.">
+<link rel="alternate" type="text/markdown" href="every-truth-is-a-count-inside-a-denominator.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Every Truth Is a Count Inside a Denominator</h1>
+<p class="claim"><em>Every empirical claim is a count divided by a
+denominator, so changing the reference group can flip a true statistic
+and the sample size needed to stabilize measures mechanism
+strength.</em></p>
+<p>Suppose Treatment A beats Treatment B for mild cases and Treatment A
+also beats Treatment B for severe cases. Which treatment has the higher
+overall success rate?</p>
+<p>Surprisingly, Treatment B can win overall. If doctors give Treatment
+A mostly to severe cases and Treatment B mostly to mild cases, pooling
+both groups together reverses the headline number. Statisticians call
+this Simpson’s paradox. Nothing was faked. Both numbers are true inside
+their own denominator.</p>
+<p>Every empirical claim is a fraction:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mo>∣</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mtext mathvariant="normal">count</mtext><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> and </mtext><mspace width="0.333em"></mspace></mrow><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mtext mathvariant="normal">count</mtext><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(Y \mid X) = \frac{\text{count}(Y \text{ and } X)}{\text{count}(X)}</annotation></semantics></math></p>
+<p>The denominator
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+is the reference class you chose to stand inside. Change what gets
+included in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+and the fraction can move or even flip sign. Unbounded claims like “X
+works” or “Y is rising” are unfinished fractions missing their bottom
+half.</p>
+<figure id="denom-truth">
+<canvas width="640" height="305" aria-label="Interactive Simpson&#39;s paradox demonstration showing pooled versus split denominators">
+</canvas>
+<p>
+<label for="dt-mix">Share of severe patients assigned to Treatment A
+(<span id="dt-mix-val">85%</span>):</label>
+<input id="dt-mix" type="range" min="15" max="90" step="5" value="85">
+</p>
+<figcaption>
+Treatment A beats B in mild cases (90% vs 85%) and in severe cases (50%
+vs 40%). Slide the case mix and watch the pooled average flip in favor
+of B even though A wins inside every subgroup.
+</figcaption>
+</figure>
+<script src="every-truth-is-a-count-inside-a-denominator.js?v=e0bd292f"></script>
+<p>The denominator also tells you how strong a mechanism is. Drop a
+stone once and it falls. A deterministic law settles in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n = 1</annotation></semantics></math>
+trial. A weak statistical edge takes thousands of trials before the
+ratio stops wandering. The minimum sample size
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+required for a frequency to stabilize is an inverse measure of how
+tightly the cause drives the effect.</p>
+<p>Whenever someone hands you a percentage, ask two questions before
+reacting: what sits in the denominator and how many trials did it take
+to settle?</p>
+</body>
+</html>

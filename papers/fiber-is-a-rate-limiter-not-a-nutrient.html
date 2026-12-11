@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiber Is a Rate Limiter, Not a Nutrient</title>
+<meta name="description" content="Fiber works precisely because your body cannot absorb it, acting as a physical rate limiter that slows glucose arrival to match liver and muscle processing capacity.">
+<link rel="alternate" type="text/markdown" href="fiber-is-a-rate-limiter-not-a-nutrient.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Fiber Is a Rate Limiter, Not a Nutrient</h1>
+<p class="claim"><em>Fiber works precisely because your body cannot
+absorb it, acting as a physical rate limiter that slows glucose arrival
+to match liver and muscle processing capacity.</em></p>
+<p>Nutrition labels list fiber alongside protein, fat and vitamins, so
+most people picture it as one more nutrient your body absorbs and uses.
+The odd fact is the opposite: human enzymes cannot break fiber down into
+fuel. It passes through the small intestine undigested.</p>
+<p>The exact property that disqualifies fiber as a nutrient is what
+makes it useful. It is a mechanical speed bump.</p>
+<p>In a whole apple or intact grain, sugar sits locked inside tough
+plant cell walls. Your gut has to chew, dissolve and slowly extract it
+over hours. Strip the fiber away to make juice or white flour and the
+same grams of sugar hit the bloodstream in minutes. The liver and
+pancreas are rate-limited machines with a fixed peak processing speed
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mo>max</mo></msub><annotation encoding="application/x-tex">R_{\max}</annotation></semantics></math>.
+Feed them the same total load slowly and they stay calm. Dump it all at
+once and blood glucose spikes past
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mo>max</mo></msub><annotation encoding="application/x-tex">R_{\max}</annotation></semantics></math>.</p>
+<figure id="fiber-rate">
+<canvas width="640" height="295" aria-label="Interactive glucose arrival curve with and without fiber rate limiting">
+</canvas>
+<p>
+<label for="fr-fiber">Intact fiber barrier (<span
+id="fr-fiber-val">70%</span>):</label>
+<input id="fr-fiber" type="range" min="0" max="100" step="5" value="70">
+</p>
+<figcaption>
+The total area under the curve (total sugar eaten) never changes.
+Raising the fiber barrier spreads the same dose over a wider window so
+the arrival rate stays under liver processing capacity.
+</figcaption>
+</figure>
+<script src="fiber-is-a-rate-limiter-not-a-nutrient.js?v=3797ff37"></script>
+<p>That also explains why fiber’s benefit is conditional. If you eat
+foods whose natural structure is intact, the rate limiter is already
+built into the package. Fiber becomes an urgent supplement only when
+industrial processing deletes the physical walls from food and turns
+slow fuel into a flood.</p>
+<p>Calling fiber a nutrient misses the mechanism. It is a valve that
+matches the speed of an input to the throughput of the engine receiving
+it.</p>
+</body>
+</html>

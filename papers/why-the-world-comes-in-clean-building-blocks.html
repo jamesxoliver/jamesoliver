@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why the World Comes in Clean Building Blocks</title>
+<meta name="description" content="A composite becomes a stable building block for the next scale up only when its binding energy gap exceeds the ambient thermal noise around it.">
+<link rel="alternate" type="text/markdown" href="why-the-world-comes-in-clean-building-blocks.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why the World Comes in Clean Building Blocks</h1>
+<p class="claim"><em>A composite becomes a stable building block for the
+next scale up only when its binding energy gap exceeds the ambient
+thermal noise around it.</em></p>
+<p>You can do chemistry without solving quarks. You can write software
+without solving electrons. You can design a bridge without tracking
+individual iron atoms. Almost every science works because the level
+below it stays quiet and acts like a simple, rigid brick.</p>
+<p>That silence is bought by an energy gap. When smaller parts bind
+together, they settle into a lower-energy state separated from their
+excited states by a step of size
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mtext mathvariant="normal">gap</mtext></msub><annotation encoding="application/x-tex">E_{\text{gap}}</annotation></semantics></math>.
+Meanwhile, the surrounding environment keeps kicking the structure with
+random thermal energy of scale
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mtext mathvariant="normal">noise</mtext></msub><mo>≈</mo><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><annotation encoding="application/x-tex">E_{\text{noise}} \approx k_B T</annotation></semantics></math>.</p>
+<p>Whether the composite behaves like a clean unit depends on one
+ratio:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mtext mathvariant="normal">gap</mtext></msub><mo>&gt;</mo><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><annotation encoding="application/x-tex">E_{\text{gap}} &gt; k_B T</annotation></semantics></math></p>
+<p>When the gap is much wider than thermal noise, random kicks almost
+never have enough energy to shake the interior awake. The probability of
+an unwanted excitation drops exponentially as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>E</mi><mtext mathvariant="normal">gap</mtext></msub><mi>/</mi><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-E_{\text{gap}} / k_B T}</annotation></semantics></math>.
+The interior freezes out, leaving only a few clean external handles for
+the next scale up to grab.</p>
+<figure id="gap-units">
+<canvas width="640" height="300" aria-label="Interactive energy gap versus ambient thermal noise simulation">
+</canvas>
+<p>
+<label for="gu-gap">Binding energy gap
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mtext mathvariant="normal">gap</mtext></msub><annotation encoding="application/x-tex">E_{\text{gap}}</annotation></semantics></math>
+(<span id="gu-gap-val">10</span>):</label>
+<input id="gu-gap" type="range" min="1" max="20" step="0.5" value="10">
+</p>
+<p>
+<label for="gu-temp">Ambient thermal noise
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><annotation encoding="application/x-tex">k_B T</annotation></semantics></math>
+(<span id="gu-temp-val">2.0</span>):</label>
+<input id="gu-temp" type="range" min="0.5" max="12" step="0.5" value="2">
+</p>
+<figcaption>
+Raise ambient noise toward the binding gap and the Boltzmann excitation
+factor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><msub><mi>E</mi><mtext mathvariant="normal">gap</mtext></msub><mi>/</mi><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow></msup><annotation encoding="application/x-tex">e^{-E_{\text{gap}}/k_B T}</annotation></semantics></math>
+wakes up the interior. Once the gap fails, the clean building block
+melts back into its parts.
+</figcaption>
+</figure>
+<script src="why-the-world-comes-in-clean-building-blocks.js?v=55276213"></script>
+<p>Raise the temperature past the gap and the abstraction breaks. Heat
+water hot enough and molecules split into atoms. Heat atoms hotter and
+electrons strip off into plasma. Heat plasma hotter still and nuclei
+break into protons and neutrons.</p>
+<p>The hierarchy of nature is a staircase of energy gaps. Every layer
+exists as a clean object only inside the temperature band where its own
+walls stand taller than the noise outside.</p>
+</body>
+</html>
