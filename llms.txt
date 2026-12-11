@@ -19,11 +19,15 @@
 - [Renewable Energy Is Nuclear](https://jamesoliver.xyz/papers/renewable-energy-is-nuclear.md): Sunlight, wind, falling water, wood and coal are one source, the fusion of hydrogen in the Sun, reaching us after different delays.
 - [Collect or Release](https://jamesoliver.xyz/papers/collect-or-release.md): We either collect energy already in motion or release energy held in a store and what separates the two is whether the source refills faster than we draw on it.
 
+### Mathematics
+
+- [A Wave Is a Circle Seen From the Side](https://jamesoliver.xyz/papers/a-wave-is-a-circle-seen-from-the-side.md): A steady oscillation is circular motion viewed from one axis and Euler’s formula follows from the single fact that a turning point moves perpendicular to its radius.
+
 ### Biology
 
-- [The Portable Equator](https://jamesoliver.xyz/papers/the-portable-equator.md): Humans are equatorial primates whose naked bodies require 27 to 31 degrees Celsius and bright daytime light, so living at high latitudes or indoors depends on carrying an artificial equator around the body.
-- [The Particle Size Principle](https://jamesoliver.xyz/papers/particle-size-principle.md): Cutting a fixed mass of food into smaller particles multiplies its surface area as 3/r, accelerating enzymatic digestion and nutrient delivery past the rates human chewing evolved to produce.
 - [The Grim Reaper Shuffle](https://jamesoliver.xyz/papers/the-grim-reaper-shuffle.md): A slow sweating biped can outlast a faster panting quadruped in heat because decoupled breathing and eccrine sweat hold heat loss above heat generation at a steady jog.
+- [The Particle Size Principle](https://jamesoliver.xyz/papers/particle-size-principle.md): Cutting a fixed mass of food into smaller particles multiplies its surface area as 3/r, accelerating enzymatic digestion and nutrient delivery past the rates human chewing evolved to produce.
+- [The Portable Equator](https://jamesoliver.xyz/papers/the-portable-equator.md): Humans are equatorial primates whose naked bodies require 27 to 31 degrees Celsius and bright daytime light, so living at high latitudes or indoors depends on carrying an artificial equator around the body.
 
 ### Psychology
 
