@@ -64,9 +64,11 @@
       ctx.strokeStyle = col; ctx.lineWidth = 1.4;
       ctx.strokeRect(tankX, tankT, tankW, tankH);
 
-      ctx.font = '11px sans-serif'; ctx.fillStyle = col; ctx.textAlign = 'center';
-      ctx.textBaseline = 'top'; ctx.fillText('in ' + r, tankX + tankW / 2, 4);
-      ctx.textBaseline = 'bottom'; ctx.fillText('out ' + P, tankX + tankW / 2, H - 2);
+      ctx.font = '11px sans-serif'; ctx.fillStyle = col; ctx.textAlign = 'left';
+      var pipeMid = tankX + tankW / 2;
+      ctx.textBaseline = 'middle';
+      ctx.fillText('in ' + r, pipeMid + (r > 0 ? inW / 2 + 5 : 4), (6 + tankT - 2) / 2);
+      ctx.fillText('out ' + P, pipeMid + (P > 0 ? outW / 2 + 5 : 4), (tankB + 2 + H - 5) / 2);
     }
 
     // Right: 48-hour storage curve
@@ -92,6 +94,12 @@
       else ctx.lineTo(X(pt[0]), Y(pt[1]));
     });
     ctx.stroke();
+
+    if (s > top) {
+      ctx.fillStyle = okCol; ctx.font = '11px sans-serif';
+      ctx.textAlign = 'right'; ctx.textBaseline = 'top';
+      ctx.fillText('>' + top + ' (' + Math.round(s) + ')', R - 2, T + 3);
+    }
 
     // Exhaustion marker
     if (empty !== null && empty > 0) {

@@ -27,11 +27,11 @@ Nearly all of it comes from the fusion of hydrogen in the Sun. Sunlight is that 
 
 The Earth intercepts about 173,000 terawatts of sunlight. Heat rising from within the Earth carries about 47 terawatts, of which roughly half is the decay of uranium, thorium and potassium and the rest is heat left from the Earth's forming. The tides, which draw on the turning of the Earth and the motion of the Moon, carry about 4.
 
-**Corollary 2.** *Renewable names the size of a store and not a kind of source.*
+**Corollary 2.** *Renewable names how long a store lasts.*
 
 Sunlight arrives on Earth as a flow and leaves the Sun as the release of a store that does not refill. The Sun holds hydrogen enough to fuse for about five billion years more. A source is called renewable when its store is so large that its end lies beyond concern. Coal is the same energy in a store that lasts centuries. Uranium is a store of heavy nuclei made in dying and colliding stars before the Earth formed.
 
-**Corollary 3.** *The sources that are collected and the fuels that are burned differ by the delay alone.*
+**Corollary 3.** *The sources that are collected and the fuels that are burned share one origin and differ primarily in how long their energy has waited.*
 
 Coal is sunlight held for hundreds of millions of years and wind is sunlight held for days. The longer the delay the more of the energy sits in a store that can be drawn on at will and the less of it is renewed within a human span.
 

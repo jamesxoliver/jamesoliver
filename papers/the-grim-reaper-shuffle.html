@@ -38,23 +38,23 @@ animal wins.</p>
 balance. Walking is the cheapest human gait at roughly three miles an
 hour, while pushing a walk past about four and a half miles an hour
 spikes energy cost sharply above jogging. Running costs nearly the same
-energy per mile across a wide band of speeds, and at a slow jog the body
+energy per mile across a wide band of speeds. At a slow jog the body
 burns fat reserves that last for days instead of emptying glycogen in
 two hours.</p>
 <p>The decisive gap is heat. Any running animal stays cool only while
 heat loss matches or exceeds heat production at speed
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>Q</mi><mo accent="true">̇</mo></mover><mtext mathvariant="normal">gen</mtext></msub><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><msub><mover><mi>Q</mi><mo accent="true">̇</mo></mover><mtext mathvariant="normal">evap</mtext></msub><mo>+</mo><msub><mover><mi>Q</mi><mo accent="true">̇</mo></mover><mtext mathvariant="normal">conv</mtext></msub></mrow><annotation encoding="application/x-tex">\dot{Q}_{\text{gen}}(v) \le \dot{Q}_{\text{evap}} + \dot{Q}_{\text{conv}}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>Q</mi><mo accent="true">̇</mo></mover><mtext mathvariant="normal">gen</mtext></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>v</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≤</mo><msub><mover><mi>Q</mi><mo accent="true">̇</mo></mover><mtext mathvariant="normal">evap</mtext></msub><mo>+</mo><msub><mover><mi>Q</mi><mo accent="true">̇</mo></mover><mtext mathvariant="normal">conv</mtext></msub></mrow><annotation encoding="application/x-tex">\dot{Q}_{\text{gen}}(v) \le \dot{Q}_{\text{evap}} + \dot{Q}_{\text{conv}}</annotation></semantics></math></p>
 <p>Most four-legged mammals cool themselves by panting. When a quadruped
 gallops, its internal organs shift forward and back with each stride
 like a piston, locking breathing to one breath per stride. Rapid shallow
 panting becomes mechanically impossible during a gallop, so
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mover><mi>Q</mi><mo accent="true">̇</mo></mover><mtext mathvariant="normal">evap</mtext></msub><annotation encoding="application/x-tex">\dot{Q}_{\text{evap}}</annotation></semantics></math>
 drops sharply while
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>Q</mi><mo accent="true">̇</mo></mover><mtext mathvariant="normal">gen</mtext></msub><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\dot{Q}_{\text{gen}}(v)</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mover><mi>Q</mi><mo accent="true">̇</mo></mover><mtext mathvariant="normal">gen</mtext></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>v</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\dot{Q}_{\text{gen}}(v)</annotation></semantics></math>
 surges. To shed heat, the animal has to stop.</p>
 <figure id="shuffle-figure">
-<canvas style="width:100%;aspect-ratio:2.6/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Walk and run cost of transport crossover and heat balance for human versus quadruped">
+<canvas style="width:100%;aspect-ratio:2.1/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Walk and run cost of transport crossover and heat balance for human versus quadruped">
 </canvas>
 <p>
 <label for="shuffle-v">Pursuit speed (mph)</label>
@@ -65,12 +65,13 @@ surges. To shed heat, the animal has to stop.</p>
 </output>
 </p>
 <figcaption>
-Left: human energy cost per mile for walking versus running, crossing
-near 4.5 mph. Right: heat production against cooling capacity in midday
-heat for a sweating human versus a galloping quadruped forced to move.
+Left: human energy cost per kilometer for walking versus running,
+crossing at 4.5 mph. Right: stylized midday heat load relative to
+cooling capacity for a sweating human versus a panting quadruped forced
+into repeated sprints.
 </figcaption>
 </figure>
-<script src="the-grim-reaper-shuffle.js?v=b3d6ae9a"></script>
+<script src="the-grim-reaper-shuffle.js?v=d57c6641"></script>
 <p>A human biped decouples breathing from stride and dumps heat across
 millions of eccrine sweat glands covering nearly hairless skin. Elastic
 tendons in the foot and ankle return roughly a third to half of the
@@ -83,7 +84,7 @@ running and cannot rest long enough between sprints to dump the stored
 heat. Its core temperature climbs past
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>42</mn><mo>∘</mo></msup><mtext mathvariant="normal">C</mtext></mrow><annotation encoding="application/x-tex">42^\circ\text{C}</annotation></semantics></math>
 and it stops. Anthropologists still debate how often early humans relied
-on persistence hunting, while the underlying physiology is plain. Speed
-wins a sprint. Heat balance wins the afternoon.</p>
+on persistence hunting. The underlying physiology is plain. Speed wins a
+sprint. Heat balance wins the afternoon.</p>
 </body>
 </html>

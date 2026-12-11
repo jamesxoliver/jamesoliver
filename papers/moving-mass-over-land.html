@@ -47,9 +47,9 @@ coefficient
 fixed by the wheel and the surface. We assume the air resists a line of
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
 cars with a force
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>N</mi><mi>s</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">q\,(a + Ns)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>N</mi><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">q\,(a + Ns)</annotation></semantics></math>,
 where
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mstyle displaystyle="false"><mfrac><mn>1</mn><mn>2</mn></mfrac></mstyle><mi>ρ</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">q = \tfrac{1}{2}\rho v^2</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mo>=</mo><mfrac displaystyle="false"><mn>1</mn><mn>2</mn></mfrac><mi>ρ</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">q = \tfrac{1}{2}\rho v^2</annotation></semantics></math>
 for air of density
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ρ</mi><annotation encoding="application/x-tex">\rho</annotation></semantics></math>
 at speed
@@ -75,7 +75,7 @@ the air,</em></p>
 so it rolls against a force
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mspace width="0.167em"></mspace><mi>N</mi><mi>m</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">c\,Nmg</annotation></semantics></math>
 and moves through the air against
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>N</mi><mi>s</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">q\,(a + Ns)</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>q</mi><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>N</mi><mi>s</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">q\,(a + Ns)</annotation></semantics></math>.
 Dividing the sum by the mass
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>m</mi></mrow><annotation encoding="application/x-tex">Nm</annotation></semantics></math>
 gives
@@ -135,9 +135,11 @@ less it spends and the flatter its road must be.</p>
 <p>The result covers loads that roll on level ground at steady speed.
 Slopes, curves and stops add energy it does not count. Loads held up by
 magnets or run through tubes emptied of air lie outside it. It would be
-false if a wheel and a surface in service rolled with less loss than
-steel on steel under the same load or if the measured resistance for
-each tonne of a train did not fall as cars were added.</p>
+false if the measured resistance for each tonne of a train failed to
+fall as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>N</mi></mrow><annotation encoding="application/x-tex">1/N</annotation></semantics></math>
+toward its floor as cars were coupled, or if rolling resistance per
+tonne changed with the length of the train.</p>
 <p>The horse on the iron track meets the same air and far less give
 under the wheels.</p>
 <figure id="rail-figure">
@@ -146,7 +148,9 @@ under the wheels.</p>
 <p>
 <label for="rail-cars">Cars</label>
 <input id="rail-cars" type="range" min="1" max="100" step="1" value="5" style="vertical-align:middle">
-<label for="rail-speed" style="margin-left:1rem">Speed</label>
+</p>
+<p>
+<label for="rail-speed">Speed</label>
 <input id="rail-speed" type="range" min="10" max="120" step="5" value="80" style="vertical-align:middle">
 </p>
 <p>

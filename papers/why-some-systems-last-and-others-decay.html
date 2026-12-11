@@ -37,16 +37,16 @@ of years. We ask what separates the things that last from the things
 that decay.</p>
 <p>The answer is one number. Every such system gains errors at some rate
 and removes them at some rate. The ratio of removal to arrival decides
-its fate. Below one, the system has a lifespan, fixed by how many errors
-it can carry. Above one, it has no lifespan at all. It can still fail by
-chance, but its chance of failing is the same at every age, and the
+its fate. Below one, the system has a lifespan fixed by how many errors
+it can carry. Above one, it has no lifespan. It can still fail by
+chance, though its chance of failing is the same at every age and the
 expected wait grows exponentially with the errors it can carry. The ship
 and the body obey the same law because the ratio has no units.</p>
 <figure id="decay-figure">
 <canvas style="width:100%;aspect-ratio:2.6/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Ten random walks of error count against the failure margin">
 </canvas>
 <p>
-<label for="decay-r">Removal rate r (arrivals a = 1/day)</label>
+<label for="decay-r">Removal rate r (a = 1/day)</label>
 <input id="decay-r" type="range" min="0" max="2" step="0.05" value="0.5" style="vertical-align:middle">
 </p>
 <p>
@@ -65,16 +65,12 @@ luck.
 </figcaption>
 </figure>
 <script src="why-some-systems-last-and-others-decay.js?v=c7ed0c1f"></script>
-<p>This paper presents no new data. The mechanisms described here are
-established across information theory, reliability theory, probability
-and thermodynamics. The contribution is integration: making explicit the
-chain that connects them, so the unified pattern becomes visible and
-usable. Shannon showed that messages survive a noisy channel with any
-desired reliability below a critical rate [1]. Von Neumann showed that
-reliable systems can be built from unreliable parts below a critical
-fault rate [2]. Landauer showed that erasing information has a minimum
-cost in energy [3]. We join these into one threshold for the persistence
-of any system through time.</p>
+<p>Shannon showed that messages survive a noisy channel with any desired
+reliability below a critical rate [1]. Von Neumann showed that reliable
+systems can be built from unreliable parts below a critical fault rate
+[2]. Landauer showed that erasing information has a minimum cost in
+energy [3]. All three meet in one threshold for the persistence of any
+system through time.</p>
 <p><strong>Definition 1 (system and reference).</strong> A system is
 anything that can be in one of many distinguishable states. Its
 reference is the state, or set of states, in which it does what it is
@@ -117,10 +113,10 @@ its margin
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>.
 For large
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>,</em></p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&lt;</mo><mn>1</mn><mo>:</mo><mspace width="1.0em"></mspace><mi>T</mi><mo>≈</mo><mfrac><mi>M</mi><mrow><mi>a</mi><mo>−</mo><mi>r</mi></mrow></mfrac><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mi>ρ</mi><mo>&gt;</mo><mn>1</mn><mo>:</mo><mspace width="1.0em"></mspace><mi>T</mi><mo>≈</mo><mfrac><msup><mi>ρ</mi><mrow><mi>M</mi><mo>+</mo><mn>1</mn></mrow></msup><mrow><mi>a</mi><mo stretchy="false" form="prefix">(</mo><mi>ρ</mi><mo>−</mo><mn>1</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\rho &lt; 1:\quad T \approx \frac{M}{a - r} \qquad\qquad \rho &gt; 1:\quad T \approx \frac{\rho^{M+1}}{a(\rho-1)^{2}}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&lt;</mo><mn>1</mn><mo>:</mo><mspace width="1.0em"></mspace><mi>T</mi><mo>≈</mo><mfrac><mi>M</mi><mrow><mi>a</mi><mo>−</mo><mi>r</mi></mrow></mfrac><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mi>ρ</mi><mo>&gt;</mo><mn>1</mn><mo>:</mo><mspace width="1.0em"></mspace><mi>T</mi><mo>≈</mo><mfrac><msup><mi>ρ</mi><mrow><mi>M</mi><mo>+</mo><mn>1</mn></mrow></msup><mrow><mi>a</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>ρ</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\rho &lt; 1:\quad T \approx \frac{M}{a - r} \qquad\qquad \rho &gt; 1:\quad T \approx \frac{\rho^{M+1}}{a(\rho-1)^{2}}</annotation></semantics></math></p>
 <p><em>Below the threshold the lifetime grows in proportion to the
 margin. Above it the lifetime grows exponentially with the margin. At
-exactly one it grows as the square of the margin.</em></p>
+one it grows as the square of the margin.</em></p>
 <p><em>Proof.</em> The calculation is the classical one for the time a
 random walk takes to first reach a level [6]. Let
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mi>k</mi></msub><annotation encoding="application/x-tex">t_k</annotation></semantics></math>
@@ -154,21 +150,21 @@ When
 each
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mi>k</mi></msub><annotation encoding="application/x-tex">t_k</annotation></semantics></math>
 approaches
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">1/(a-r)</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">1/(a-r)</annotation></semantics></math>
 and the sum approaches
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">M/(a-r)</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">M/(a-r)</annotation></semantics></math>.
 When
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho &gt; 1</annotation></semantics></math>
 the last terms dominate and the sum approaches
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ρ</mi><mrow><mi>M</mi><mo>+</mo><mn>1</mn></mrow></msup><mi>/</mi><mi>a</mi><mo stretchy="false" form="prefix">(</mo><mi>ρ</mi><mo>−</mo><mn>1</mn><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\rho^{M+1}/a(\rho-1)^2</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>ρ</mi><mrow><mi>M</mi><mo>+</mo><mn>1</mn></mrow></msup><mi>/</mi><mi>a</mi><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>ρ</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">\rho^{M+1}/a(\rho-1)^2</annotation></semantics></math>.
 When
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">\rho = 1</annotation></semantics></math>
 each
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>t</mi><mi>k</mi></msub><annotation encoding="application/x-tex">t_k</annotation></semantics></math>
 equals
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>k</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>a</mi></mrow><annotation encoding="application/x-tex">(k+1)/a</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>k</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mi>a</mi></mrow><annotation encoding="application/x-tex">(k+1)/a</annotation></semantics></math>
 and the sum is
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo stretchy="false" form="prefix">(</mo><mi>M</mi><mo>+</mo><mn>1</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mn>2</mn><mi>a</mi></mrow><annotation encoding="application/x-tex">M(M+1)/2a</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>M</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mi>a</mi></mrow><annotation encoding="application/x-tex">M(M+1)/2a</annotation></semantics></math>.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
 <p>Take a system that gains one error a day and fails at twenty.
 Removing half an error a day, it lasts 38 days. Removing one a day, it
@@ -181,26 +177,25 @@ mortal.</em></p>
 <p>Below the threshold errors pile up at the steady net rate
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>−</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">a - r</annotation></semantics></math>,
 so the error count is a clock. Failure comes near the time
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">M/(a-r)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">M/(a-r)</annotation></semantics></math>
 and the chance of failing soon rises as that time approaches. A rising
 chance of failure with age is what aging is. The system has a lifespan.
-Reliability theory finds the same for the case with no repair at all: a
-system with redundant parts that cannot be replaced ages even when its
-parts do not [7].</p>
+Reliability theory finds the same for the case with no repair: a system
+with redundant parts that cannot be replaced ages even when its parts do
+not [7].</p>
 <p>Above the threshold correction pulls the system back toward zero
 errors after every arrival, so the system sits near zero and keeps no
 record of its age. Failure needs a rare unbroken run of bad luck that
 carries it from near zero all the way to
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>.
 Each such attempt starts fresh, so the chance of failure per unit time
-is constant, and waiting times for rare excursions of this kind are
-known to follow the exponential law [4]. An old system of this kind is
-exactly as likely to survive the coming year as a new one. It has a
-half-life,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msub><mo>≈</mo><mi>T</mi><mrow><mi>ln</mi><mo>&#8289;</mo></mrow><mn>2</mn></mrow><annotation encoding="application/x-tex">t_{1/2} \approx T \ln 2</annotation></semantics></math>
+is constant. Waiting times for rare excursions of this kind follow the
+exponential law [4]. An old system of this kind is as likely to survive
+the coming year as a new one. It has a half-life,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>t</mi><mrow><mn>1</mn><mi>/</mi><mn>2</mn></mrow></msub><mo>≈</mo><mi>T</mi><mo>ln</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">t_{1/2} \approx T \ln 2</annotation></semantics></math>
 for large
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>M</mi><annotation encoding="application/x-tex">M</annotation></semantics></math>,
-and no lifespan. A radioactive atom persists in the same way.</p>
+with no lifespan. A radioactive atom persists in the same way.</p>
 <p><strong>Corollary 1.2 (the price of persistence).</strong> Suppose a
 system must last a thousand times longer. Below the threshold its margin
 must grow a thousandfold, since
@@ -214,12 +209,12 @@ ten more units of margin suffice, since each unit doubles
 In general the margin needed for a lifetime
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
 is</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&lt;</mo><mn>1</mn><mo>:</mo><mspace width="1.0em"></mspace><mi>M</mi><mo>≈</mo><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><mi>T</mi><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mi>ρ</mi><mo>&gt;</mo><mn>1</mn><mo>:</mo><mspace width="1.0em"></mspace><mi>M</mi><mo>≈</mo><mfrac><mrow><mrow><mi>ln</mi><mo>&#8289;</mo></mrow><mi>T</mi></mrow><mrow><mrow><mi>ln</mi><mo>&#8289;</mo></mrow><mi>ρ</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\rho &lt; 1:\quad M \approx (a - r)\,T \qquad\qquad \rho &gt; 1:\quad M \approx \frac{\ln T}{\ln \rho}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ρ</mi><mo>&lt;</mo><mn>1</mn><mo>:</mo><mspace width="1.0em"></mspace><mi>M</mi><mo>≈</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>T</mi><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mi>ρ</mi><mo>&gt;</mo><mn>1</mn><mo>:</mo><mspace width="1.0em"></mspace><mi>M</mi><mo>≈</mo><mfrac><mrow><mo>ln</mo><mi>T</mi></mrow><mrow><mo>ln</mo><mi>ρ</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\rho &lt; 1:\quad M \approx (a - r)\,T \qquad\qquad \rho &gt; 1:\quad M \approx \frac{\ln T}{\ln \rho}</annotation></semantics></math></p>
 <p>Above the threshold any lifetime can be bought with a margin that
 grows only as its logarithm. Below the threshold no finite margin buys
 more than a proportionate lifetime. Shannon’s theorem for the noisy
 channel has the same form: below a critical rate, added redundancy
-drives the chance of error toward zero exponentially fast, and above it
+drives the chance of error toward zero exponentially fast while above it
 no redundancy does [1].</p>
 <p>This holds when added margin does not bring added arrivals in
 proportion. Where margin comes from spare parts that are themselves
@@ -246,7 +241,7 @@ Then the effective ratio is</em></p>
 <p><em>and it exceeds one only if
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>&gt;</mo><mi>c</mi></mrow><annotation encoding="application/x-tex">f &gt; c</annotation></semantics></math>
 and
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>&gt;</mo><mi>a</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>f</mi><mo>−</mo><mi>c</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">s &gt; a/(f-c)</annotation></semantics></math>.</em></p>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo>&gt;</mo><mi>a</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo>−</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">s &gt; a/(f-c)</annotation></semantics></math>.</em></p>
 <p><em>Proof.</em> Attempts remove errors at rate
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>f</mi></mrow><annotation encoding="application/x-tex">sf</annotation></semantics></math>
 and add them at rate
@@ -254,19 +249,19 @@ and add them at rate
 on top of the arrivals
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>.
 The ratio of removal to total arrival is
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>f</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>s</mi><mi>c</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">sf/(a+sc)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mi>f</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>s</mi><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">sf/(a+sc)</annotation></semantics></math>,
 which rises toward
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mi>/</mi><mi>c</mi></mrow><annotation encoding="application/x-tex">f/c</annotation></semantics></math>
 as
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>
 grows and never reaches it. Setting it above one gives
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo stretchy="false" form="prefix">(</mo><mi>f</mi><mo>−</mo><mi>c</mi><mo stretchy="false" form="postfix">)</mo><mo>&gt;</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">s(f-c) &gt; a</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>f</mi><mo>−</mo><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>&gt;</mo><mi>a</mi></mrow><annotation encoding="application/x-tex">s(f-c) &gt; a</annotation></semantics></math>.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
 <p>A corrector that breaks as much as it fixes cannot preserve a system
 at any speed. Working faster helps only a corrector that is already more
 often right than wrong. Von Neumann found the same kind of limit for
 circuits built from faulty parts: below a critical fault rate redundancy
-makes the whole reliable, and above it nothing does [2].</p>
+makes the whole reliable while above it nothing does [2].</p>
 <p><strong>Theorem 3 (the reference must itself persist).</strong>
 <em>If correction restores the system toward a stored reference and the
 reference gains errors at rate
@@ -279,7 +274,7 @@ plus the delay of copying, however large
 is.</em></p>
 <p><em>Proof.</em> Correction returns each part to the reference’s
 version of it. An error in the reference is therefore written into the
-system when correction next reaches that part, and it is never removed
+system when correction next reaches that part and is never removed
 afterward, since the system has nothing else to compare against. Such
 errors enter at the long-run rate
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>a</mi><mi>R</mi></msub><annotation encoding="application/x-tex">a_R</annotation></semantics></math>
@@ -290,17 +285,17 @@ reach the margin in a time
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>/</mi><msub><mi>a</mi><mi>R</mi></msub></mrow><annotation encoding="application/x-tex">M/a_R</annotation></semantics></math>.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
 <p>So the reference needs a persistence ratio above one in its own
-right, and the reference of the reference after it. The regress closes
-in two known ways. The first is comparison: several copies are checked
-against one another and the majority restores the minority, so the
-reference lives in the agreement among copies and in no single one [2].
-The second is selection: many copies exist, those that fail are
+right, as does the reference of the reference after it. The regress
+closes in two known ways. The first is comparison: several copies are
+checked against one another and the majority restores the minority, so
+the reference lives in the agreement among copies and in no single one
+[2]. The second is selection: many copies exist, those that fail are
 discarded and those that work are copied again. Selection needs no
 stored reference, because function itself is the test. It removes errors
-by removing their carriers, and it has a threshold of its own on how
+by removing their carriers. It also has a threshold of its own on how
 many errors each copying may add [5].</p>
 <p><strong>Remark (removal costs work).</strong> Returning a part from
-many possible states to one erases information, and erasing information
+many possible states to one erases information. Erasing information
 dissipates a minimum of energy [3]. A system cut off from energy
 therefore has
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">r = 0</annotation></semantics></math>
@@ -312,10 +307,10 @@ Persistence belongs only to systems that energy flows through.</p>
 and rots in the time
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>/</mi><mi>a</mi></mrow><annotation encoding="application/x-tex">M/a</annotation></semantics></math>.
 A ship with a crew, timber and its builder’s lines has a corrector, an
-energy supply and a reference, and it lasts while the crew replaces
-planks faster than they rot. A text copied by hand drifts with every
-copy unless each copy is checked against a count of its letters, which
-is comparison. A stored message survives on unreliable hardware when its
+energy supply and a reference. It lasts while the crew replaces planks
+faster than they rot. A text copied by hand drifts with every copy
+unless each copy is checked against a count of its letters, which is
+comparison. A stored message survives on unreliable hardware when its
 redundant copies are compared and rewritten faster than they flip. A
 living body replaces most of its parts and so holds most of itself above
 the threshold, while the parts it cannot replace sit below it and set
@@ -338,10 +333,10 @@ rises with
 In either case failure starts slowly and accelerates. Theorem 1 applies
 within each stretch where the rates hold steady.</p>
 <p><strong>Falsification.</strong> The theorems follow from the
-definitions. The claim that can fail is that real systems fit them. The
-framework would be false if a system measured below the threshold
+definitions. The claim that can fail is that physical systems fit them.
+The framework would be false if a system measured below the threshold
 outlasted
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">M/(a-r)</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>−</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">M/(a-r)</annotation></semantics></math>
 many times over, if a system held above the threshold at steady rates
 showed a chance of failure that rose with its age, if a system persisted
 with a corrector that broke as much as it fixed or if a system persisted
@@ -354,23 +349,24 @@ it fails, the margin is a clock.</p>
 <p><strong>References</strong></p>
 <ol type="1">
 <li>Shannon, C. E. (1948). A mathematical theory of communication.
-<em>Bell System Technical Journal</em>, 27, 379–423 and 623–656.</li>
+<em>Bell System Technical Journal</em>, 27, 379 to 423 and 623 to
+656.</li>
 <li>von Neumann, J. (1956). Probabilistic logics and the synthesis of
 reliable organisms from unreliable components. In <em>Automata
-Studies</em> (pp. 43–98). Princeton University Press.</li>
+Studies</em> (pp. 43 to 98). Princeton University Press.</li>
 <li>Landauer, R. (1961). Irreversibility and heat generation in the
 computing process. <em>IBM Journal of Research and Development</em>,
-5(3), 183–191.</li>
+5(3), 183 to 191.</li>
 <li>Keilson, J. (1979). <em>Markov Chain Models: Rarity and
 Exponentiality</em>. Springer.</li>
 <li>Eigen, M. (1971). Selforganization of matter and the evolution of
-biological macromolecules. <em>Naturwissenschaften</em>, 58,
-465–523.</li>
+biological macromolecules. <em>Naturwissenschaften</em>, 58, 465 to
+523.</li>
 <li>Feller, W. (1968). <em>An Introduction to Probability Theory and Its
 Applications</em>, Volume 1 (3rd ed.). Wiley.</li>
 <li>Gavrilov, L. A., &amp; Gavrilova, N. S. (2001). The reliability
 theory of aging and longevity. <em>Journal of Theoretical Biology</em>,
-213(4), 527–545.</li>
+213(4), 527 to 545.</li>
 </ol>
 </body>
 </html>

@@ -12,9 +12,9 @@
   function geom() {
     var b = cv.getBoundingClientRect();
     var W = b.width, H = b.height;
-    var padL = 56, padR = 24, padT = 22, padB = 34;
-    var size = Math.min(W - padL - padR, H - padT - padB);
-    var x0 = (W - size) / 2 + 12, y0 = padT + (H - padT - padB - size) / 2;
+    var padL = 52, padR = 16, padT = 16, padB = 30;
+    var size = Math.max(80, Math.min(W - padL - padR, H - padT - padB));
+    var x0 = padL + (W - padL - padR - size) / 2, y0 = padT + (H - padT - padB - size) / 2;
     return { W: W, H: H, x0: x0, y0: y0, s: size };
   }
 
@@ -25,61 +25,60 @@
     var col = getComputedStyle(fig).color, dark = isDark();
     ctx.clearRect(0, 0, g.W, g.H);
 
-    var wv = +inW.value / 100, tv = +inT.value / 100; // -1..1
-    var gap = Math.abs(wv - tv) / 2;
+    var wv = +inW.value / 100, tv = +inT.value / 100;
+    var gap = Math.abs(wv - tv) / 2; // 0 = aligned, 1 = opposite
     var okCol = dark ? '#67c287' : '#1f7a44';
     var warnCol = dark ? '#ff8a4c' : '#c84b1c';
-    var ptCol = gap > 0.35 ? warnCol : okCol;
+    var isMismatch = gap >= 0.25;
+    var ptCol = isMismatch ? warnCol : okCol;
 
     var cx = g.x0 + g.s / 2, cy = g.y0 + g.s / 2;
     var px = cx + wv * (g.s / 2), py = cy - tv * (g.s / 2);
 
-    // Subtle quadrant fills (green along aligned diagonal, warm-orange on mismatch quadrants)
     ctx.fillStyle = okCol; ctx.globalAlpha = 0.06;
-    ctx.fillRect(cx, g.y0, g.s / 2, g.s / 2);       // top-right: sincerity
-    ctx.fillRect(g.x0, cy, g.s / 2, g.s / 2);       // bottom-left: bluntness
+    ctx.fillRect(cx, g.y0, g.s / 2, g.s / 2);
+    ctx.fillRect(g.x0, cy, g.s / 2, g.s / 2);
     ctx.fillStyle = warnCol; ctx.globalAlpha = 0.07;
-    ctx.fillRect(cx, cy, g.s / 2, g.s / 2);         // bottom-right: sarcasm/strain
-    ctx.fillRect(g.x0, g.y0, g.s / 2, g.s / 2);     // top-left: teasing/irony
+    ctx.fillRect(cx, cy, g.s / 2, g.s / 2);
+    ctx.fillRect(g.x0, g.y0, g.s / 2, g.s / 2);
     ctx.globalAlpha = 1;
 
-    // Outer frame & axes
     ctx.strokeStyle = col; ctx.lineWidth = 1;
     ctx.strokeRect(g.x0, g.y0, g.s, g.s);
     ctx.globalAlpha = 0.45;
     ctx.beginPath(); ctx.moveTo(g.x0, cy); ctx.lineTo(g.x0 + g.s, cy); ctx.stroke();
     ctx.beginPath(); ctx.moveTo(cx, g.y0); ctx.lineTo(cx, g.y0 + g.s); ctx.stroke();
-
-    // Alignment diagonal (words == tone)
     ctx.setLineDash([4, 4]);
     ctx.beginPath(); ctx.moveTo(g.x0, g.y0 + g.s); ctx.lineTo(g.x0 + g.s, g.y0); ctx.stroke();
     ctx.setLineDash([]);
     ctx.globalAlpha = 1;
 
-    // Quadrant labels
-    ctx.fillStyle = col; ctx.globalAlpha = 0.65; ctx.font = '11px sans-serif';
+    // Responsive quadrant labels so zero clipping on 360px mobile
+    var compact = g.s < 190;
+    ctx.fillStyle = col; ctx.globalAlpha = 0.65;
+    ctx.font = (compact ? '10px sans-serif' : '11px sans-serif');
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.fillText('sincerity', cx + g.s * 0.25, g.y0 + g.s * 0.22);
-    ctx.fillText('teasing / irony', g.x0 + g.s * 0.25, g.y0 + g.s * 0.22);
-    ctx.fillText('sarcasm / strain', cx + g.s * 0.25, cy + g.s * 0.28);
-    ctx.fillText('blunt / hostile', g.x0 + g.s * 0.25, cy + g.s * 0.28);
+    ctx.fillText(compact ? 'teasing' : 'teasing / irony', g.x0 + g.s * 0.25, g.y0 + g.s * 0.22);
+    ctx.fillText(compact ? 'sarcasm' : 'sarcasm / strain', cx + g.s * 0.25, cy + g.s * 0.28);
+    ctx.fillText(compact ? 'hostile' : 'blunt / hostile', g.x0 + g.s * 0.25, cy + g.s * 0.28);
     ctx.globalAlpha = 1;
 
     // Axis labels
     ctx.font = '11px sans-serif'; ctx.fillStyle = col;
     ctx.textAlign = 'left'; ctx.textBaseline = 'top';
-    ctx.fillText('cold words', g.x0, g.y0 + g.s + 8);
+    ctx.fillText('cold words', g.x0, g.y0 + g.s + 7);
     ctx.textAlign = 'right';
-    ctx.fillText('warm words', g.x0 + g.s, g.y0 + g.s + 8);
+    ctx.fillText('warm words', g.x0 + g.s, g.y0 + g.s + 7);
 
     ctx.textAlign = 'right'; ctx.textBaseline = 'top';
-    ctx.fillText('warm', g.x0 - 8, g.y0 + 2);
-    ctx.fillText('tone', g.x0 - 8, g.y0 + 15);
+    ctx.fillText('warm', g.x0 - 7, g.y0 + 2);
+    ctx.fillText('tone', g.x0 - 7, g.y0 + 14);
     ctx.textBaseline = 'bottom';
-    ctx.fillText('tense', g.x0 - 8, g.y0 + g.s - 14);
-    ctx.fillText('tone', g.x0 - 8, g.y0 + g.s - 1);
+    ctx.fillText('tense', g.x0 - 7, g.y0 + g.s - 13);
+    ctx.fillText('tone', g.x0 - 7, g.y0 + g.s - 1);
 
-    // Distance line from alignment diagonal
+    // Distance line to alignment diagonal
     var diagVal = (wv + tv) / 2;
     var dx = cx + diagVal * (g.s / 2), dy = cy - diagVal * (g.s / 2);
     if (gap > 0.03) {
@@ -88,21 +87,20 @@
       ctx.setLineDash([]);
     }
 
-    // Draggable point
     ctx.fillStyle = ptCol; ctx.globalAlpha = 0.22;
-    ctx.beginPath(); ctx.arc(px, py, 13, 0, 2 * Math.PI); ctx.fill();
+    ctx.beginPath(); ctx.arc(px, py, 12, 0, 2 * Math.PI); ctx.fill();
     ctx.globalAlpha = 1;
     ctx.fillStyle = ptCol;
-    ctx.beginPath(); ctx.arc(px, py, 6, 0, 2 * Math.PI); ctx.fill();
+    ctx.beginPath(); ctx.arc(px, py, 5.5, 0, 2 * Math.PI); ctx.fill();
     ctx.strokeStyle = dark ? '#111' : '#fff'; ctx.lineWidth = 1.5; ctx.stroke();
 
+    var avg = (wv + tv) / 2;
     var read;
-    if (gap < 0.25) read = wv > 0.15 ? 'sincerity · aligned warmth' : (wv < -0.15 ? 'blunt / hostile · aligned coldness' : 'neutral');
-    else if (wv > 0 && tv < 0) read = 'sarcasm or strain · tense voice overrides warm words';
-    else if (wv < 0 && tv > 0) read = 'teasing or irony · warm voice softens cold words';
-    else read = 'mismatch · listener weights the vocal tone';
+    if (!isMismatch) read = avg > 0.15 ? 'sincerity · aligned warmth' : (avg < -0.15 ? 'blunt / hostile · aligned coldness' : 'neutral');
+    else if (wv > tv) read = 'sarcasm or strain · tense voice overrides warmer words';
+    else read = 'teasing or irony · warm voice softens colder words';
 
-    out.textContent = 'coherence: ' + Math.round((1 - gap) * 100) + '% · ' + read;
+    out.textContent = 'alignment: ' + Math.round((1 - gap) * 100) + '% · ' + read;
   }
 
   function setFromPointer(e) {

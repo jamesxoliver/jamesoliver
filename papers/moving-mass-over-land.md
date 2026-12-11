@@ -33,13 +33,14 @@ Only the last term holds $N$. A car running alone is a line of one and pays $q\,
 
 The friction that resists and the friction that pushes fall together. Steel on steel grips with $\mu$ between 0.1 and 0.3, where rubber on a dry road grips with 0.7 or more. A locomotive of 100 tonnes drawing forty cars of 100 tonnes carries one part in forty-one of the weight on its driven wheels, so with a grip of 0.25 it climbs less than half of one percent. The longer the train the less it spends and the flatter its road must be.
 
-The result covers loads that roll on level ground at steady speed. Slopes, curves and stops add energy it does not count. Loads held up by magnets or run through tubes emptied of air lie outside it. It would be false if a wheel and a surface in service rolled with less loss than steel on steel under the same load or if the measured resistance for each tonne of a train did not fall as cars were added.
+The result covers loads that roll on level ground at steady speed. Slopes, curves and stops add energy it does not count. Loads held up by magnets or run through tubes emptied of air lie outside it. It would be false if the measured resistance for each tonne of a train failed to fall as $1/N$ toward its floor as cars were coupled, or if rolling resistance per tonne changed with the length of the train.
 
 The horse on the iron track meets the same air and far less give under the wheels.
 
 <figure id="rail-figure">
 <canvas style="width:100%;aspect-ratio:3/2;box-sizing:border-box;border:1px solid currentColor" aria-label="A line of coupled cars and the energy for each tonne against the number of cars"></canvas>
-<p><label for="rail-cars">Cars</label> <input id="rail-cars" type="range" min="1" max="100" step="1" value="5" style="vertical-align:middle"> <label for="rail-speed" style="margin-left:1rem">Speed</label> <input id="rail-speed" type="range" min="10" max="120" step="5" value="80" style="vertical-align:middle"></p>
+<p><label for="rail-cars">Cars</label> <input id="rail-cars" type="range" min="1" max="100" step="1" value="5" style="vertical-align:middle"></p>
+<p><label for="rail-speed">Speed</label> <input id="rail-speed" type="range" min="10" max="120" step="5" value="80" style="vertical-align:middle"></p>
 <p><output for="rail-cars rail-speed" aria-live="off"></output></p>
 <figcaption>Theorem 1 computed for cars of 90 tonnes with a rolling coefficient of 0.0015, a front of 10 square meters and sides of 2 square meters for each car. The curve is the energy for each tonne moved a kilometer. The lower line is what an endless train would spend and the upper line is the same cars running apart.</figcaption>
 </figure>

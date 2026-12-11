@@ -31,8 +31,9 @@
     var W = b.width, H = b.height, col = getComputedStyle(fig).color, dark = isDark();
     ctx.clearRect(0, 0, W, H);
 
-    var sunX = 28, L = 58, R = W - 26, y = H * 0.54, lo = 2, hi = 17;
-    function X(s) { return L + (R - L) * (Math.log(s) / Math.LN10 - lo) / (hi - lo); }
+    var sunX = 28, L = 58, R = W - 26, y = H * 0.54;
+    var lo = Math.log10(light), hi = Math.log10(3e8 * YEAR);
+    function X(s) { return L + (R - L) * (Math.log10(s) - lo) / (hi - lo); }
 
     // Radiating Sun origin on the left
     var sunCol = dark ? '#ffb733' : '#d97706';
@@ -52,7 +53,7 @@
     ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = 1;
     ctx.globalAlpha = 0.35;
     ctx.beginPath(); ctx.moveTo(sunX + 16, y); ctx.lineTo(R, y); ctx.stroke();
-    for (var k = lo; k <= hi; k++) {
+    for (var k = Math.ceil(lo); k <= Math.floor(hi); k++) {
       var tx = L + (R - L) * (k - lo) / (hi - lo);
       ctx.beginPath(); ctx.moveTo(tx, y - 3); ctx.lineTo(tx, y + 3); ctx.stroke();
     }
@@ -80,7 +81,7 @@
       ctx.fill();
       ctx.strokeStyle = c; ctx.lineWidth = active ? 2 : 1.5; ctx.stroke();
 
-      if (W > 460 || active) {
+      if (W > 560 || active) {
         ctx.fillStyle = active ? col : col;
         ctx.globalAlpha = active ? 1 : 0.65;
         ctx.textBaseline = 'bottom';

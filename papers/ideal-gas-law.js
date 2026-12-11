@@ -52,6 +52,7 @@
     while (parts.length < n) parts.push(spawn());
     parts.length = n;
     isotropize();
+    setMotion();
   }
 
   function step(dt) {
@@ -75,7 +76,7 @@
     return { t: d ? "#ff8a4c" : "#d65a1f", p: d ? "#b694ff" : "#7041c9", v: d ? "#7ea2ff" : "#2f62cf" };
   }
 
-  var PAD = 26, GAUGE = 40, HIST = 74, GAP = 30;
+  var PAD = 30, GAUGE = 40, HIST = 74, GAP = 38;
   function draw(dt) {
     var w = canvas.clientWidth, dpr = window.devicePixelRatio || 1;
     var fg = getComputedStyle(fig).color, c = colors(), fam = getComputedStyle(fig).fontFamily;
@@ -174,8 +175,13 @@
     if (accT > 0.5) oZ.textContent = (accP * V / (parts.length * (2 / 3) * accW)).toFixed(2);
   }
 
-  var since = 0;
+  var since = 0, visible = true;
   function tick(now) {
+    if (!visible || document.hidden) {
+      last = null;
+      requestAnimationFrame(tick);
+      return;
+    }
     if (last !== null) {
       var dt = Math.max(0, Math.min((now - last) / 1000, 0.05));
       if (dt > 0) {
@@ -204,8 +210,11 @@
   speed.addEventListener("input", function () { setMotion(); restart(); if (still) settle(); });
   count.addEventListener("input", function () { setCount(); restart(); if (still) settle(); });
   window.addEventListener("resize", function () { draw(0); });
+  if (dark && dark.addEventListener) dark.addEventListener("change", function () { draw(0); });
+  if (typeof IntersectionObserver !== "undefined") {
+    new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; }).observe(canvas);
+  }
   setCount();
-  (function () { var k = Math.sqrt(W0 / meanW()); for (var i = 0; i < parts.length; i++) { parts[i].vx *= k; parts[i].vy *= k; parts[i].vz *= k; } })();
   Ws = meanW(); draw(0); report();
   if (still) settle(); else requestAnimationFrame(tick);
 })();

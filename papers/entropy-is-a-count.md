@@ -29,9 +29,9 @@ An exact order is a description that one arrangement fits. For fifty-two cards t
 
 "Sorted into suits" fits $4!\,(13!)^4 \approx 4 \times 10^{40}$ arrangements, with an entropy of $93\,k$ against $156\,k$ for "in any order." The chance that a shuffle lands in suits is the ratio of the counts, about $4 \times 10^{-28}$. Nothing forbids it. There are too few such arrangements among too many. This is the second law for a deck.
 
-**Corollary 3.** *In a system of parts that each take one of $K$ states, a description that fixes $S$ of the parts has the chance $K^{-S}$ whatever the size of the system.*
+**Corollary 3.** *In a system of parts that each take one of $K$ states, a description that fixes $m$ of the parts has the chance $K^{-m}$ whatever the size of the system.*
 
-A system of $N$ such parts has $K^N$ arrangements and the description fits $K^{N-S}$ of them. The ratio is $K^{-S}$ and $N$ has dropped out. The arrangements outside the description outnumber those inside it by $K^S - 1$ to one, so each further part fixed multiplies the odds against it by about $K$.
+A system of $N$ such parts has $K^N$ arrangements and the description fits $K^{N-m}$ of them. The ratio is $K^{-m}$ and $N$ has dropped out. The arrangements outside the description outnumber those inside it by $K^m - 1$ to one, so each further part fixed multiplies the odds against it by about $K$.
 
 **Corollary 4.** *The count predicts what is measured, including where the ordered state has the higher entropy.*
 

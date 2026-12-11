@@ -47,7 +47,7 @@
       var a = verts[t[0]], b = verts[t[1]], c = verts[t[2]];
       S += len(cross(sub(b, a), sub(c, a))) / 2;
       V += Math.abs(dot(a, cross(b, c))) / 6;
-      var e = [len(sub(a, b)), len(sub(b, c)), len(sub(c, a))].sort();
+      var e = [len(sub(a, b)), len(sub(b, c)), len(sub(c, a))].sort(function (x, y) { return x - y; });
       panels[e.map(function (x) { return x.toFixed(6); }).join(",")] = 1;
       e.forEach(function (x) { struts[x.toFixed(6)] = 1; });
     });
@@ -61,7 +61,7 @@
   if (!fig) return;
   var canvas = fig.querySelector("canvas"), slider = fig.querySelector("input"), out = fig.querySelector("output");
   var ctx = canvas.getContext("2d"), model = build(+slider.value);
-  var yaw = 0.5, pitch = 0.35, dragging = false, lastX = 0, lastY = 0;
+  var yaw = 0.5, pitch = 0.35, dragging = false, lastX = 0, lastY = 0, visible = true;
   var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   function pct(x) { return x >= 0.01 ? (100 * x).toFixed(2) : (100 * x).toFixed(3); }
@@ -120,7 +120,11 @@
     pitch = Math.max(-1.4, Math.min(1.4, pitch)); lastX = e.clientX; lastY = e.clientY; draw();
   });
   window.addEventListener("resize", draw);
-  function tick() { if (!dragging) { yaw += 0.004; draw(); } requestAnimationFrame(tick); }
+  if (window.matchMedia) window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+  if (typeof IntersectionObserver !== "undefined") {
+    new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; }).observe(canvas);
+  }
+  function tick() { if (visible && !document.hidden && !dragging) { yaw += 0.004; draw(); } requestAnimationFrame(tick); }
   update();
   if (!still) requestAnimationFrame(tick);
 })();

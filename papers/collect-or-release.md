@@ -21,13 +21,13 @@ $$t = \frac{E}{P - r}.$$
 
 **Corollary 1.** *A collected source gives at most $r$ at every moment.*
 
-With $E = 0$ any draw above $r$ lasts no time at all. The power follows the flow in its size and in its timing. The flow reaching a collector is the flux times its area, so area and the share captured are the only means of raising it. The energy gathered over time has no limit.
+With $E = 0$ any draw above $r$ lasts no time. The power follows the flow in its size and in its timing. The flow reaching a collector is the flux times its area, so area and the share captured are the only means of raising it. The energy gathered over time has no limit.
 
 **Corollary 2.** *A released source gives any power for a time $E/P$.*
 
 With $r = 0$ the power and its timing are chosen. The energy is $E$ in total at whatever rate it is drawn. Coal, oil and gas refill over millions of years, so against any human span their $r$ is zero.
 
-**Corollary 3.** *A store placed on a flow gives power above the flow for the time $E/(P - r)$ and no more than the flow on average.*
+**Corollary 3.** *A store placed on a flow gives power above the flow for the time $E/(P - r)$ and no more than the flow averaged over a full cycle.*
 
 A pond that holds ten hours of the stream runs the mill at twice the stream's power for ten hours. Over a year the mill does no more work than the stream brought. A reservoir behind a dam, a cell charged by sunlight and a woodlot cut and regrown are the same arrangement. Two numbers describe any source, the size of its store and the rate of its refilling.
 
@@ -37,7 +37,9 @@ The stream sets the first mill's hours and the miller sets the second's until th
 
 <figure id="store-figure">
 <canvas style="width:100%;aspect-ratio:3/2;box-sizing:border-box;border:1px solid currentColor" aria-label="The energy held in a store over time as it is refilled and drawn on"></canvas>
-<p><label for="store-e">Store</label> <input id="store-e" type="range" min="0" max="100" step="5" value="60" style="vertical-align:middle"> <label for="store-r" style="margin-left:1rem">Refill</label> <input id="store-r" type="range" min="0" max="10" step="0.5" value="3" style="vertical-align:middle"> <label for="store-p" style="margin-left:1rem">Draw</label> <input id="store-p" type="range" min="0" max="12" step="0.5" value="6" style="vertical-align:middle"></p>
+<p><label for="store-e">Store</label> <input id="store-e" type="range" min="0" max="100" step="5" value="60" style="vertical-align:middle"></p>
+<p><label for="store-r">Refill</label> <input id="store-r" type="range" min="0" max="10" step="0.5" value="3" style="vertical-align:middle"></p>
+<p><label for="store-p">Draw</label> <input id="store-p" type="range" min="0" max="12" step="0.5" value="6" style="vertical-align:middle"></p>
 <p><output for="store-e store-r store-p" aria-live="off"></output></p>
 <figcaption>The energy in the store across forty-eight hours, stepped forward minute by minute. Set the store to nothing and the source can only be collected. Set the refill to nothing and it can only be released. The time until the store is empty is counted from the steps and shown beside the theorem's value.</figcaption>
 </figure>

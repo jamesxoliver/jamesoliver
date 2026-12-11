@@ -20,7 +20,7 @@ We consider exchanges that happen across a surface: heat, light, dissolved matte
 | Light absorbed | $\dot{Q} = \alpha\,G\,A$ |
 | Heat radiated | $\dot{Q} = \epsilon\,\sigma\,(T^4 - T_s^4)\,A$ |
 
-In every row the rate is a product of three things: a coefficient set by the material or the shape, a driving term set by the surroundings and the area $A$.
+In every row the rate is a product of three things: a coefficient set by the material or the shape, a driving term set by the surroundings and the area $A$. Here $A$ is total surface area for conduction, diffusion and radiation, projected area for drag and sunlight and swept disk area for a rotor.
 
 **Definition 1.** An exchange is *area-proportional* when its rate is $Q = c\,g\,A$, where $g$ is the driving term supplied by the surroundings, $c$ is the coefficient of the surface and $A$ is its area.
 
@@ -40,7 +40,7 @@ Under a clear noon sun about one kilowatt of sunlight reaches each square meter 
 
 *Proof.* For a body of length $\ell$ the area grows as $\ell^2$ and the volume as $\ell^3$, so $Q/V = c\,g\,A/V$ falls as $1/\ell$. $\square$
 
-Cut a solid into pieces a tenth the size and the same mass presents ten times the surface. That is why ground sugar dissolves first, why flour is digested faster than whole grain and why grain dust can explode where a sack of grain only smoulders. In the other direction a large warm body loses its heat slowly and a small one quickly, so the smallest warm-blooded animals eat a large share of their weight each day.
+Cut a solid into pieces a tenth the size and the same mass presents ten times the surface. That is why ground sugar dissolves first, why flour is digested faster than whole grain and why grain dust can explode where a sack of grain only smolders. In the other direction a large warm body loses its heat slowly and a small one quickly, so the smallest warm-blooded animals eat a large share of their weight each day.
 
 **Corollary 3.** *A body whose need for exchange grows faster than the square of its size must fold or branch its exchange surface once it is large enough.*
 
@@ -50,11 +50,11 @@ Where the need follows the volume of living tissue, $d$ is 3 and the ratio grows
 
 **Corollary 4.** *Exchange can be raised without limit only through area and lowered without limit only through the coefficient.*
 
-*Proof.* To raise $Q$ with $g$ fixed, $c$ stops at $c_{\max}$ while $A$ has no upper bound. To lower $Q$, $A$ stops at the area of the sphere that encloses the body's volume $V$, which is $(36\pi)^{1/3}V^{2/3}$ and the least any closed surface can have, while $c$ can be driven toward zero by a thicker layer, a poorer conductor or a more reflective face. $\square$
+*Proof.* To raise $Q$ with $g$ fixed, $c$ stops at $c_{\max}$ while $A$ has no upper bound. To lower $Q$ across a closed surface, $A$ stops at the area of the sphere that encloses the body's volume $V$, which is $(36\pi)^{1/3}V^{2/3}$ and the least any closed surface can have, while $c$ can be driven toward zero by a thicker layer, a poorer conductor or a more reflective face. $\square$
 
 So the things that gather are broad and thin and the things that keep are compact and wrapped. A leaf, a sail and a radiator spread. A flask, an igloo and a seal in cold water round up and add a barrier.
 
-The principle covers exchange across a surface and nothing else. It gives area no ceiling, while in anything built or grown each unit of area costs material and support and that cost sets how far a surface spreads. It does not explain why a submarine is shaped like a fish. A long tapered body has more surface than a sphere of the same volume and still moves through water more easily, because its shape lowers the coefficient of drag many times over. That is exchange lowered through the coefficient, as Corollary 4 allows. The shape itself lies outside the principle.
+The principle covers exchange across a surface and nothing else. It gives area no ceiling, while in anything built or grown each unit of area costs material and support and that cost sets how far a surface spreads. It does not explain why a submarine is shaped like a fish. A long tapered body has more total surface than a sphere of the same volume and still moves through water more easily, because streamlining lowers both its frontal area and its coefficient of drag many times over. That is exchange lowered through the coefficient and projection, as Corollary 4 allows. The shape itself lies outside the principle.
 
 The theorem would be false if an area-proportional exchange exceeded $c_{\max}\,g\,A$, which for light would mean a surface absorbing more than strikes it. Corollary 3 would fail if large bodies whose needs outgrow their skin were found exchanging through a smooth outer surface alone. Corollary 4 would fail if a coefficient were raised past its ceiling or a volume enclosed in less surface than a sphere.
 

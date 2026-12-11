@@ -65,7 +65,7 @@ Where that is zero or more the store never falls. Where it is less the
 store falls from
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
 to nothing in the time
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E/(P - r)</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">E/(P - r)</annotation></semantics></math>.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
 <p><strong>Corollary 1.</strong> <em>A collected source gives at most
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
@@ -74,10 +74,10 @@ at every moment.</em></p>
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">E = 0</annotation></semantics></math>
 any draw above
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
-lasts no time at all. The power follows the flow in its size and in its
-timing. The flow reaching a collector is the flux times its area, so
-area and the share captured are the only means of raising it. The energy
-gathered over time has no limit.</p>
+lasts no time. The power follows the flow in its size and in its timing.
+The flow reaching a collector is the flux times its area, so area and
+the share captured are the only means of raising it. The energy gathered
+over time has no limit.</p>
 <p><strong>Corollary 2.</strong> <em>A released source gives any power
 for a time
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>/</mi><mi>P</mi></mrow><annotation encoding="application/x-tex">E/P</annotation></semantics></math>.</em></p>
@@ -91,8 +91,8 @@ millions of years, so against any human span their
 is zero.</p>
 <p><strong>Corollary 3.</strong> <em>A store placed on a flow gives
 power above the flow for the time
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E/(P - r)</annotation></semantics></math>
-and no more than the flow on average.</em></p>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">E/(P - r)</annotation></semantics></math>
+and no more than the flow averaged over a full cycle.</em></p>
 <p>A pond that holds ten hours of the stream runs the mill at twice the
 stream’s power for ten hours. Over a year the mill does no more work
 than the stream brought. A reservoir behind a dam, a cell charged by
@@ -113,9 +113,13 @@ second’s until the pond runs low.</p>
 <p>
 <label for="store-e">Store</label>
 <input id="store-e" type="range" min="0" max="100" step="5" value="60" style="vertical-align:middle">
-<label for="store-r" style="margin-left:1rem">Refill</label>
+</p>
+<p>
+<label for="store-r">Refill</label>
 <input id="store-r" type="range" min="0" max="10" step="0.5" value="3" style="vertical-align:middle">
-<label for="store-p" style="margin-left:1rem">Draw</label>
+</p>
+<p>
+<label for="store-p">Draw</label>
 <input id="store-p" type="range" min="0" max="12" step="0.5" value="6" style="vertical-align:middle">
 </p>
 <p>
@@ -130,6 +134,6 @@ time until the store is empty is counted from the steps and shown beside
 the theorem’s value.
 </figcaption>
 </figure>
-<script src="collect-or-release.js?v=66af153e"></script>
+<script src="collect-or-release.js?v=fa06b85c"></script>
 </body>
 </html>

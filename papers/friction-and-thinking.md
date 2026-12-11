@@ -21,6 +21,6 @@ First you have to form the idea, test it against what you know and throw away th
 </figure>
 <script src="friction-and-thinking.js"></script>
 
-The critics are half right about one thing. Every tool that removes a mechanical skill lets that specific skill fade. Writing did shrink verbatim oral memory, and calculators did make people slower at long division by hand. What the critics miss is the trade. Mathematicians did not stop doing mathematics when calculators arrived. They stopped spending hours on arithmetic tables and spent those hours on harder problems.
+The critics are half right about one thing. Every tool that removes a mechanical skill lets that specific skill fade. Writing shrank verbatim oral memory while calculators made people slower at long division by hand. What the critics miss is the trade. Once calculators arrived, mathematicians stopped spending hours on arithmetic tables and spent those hours on harder problems.
 
-The real boundary sits between encoding and judgment. Outsourcing grammar, layout or arithmetic frees attention for the core question. Outsourcing the thinking itself leaves nothing behind. When a new tool removes friction, the work does not vanish. It moves upstream into deciding what is true and what is worth saying.
+The boundary sits between encoding and judgment. Outsourcing grammar, layout or arithmetic frees attention for the core question. Outsourcing the thinking itself leaves nothing behind. When a new tool removes friction, the work moves upstream into deciding what is true and what is worth saying.

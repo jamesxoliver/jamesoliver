@@ -58,7 +58,7 @@ at every cut. More words buy precision by shrinking what each word
 covers.
 </figcaption>
 </figure>
-<script src="language-is-compression.js?v=975f80ae"></script>
+<script src="language-is-compression.js?v=6ac1156f"></script>
 <p>That collapse always throws detail away. Cutting a continuous range
 of width
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>W</mi><annotation encoding="application/x-tex">W</annotation></semantics></math>
@@ -66,13 +66,14 @@ into
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
 discrete words fixes both the scope of each word and the worst error at
 any boundary:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">scope</mtext><mo>=</mo><mfrac><mi>W</mi><mi>N</mi></mfrac><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mtext mathvariant="normal">max error</mtext><mo>=</mo><mfrac><mi>W</mi><mrow><mn>2</mn><mi>N</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{scope} = \frac{W}{N} \qquad\qquad \text{max error} = \frac{W}{2N}</annotation></semantics></math></p>
-<p>The two are exact reciprocals. Doubling the number of words halves
-the span each word covers and halves the worst error at a cut, while
-adding one bit to the
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi>log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mi>N</mi></mrow><annotation encoding="application/x-tex">\log_2 N</annotation></semantics></math>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mtext mathvariant="normal">scope</mtext><mo>=</mo><mfrac><mi>W</mi><mi>N</mi></mfrac><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mtext mathvariant="normal">precision</mtext><mo>=</mo><mfrac><mi>N</mi><mi>W</mi></mfrac><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mtext mathvariant="normal">max error</mtext><mo>=</mo><mfrac><mi>W</mi><mrow><mn>2</mn><mi>N</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{scope} = \frac{W}{N} \qquad\qquad \text{precision} = \frac{N}{W} \qquad\qquad \text{max error} = \frac{W}{2N}</annotation></semantics></math></p>
+<p>Scope and precision are exact reciprocals, while the worst boundary
+error is half the scope. Doubling the number of words halves the span
+each word covers and halves the worst error at a cut, while adding one
+bit to the
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>log</mo><mn>2</mn></msub><mi>N</mi></mrow><annotation encoding="application/x-tex">\log_2 N</annotation></semantics></math>
 bits a choice of word can carry. The word tree covers oaks, pines,
-saplings and fallen logs. Every word trades scope for precision. A broad
+saplings and birches. Every word trades scope for precision. A broad
 word like work can mean digging a ditch, holding a job, painting a wall
 or force times distance, so it says little until context narrows it. A
 narrow word points to one thing and fits nowhere else. Adding modifiers
@@ -81,16 +82,16 @@ for.</p>
 <p>Once a mind has separate words for red and orange, it starts treating
 the cut as a feature of light instead of a feature of the word. The same
 mistake happens everywhere else. One person is a parent, a coworker, a
-neighbor and an animal at the same time. Each label is a valid fraction
-built from the same numerator divided by a different denominator. Many
-arguments are just two people dividing the same thing by different
-denominators and mistaking the two answers for a contradiction.</p>
+neighbor and an animal at the same time. Each label is a valid slice
+taken inside its own comparison, the way one number gives different
+ratios against different denominators. Many arguments come from two
+people comparing the same thing against different references and
+mistaking the two answers for a contradiction.</p>
 <p>A word also carries the point of view that named it. Calling light a
 wave points your eye toward interference. Calling it a particle points
 your eye toward single hits on a screen. One puppet casts different
-shadows depending on where you hold the lamp. Changing the word does not
-change the thing. It moves the lamp so different parts of the thing come
-into view.</p>
+shadows depending on where you hold the lamp. Renaming moves the lamp so
+different parts of the same thing come into view.</p>
 <p>Words work because they keep enough of the pattern for another mind
 to rebuild what you meant. They fail when we forget that the cuts belong
 to the word.</p>

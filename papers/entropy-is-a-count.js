@@ -4,6 +4,7 @@
   var cv = fig.querySelector('canvas'), ctx = cv.getContext('2d'), out = fig.querySelector('output');
   var inN = document.getElementById('deck-n');
   var deck = [], shuffles = 0, sorted = 0, shown = [], tick = 0, visible = true, hitFlash = 0;
+  var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   function fact(k) { var f = 1; for (var i = 2; i <= k; i++) f *= i; return f; }
   function isDark() { return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches; }
@@ -65,22 +66,27 @@
       }
     }
 
-    // Bottom comparison strip: observed vs Theorem 1
+    // Bottom comparison strip: observed vs Theorem 1 on a log scale (0.05% to 100%)
     var n = +inN.value, pred = 2 * fact(n) * fact(n) / fact(2 * n);
     var obs = shuffles ? sorted / shuffles : 0;
+    var LOG_MIN = Math.log10(0.0005), LOG_MAX = 0;
+    function logFrac(p) {
+      if (p <= 0) return 0;
+      return Math.max(0, Math.min(1, (Math.log10(Math.max(p, 0.0005)) - LOG_MIN) / (LOG_MAX - LOG_MIN)));
+    }
     var barL = 16, barR = W - 16, barW = barR - barL, by = H - 14;
     ctx.fillStyle = col; ctx.globalAlpha = 0.15;
     ctx.fillRect(barL, by, barW, 5);
     ctx.globalAlpha = 1;
     ctx.fillStyle = red;
-    ctx.fillRect(barL, by, Math.min(barW, barW * obs), 5);
+    ctx.fillRect(barL, by, barW * logFrac(obs), 5);
     // Theorem 1 tick
-    var px = barL + Math.min(barW, barW * pred);
+    var px = barL + barW * logFrac(pred);
     ctx.strokeStyle = col; ctx.lineWidth = 2;
     ctx.beginPath(); ctx.moveTo(px, by - 3); ctx.lineTo(px, by + 8); ctx.stroke();
 
     out.textContent = shuffles.toLocaleString('en-US') + ' shuffles · landed in suits: ' + (100 * obs).toFixed(2) +
-      '% · ratio of the counts (tick): ' + (100 * pred).toFixed(2) + '%';
+      '% · ratio of the counts (tick, log scale): ' + (100 * pred).toFixed(2) + '%';
   }
 
   function frame() {
@@ -106,7 +112,24 @@
     }).observe(cv);
   }
 
-  inN.addEventListener('input', function () { reset(); draw(); });
+  function runBatch(count) {
+    for (var k = 0; k < count; k++) {
+      shuffle(); shuffles++;
+      if (inSuits(deck)) sorted++;
+    }
+    shown = deck.slice();
+  }
+
+  function onInput() {
+    reset();
+    if (still) runBatch(5000);
+    draw();
+  }
+
+  inN.addEventListener('input', onInput);
   window.addEventListener('resize', draw);
-  reset(); draw(); requestAnimationFrame(frame);
+  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', draw);
+  reset();
+  if (still) { runBatch(5000); draw(); }
+  else { draw(); requestAnimationFrame(frame); }
 })();

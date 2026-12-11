@@ -28,34 +28,43 @@
 
     var N = +inN.value;
     var L = 12, R = W - 12, barW = R - L;
-    var topY = 22, barH = Math.max(24, (H - 68) / 2), botY = topY + barH + 22;
+    var topY = 22, barH = Math.max(22, (H - 66) / 2), botY = topY + barH + 22;
 
-    // Top bar: continuous spectrum
+    // Top bar: continuous spectrum (clipped strictly inside [L, R])
+    ctx.save();
+    ctx.beginPath(); ctx.rect(L, topY, barW, barH); ctx.clip();
     var steps = Math.max(120, Math.round(barW));
     for (var i = 0; i < steps; i++) {
       var t = i / steps;
       ctx.fillStyle = nmToRgb(MIN_NM + t * SPAN);
       ctx.fillRect(L + t * barW, topY, Math.ceil(barW / steps) + 1, barH);
     }
+    ctx.restore();
 
-    // Bottom bar: N discrete word buckets
+    // Bottom bar: N discrete word buckets (clipped strictly inside [L, R])
+    ctx.save();
+    ctx.beginPath(); ctx.rect(L, botY, barW, barH); ctx.clip();
     var bw = barW / N;
     for (var k = 0; k < N; k++) {
       var midNm = MIN_NM + ((k + 0.5) / N) * SPAN;
       ctx.fillStyle = nmToRgb(midNm);
-      ctx.fillRect(L + k * bw, botY, Math.ceil(bw), barH);
+      ctx.fillRect(L + k * bw, botY, Math.ceil(bw) + 0.5, barH);
     }
+    // High-contrast double-stroke cut lines (visible on both dark violet and bright yellow)
+    for (var k = 1; k < N; k++) {
+      var x = L + k * bw;
+      ctx.strokeStyle = 'rgba(255,255,255,0.65)'; ctx.lineWidth = 2.2;
+      ctx.beginPath(); ctx.moveTo(x, botY); ctx.lineTo(x, botY + barH); ctx.stroke();
+      ctx.strokeStyle = 'rgba(0,0,0,0.85)'; ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(x, botY); ctx.lineTo(x, botY + barH); ctx.stroke();
+    }
+    ctx.restore();
 
-    // Cut lines & labels
     ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = 1;
     ctx.strokeRect(L, topY, barW, barH);
     ctx.strokeRect(L, botY, barW, barH);
-    for (var k = 1; k < N; k++) {
-      var x = L + k * bw;
-      ctx.beginPath(); ctx.moveTo(x, botY); ctx.lineTo(x, botY + barH); ctx.stroke();
-    }
 
-    ctx.font = '12px sans-serif'; ctx.textBaseline = 'bottom'; ctx.textAlign = 'left';
+    ctx.font = '11.5px sans-serif'; ctx.textBaseline = 'bottom'; ctx.textAlign = 'left';
     ctx.fillText('continuous light (380 to 740 nm)', L, topY - 4);
     ctx.fillText(N + ' discrete words', L, botY - 4);
 

@@ -19,19 +19,19 @@ The second assumption rules the sphere out. A surface made of flat parts is a po
 
 To hold its shape with pinned joints, a structure needs triangular faces. A triangle cannot change shape without changing the length of a side, while a face with four or more sides can fold at its corners unless its joints resist bending. A convex polyhedron whose faces are all triangles is rigid to first order.
 
-**Definition 1.** Inscribe a regular icosahedron in a sphere, divide each of its faces into $\nu^2$ triangles and project every new vertex outward onto the sphere. The resulting polyhedron $\mathcal{P}_\nu$ is the *geodesic dome of frequency* $\nu$.
+**Definition 1.** Inscribe a regular icosahedron in a sphere, divide each of its faces into $\nu^2$ triangles and project every new vertex outward onto the sphere. The resulting polyhedron $\mathcal{P}_\nu$ is the *geodesic sphere of frequency* $\nu$. Its upper half, which splits cleanly along an equatorial plane at even frequencies, is the *geodesic dome of frequency* $\nu$.
 
 Each $\mathcal{P}_\nu$ is convex and every face is a flat triangle, so each is buildable and rigid. As the frequency rises the vertices crowd the sphere and
 
 $$S(\mathcal{P}_\nu)\to S_{\mathrm{sphere}},\qquad V(\mathcal{P}_\nu)\to V_{\mathrm{sphere}}\qquad(\nu\to\infty).$$
 
-**Theorem 1.** *Among enclosures of volume $V$ built from flat parts, no surface area is as small as $S_{\mathrm{sphere}}$ and geodesic domes come arbitrarily close to it. For any $\varepsilon>0$ there is a frequency $\nu$ at which the geodesic dome of volume $V$ has surface area at most $S_{\mathrm{sphere}}+\varepsilon$.*
+**Theorem 1.** *Among enclosures of volume $V$ built from flat parts, no surface area is as small as $S_{\mathrm{sphere}}$ and geodesic spheres come arbitrarily close to it. For any $\varepsilon>0$ there is a frequency $\nu$ at which the geodesic sphere of volume $V$ has surface area at most $S_{\mathrm{sphere}}+\varepsilon$.*
 
-*Proof.* Every enclosure built from flat parts is a polyhedron and by the isoperimetric inequality its area exceeds that of the sphere of the same volume. For the approach, scale each $\mathcal{P}_\nu$ so that it encloses exactly $V$. Since $V(\mathcal{P}_\nu)\to V_{\mathrm{sphere}}$, the scale factor tends to one and the scaled areas tend to $S_{\mathrm{sphere}}$. Scaling keeps every face flat and triangular, so each scaled dome is still buildable and rigid. $\square$
+*Proof.* Every enclosure built from flat parts is a polyhedron and by the isoperimetric inequality its area exceeds that of the sphere of the same volume. For the approach, scale each $\mathcal{P}_\nu$ so that it encloses $V$. Since $V(\mathcal{P}_\nu)\to V_{\mathrm{sphere}}$, the scale factor tends to one and the scaled areas tend to $S_{\mathrm{sphere}}$. Scaling keeps every face flat and triangular, so each scaled polyhedron is still buildable and rigid. $\square$
 
 **Corollary 1.** *A hemispherical dome on the ground covers a volume $V$ with a surface of $(18\pi)^{1/3}V^{2/3}\approx 3.84\,V^{2/3}$. A cube on the ground covers the same volume with walls and a roof of $5\,V^{2/3}$. The dome uses 23 percent less surface and a geodesic dome approaches that figure as its frequency rises.*
 
-**Corollary 2.** *The surface by which a geodesic sphere exceeds the sphere of equal volume falls in inverse proportion to its number of joints. With $N$ joints the excess is close to $0.62/N$ of the sphere's area, so halving the excess doubles the joints. A dome is half the sphere with half the joints and for it the constant is $0.31$.*
+**Corollary 2.** *The surface by which a geodesic sphere exceeds the sphere of equal volume falls in inverse proportion to its number of joints. With $N$ joints the excess is close to $0.62/N$ of the sphere's area, so halving the excess doubles the joints. At even frequencies a hemispherical dome is half the sphere with about half the joints and for it the constant is $0.31$.*
 
 *Proof.* Each flat triangle lies below the sphere by a distance proportional to the square of its edge and the edge shrinks in proportion to $1/\nu$, so the excess area falls as $1/\nu^2$. A geodesic sphere of frequency $\nu$ has $10\nu^2+2$ joints, which grow as $\nu^2$. The product of the excess and the number of joints therefore settles to a constant. Computed from Definition 1, it is 0.775, 0.671, 0.632, 0.623, 0.621 and 0.620 at frequencies 1, 2, 4, 8, 16 and 32. $\square$
 
@@ -50,9 +50,9 @@ The theorem would be false if a structure built from flat parts enclosed a volum
 The bubble reaches the sphere at once because nothing in it is flat. The dome reaches it by subdivision and pays for each step in joints.
 
 <figure id="dome-figure">
-<canvas style="width:100%;aspect-ratio:1/1;touch-action:none;cursor:grab" aria-label="Geodesic dome of the chosen frequency"></canvas>
+<canvas style="width:100%;max-width:26rem;aspect-ratio:1/1;display:block;margin:0 auto;touch-action:none;cursor:grab" aria-label="Geodesic sphere of the chosen frequency"></canvas>
 <p><label for="dome-frequency">Frequency</label> <input id="dome-frequency" type="range" min="1" max="8" value="3" style="vertical-align:middle"></p>
 <p><output for="dome-frequency" aria-live="polite"></output></p>
-<figcaption>The geodesic sphere of each frequency, computed from Definition 1. The surface figure compares the polyhedron with a sphere of equal volume. Joints, panel types and strut lengths are counted over the whole sphere and a dome is its upper half. Drag to turn it.</figcaption>
+<figcaption>The geodesic sphere of each frequency, computed from Definition 1. The surface figure compares the polyhedron with a sphere of equal volume. Joints, panel types and strut lengths are counted over the whole sphere, and even frequencies divide cleanly into a flat-based hemispherical dome. Drag to turn it.</figcaption>
 </figure>
 <script src="geodesic-dome.js"></script>

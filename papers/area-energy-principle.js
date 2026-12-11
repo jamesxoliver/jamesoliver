@@ -29,7 +29,7 @@
     var dark = isDark();
     var col = (getComputedStyle(fig).color.match(/\d+(\.\d+)?/g) || [0, 0, 0]).slice(0, 3).join(",");
     var fluxCol = dark ? "#ff8a4c" : "#d65a1f";
-    var unit = Math.min((w / 2 - 22) / 10, (h / 2 - 22) / 1);
+    var unit = Math.min((w / 2 - 14) / 10, (h / 2 - 14) / 1);
     var cx = w / 2, cy = h / 2;
 
     // Equal-volume unit sphere reference (dashed circle)
@@ -49,19 +49,34 @@
     ctx.fillStyle = "rgba(" + col + ",0.14)"; ctx.fill();
     ctx.strokeStyle = "rgba(" + col + ",0.88)"; ctx.lineWidth = 1.4; ctx.stroke();
 
-    // Exchange flux ticks perpendicular to the boundary (count scales with surface ratio)
+    // Exchange flux ticks spaced uniformly by arc length around the ellipse
+    var SAMPLES = 360;
+    var arc = new Array(SAMPLES + 1);
+    arc[0] = 0;
+    var prevX = cx + rx, prevY = cy;
+    for (var k = 1; k <= SAMPLES; k++) {
+      var aTh = (k / SAMPLES) * 2 * Math.PI;
+      var curX = cx + rx * Math.cos(aTh), curY = cy + ry * Math.sin(aTh);
+      arc[k] = arc[k - 1] + Math.hypot(curX - prevX, curY - prevY);
+      prevX = curX; prevY = curY;
+    }
+    var totalLen = arc[SAMPLES] || 1;
     var count = Math.min(64, Math.max(8, Math.round(8 * Math.sqrt(ratio))));
+    var tick = w < 420 ? 7 : 9;
     ctx.strokeStyle = fluxCol;
     ctx.lineWidth = 1.2;
     ctx.globalAlpha = 0.78;
+    var ptr = 0;
     for (var i = 0; i < count; i++) {
-      var th = (i / count) * 2 * Math.PI;
+      var target = (i / count) * totalLen;
+      while (ptr < SAMPLES - 1 && arc[ptr + 1] < target) ptr++;
+      var seg = arc[ptr + 1] - arc[ptr] || 1;
+      var frac = (target - arc[ptr]) / seg;
+      var th = ((ptr + frac) / SAMPLES) * 2 * Math.PI;
       var px = cx + rx * Math.cos(th), py = cy + ry * Math.sin(th);
-      // Outward normal to ellipse (cos/rx, sin/ry)
       var nx = Math.cos(th) / rx, ny = Math.sin(th) / ry;
       var nl = Math.hypot(nx, ny) || 1;
       nx /= nl; ny /= nl;
-      var tick = 9;
       ctx.beginPath();
       ctx.moveTo(px + nx * 2, py + ny * 2);
       ctx.lineTo(px + nx * (2 + tick), py + ny * (2 + tick));

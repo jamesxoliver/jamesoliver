@@ -16,7 +16,7 @@
     ctx.clearRect(0, 0, W, H);
 
     var G = +inG.value, drift = +inD.value / 100;
-    var writeFidelity = 0.85; // single fixed encoding/decoding loss, independent of generations
+    var writeFidelity = 0.80; // single fixed encoding loss (epsilon = 0.20), so oral wins at g=1 for all d<=15%
     var L = 42, R = W - 16, T = 20, B = H - 28;
     var oralCol = dark ? '#ff8a4c' : '#c84b1c';
     var writCol = dark ? '#7ea2ff' : '#2f62cf';
@@ -24,18 +24,14 @@
     function X(g) { return L + (R - L) * g / 50; }
     function Y(v) { return B - (B - T) * v; }
 
-    // Axes
     ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = 1;
     ctx.beginPath(); ctx.moveTo(L, T); ctx.lineTo(L, B); ctx.lineTo(R, B); ctx.stroke();
 
-    // Written line (flat after initial encoding loss)
+    // Written line
     ctx.strokeStyle = writCol; ctx.lineWidth = 2;
-    ctx.beginPath();
-    ctx.moveTo(X(0), Y(writeFidelity));
-    ctx.lineTo(X(50), Y(writeFidelity));
-    ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(X(0), Y(writeFidelity)); ctx.lineTo(X(50), Y(writeFidelity)); ctx.stroke();
 
-    // Oral decay curve (1 - drift)^g
+    // Oral decay curve
     ctx.strokeStyle = oralCol; ctx.lineWidth = 2;
     ctx.beginPath();
     for (var g = 0; g <= 50; g++) {
@@ -53,19 +49,23 @@
     ctx.fillStyle = writCol; ctx.beginPath(); ctx.arc(gx, Y(writeFidelity), 4.5, 0, 2 * Math.PI); ctx.fill();
     ctx.fillStyle = oralCol; ctx.beginPath(); ctx.arc(gx, Y(oralNow), 4.5, 0, 2 * Math.PI); ctx.fill();
 
-    // Inline labels
-    ctx.font = '11px sans-serif'; ctx.textBaseline = 'bottom'; ctx.textAlign = 'left';
-    ctx.fillStyle = writCol; ctx.fillText('written copy', L + 6, Y(writeFidelity) - 4);
-    ctx.fillStyle = oralCol; ctx.fillText('oral memory', L + 6, Y(Math.pow(1 - drift, 4)) + 16);
+    // Collision-free inline labels at right edge
+    ctx.font = '11px sans-serif'; ctx.textAlign = 'right';
+    ctx.fillStyle = writCol; ctx.textBaseline = 'bottom';
+    ctx.fillText('written copy (80%)', R - 4, Y(writeFidelity) - 4);
+    var endOral = Math.pow(1 - drift, 50);
+    var oralLblY = Y(endOral) > Y(writeFidelity) + 18 ? Y(endOral) - 5 : Math.min(B - 4, Y(endOral) + 14);
+    ctx.fillStyle = oralCol; ctx.textBaseline = 'bottom';
+    ctx.fillText('oral memory', R - 4, oralLblY);
 
     ctx.fillStyle = col; ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
     ctx.fillText('0%', L - 5, B); ctx.fillText('100%', L - 5, T);
     ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-    ctx.fillText('0', L, B + 6); ctx.fillText('50 generations', R - 34, B + 6);
+    ctx.fillText('0', L, B + 6); ctx.fillText('50 generations', R - 38, B + 6);
 
     out.textContent = 'after ' + G + (G === 1 ? ' generation' : ' generations') +
       ' at ' + Math.round(drift * 100) + '% drift per retelling · oral kept: ' +
-      (100 * oralNow).toFixed(1) + '% · written copy: ' + Math.round(100 * writeFidelity) + '%';
+      (100 * oralNow).toFixed(1) + '% · written copy: 80.0%';
   }
 
   [inG, inD].forEach(function (el) { el.addEventListener('input', draw); });
