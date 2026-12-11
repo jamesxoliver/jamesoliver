@@ -11,7 +11,8 @@ Speech never travels on a single track. One channel carries the words, which are
 
 <figure id="speech-figure">
 <canvas style="width:100%;aspect-ratio:1.9/1;box-sizing:border-box;border:1px solid currentColor" aria-label="2 by 2 plane of chosen words versus vocal tone"></canvas>
-<p><label for="speech-w">Words</label> <input id="speech-w" type="range" min="-100" max="100" step="5" value="75" style="vertical-align:middle"> &nbsp; <label for="speech-t">Vocal tone</label> <input id="speech-t" type="range" min="-100" max="100" step="5" value="-60" style="vertical-align:middle"></p>
+<p><label for="speech-w">Words</label> <input id="speech-w" type="range" min="-100" max="100" step="5" value="75" style="vertical-align:middle"></p>
+<p><label for="speech-t">Vocal tone</label> <input id="speech-t" type="range" min="-100" max="100" step="5" value="-60" style="vertical-align:middle"></p>
 <p><output for="speech-w speech-t" aria-live="off"></output></p>
 <figcaption>Drag the point directly on the plane or move the sliders. Along the dashed diagonal both channels agree. Off the diagonal, the two channels pull apart and the harder-to-fake vocal tone decides how the sentence lands.</figcaption>
 </figure>

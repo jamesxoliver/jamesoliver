@@ -15,7 +15,8 @@ Oral speech wins at one generation because it keeps tone and shared context. Wri
 
 <figure id="writing-figure">
 <canvas style="width:100%;aspect-ratio:2.8/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Oral transmission drift compared against written transmission across generations"></canvas>
-<p><label for="writing-g">Generations</label> <input id="writing-g" type="range" min="1" max="50" step="1" value="15" style="vertical-align:middle"> &nbsp; <label for="writing-d">Memory drift per retelling</label> <input id="writing-d" type="range" min="1" max="15" step="1" value="6" style="vertical-align:middle"></p>
+<p><label for="writing-g">Generations</label> <input id="writing-g" type="range" min="1" max="50" step="1" value="15" style="vertical-align:middle"></p>
+<p><label for="writing-d">Memory drift per retelling</label> <input id="writing-d" type="range" min="1" max="15" step="1" value="6" style="vertical-align:middle"></p>
 <p><output for="writing-g writing-d" aria-live="off"></output></p>
 <figcaption>Signal kept after repeated retellings by memory compared against reading from a written record. Each oral step compounds the loss, while a written copy pays the encoding cost once.</figcaption>
 </figure>

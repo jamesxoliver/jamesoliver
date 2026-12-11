@@ -11,3 +11,4 @@ img { max-width: 100%; }
 .notes ul { margin: 0.35rem 0 1.25rem; }
 .notes nav { margin-bottom: 1.25rem; }
 output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }

@@ -11,7 +11,8 @@ The answer is one number. Every such system gains errors at some rate and remove
 
 <figure id="decay-figure">
 <canvas style="width:100%;aspect-ratio:2.6/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Ten random walks of error count against the failure margin"></canvas>
-<p><label for="decay-r">Removal rate r (arrivals a = 1/day)</label> <input id="decay-r" type="range" min="0" max="2" step="0.05" value="0.5" style="vertical-align:middle"> &nbsp; <label for="decay-m">Margin M</label> <input id="decay-m" type="range" min="5" max="30" step="1" value="20" style="vertical-align:middle"></p>
+<p><label for="decay-r">Removal rate r (arrivals a = 1/day)</label> <input id="decay-r" type="range" min="0" max="2" step="0.05" value="0.5" style="vertical-align:middle"></p>
+<p><label for="decay-m">Margin M</label> <input id="decay-m" type="range" min="5" max="30" step="1" value="20" style="vertical-align:middle"></p>
 <p><output for="decay-r decay-m" aria-live="off"></output></p>
 <figcaption>Ten runs of errors arriving at one per day against a failure margin M. Below r = 1 the walks climb steadily to M in a predictable lifespan. Above r = 1 they hug zero and fail only on a rare unbroken run of bad luck.</figcaption>
 </figure>

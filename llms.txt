@@ -20,9 +20,9 @@
 
 ### Biology
 
-- [The Portable Equator](https://jamesoliver.xyz/papers/the-portable-equator.md): Humans are equatorial primates whose naked bodies require 27 to 31 degrees Celsius and bright daytime light, so living at high latitudes or indoors depends on carrying an artificial equator around the body.
-- [The Particle Size Principle](https://jamesoliver.xyz/papers/particle-size-principle.md): Cutting a fixed mass of food into smaller particles multiplies its surface area as 3/r, accelerating enzymatic digestion and nutrient delivery past the rates human chewing evolved to produce.
 - [The Grim Reaper Shuffle](https://jamesoliver.xyz/papers/the-grim-reaper-shuffle.md): A slow sweating biped can outlast a faster panting quadruped in heat because decoupled breathing and eccrine sweat hold heat loss above heat generation at a steady jog.
+- [The Particle Size Principle](https://jamesoliver.xyz/papers/particle-size-principle.md): Cutting a fixed mass of food into smaller particles multiplies its surface area as 3/r, accelerating enzymatic digestion and nutrient delivery past the rates human chewing evolved to produce.
+- [The Portable Equator](https://jamesoliver.xyz/papers/the-portable-equator.md): Humans are equatorial primates whose naked bodies require 27 to 31 degrees Celsius and bright daytime light, so living at high latitudes or indoors depends on carrying an artificial equator around the body.
 
 ### Epistemology
 

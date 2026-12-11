@@ -15,7 +15,8 @@ Outside that band, metabolic heating or cooling load grows with the gap $|T_{\te
 
 <figure id="equator-figure">
 <canvas style="width:100%;aspect-ratio:2.6/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Ambient temperature and light compared against the human equatorial baseline"></canvas>
-<p><label for="eq-lat">Latitude (winter)</label> <input id="eq-lat" type="range" min="0" max="65" step="1" value="45" style="vertical-align:middle"> &nbsp; <label><input id="eq-indoor" type="checkbox"> Inside an office</label></p>
+<p><label for="eq-lat">Latitude (winter)</label> <input id="eq-lat" type="range" min="0" max="65" step="1" value="45" style="vertical-align:middle"></p>
+<p><label><input id="eq-indoor" type="checkbox"> Inside an office</label></p>
 <p><output for="eq-lat eq-indoor" aria-live="off"></output></p>
 <figcaption>Winter ambient temperature and daytime light by latitude compared against the human naked thermoneutral band (27 to 31 °C) and outdoor daylight. Moving indoors solves the cold while cutting daytime light by roughly two orders of magnitude.</figcaption>
 </figure>
