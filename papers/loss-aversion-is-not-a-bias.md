@@ -1,7 +1,9 @@
 ---
-title: Loss Aversion Is Not a Bias
 subject: economics
+claim: In a compounding system a loss demands a steeper percentage gain to break even, so weighing losses heavier than equal gains is survival arithmetic rather than a cognitive bias.
 ---
+
+# Loss Aversion Is Not a Bias
 
 Behavioral economics treats loss aversion as a quirk of human psychology. Offer someone a coin flip where heads wins one hundred dollars and tails loses one hundred dollars. Most people say no. Textbooks call that irrational because the average payoff is zero.
 

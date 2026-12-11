@@ -1,7 +1,9 @@
 ---
-title: Why Years Feel Faster as You Age
 subject: psychology
+claim: Each new year is a smaller fraction of your lived memory, so subjective time grows logarithmically like the harmonic series while routine compresses repeated days.
 ---
+
+# Why Years Feel Faster as You Age
 
 A summer at age eight felt endless. A whole year at age forty slips by in a blink. Almost everyone notices this. Almost everyone blames it on being busy.
 

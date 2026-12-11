@@ -24,8 +24,8 @@
 - [Collect or Release](https://jamesoliver.xyz/papers/collect-or-release.md): We either collect energy already in motion or release energy held in a store and what separates the two is whether the source refills faster than we draw on it.
 - [Renewable Energy Is Nuclear](https://jamesoliver.xyz/papers/renewable-energy-is-nuclear.md): Sunlight, wind, falling water, wood and coal are one source, the fusion of hydrogen in the Sun, reaching us after different delays.
 - [The Law of Oxygen](https://jamesoliver.xyz/papers/the-law-of-oxygen.md): In any supply network structured as a tree, severing one upstream bottleneck cuts off all downstream units at once, while a distributed mesh survives single cuts.
-- [you-can-only-steer-ahead-of-your-lag](https://jamesoliver.xyz/papers/you-can-only-steer-ahead-of-your-lag.md)
-- [almost-every-power-plant-just-spins-a-magnet](https://jamesoliver.xyz/papers/almost-every-power-plant-just-spins-a-magnet.md)
+- [You Can Only Steer Ahead of Your Lag](https://jamesoliver.xyz/papers/you-can-only-steer-ahead-of-your-lag.md): Any feedback loop with round-trip delay chases the past until its prediction lead exceeds its lag, crossing the line from reactive oscillation to anticipatory control.
+- [Almost Every Power Plant Just Spins a Magnet](https://jamesoliver.xyz/papers/almost-every-power-plant-just-spins-a-magnet.md): Almost every power plant spins a magnet inside a coil and the real efficiency gap comes from how many conversion steps sit between the primary source and the shaft.
 
 ### Mathematics
 
@@ -40,8 +40,8 @@
 - [The Particle Size Principle](https://jamesoliver.xyz/papers/particle-size-principle.md): Cutting a fixed mass of food into smaller particles multiplies its surface area as 3/r, accelerating enzymatic digestion and nutrient delivery past the rates human chewing evolved to produce.
 - [The Portable Equator](https://jamesoliver.xyz/papers/the-portable-equator.md): Humans are equatorial primates whose naked bodies require 27 to 31 degrees Celsius and bright daytime light, so living at high latitudes or indoors depends on carrying an artificial equator around the body.
 - [The Medication Orbit Map](https://jamesoliver.xyz/papers/the-medication-orbit-map.md): Flat prescription lists hide prescribing cascades where one drug’s side effects trigger a second and third drug, while grouping pills into causal orbits makes clinician-guided deprescribing legible.
-- [why-apex-predators-are-rare](https://jamesoliver.xyz/papers/why-apex-predators-are-rare.md)
-- [why-organisms-split-memory-into-layers](https://jamesoliver.xyz/papers/why-organisms-split-memory-into-layers.md)
+- [Why Apex Predators Are Rare](https://jamesoliver.xyz/papers/why-apex-predators-are-rare.md): Each step up a food chain loses roughly nine tenths of its energy to heat and metabolism, shrinking available biomass geometrically and capping ecosystems at four or five tiers.
+- [Why Organisms Split Memory Into Layers](https://jamesoliver.xyz/papers/why-organisms-split-memory-into-layers.md): Fast memory burns heavy calories while permanent memory updates slowly, so organisms split knowledge across DNA, habits and conscious thought the same way computers split ROM, disk and RAM.
 
 ### Psychology
 
@@ -49,7 +49,7 @@
 - [Trauma Is an Outdated Calibration](https://jamesoliver.xyz/papers/trauma-is-an-outdated-calibration.md): An alarm tuned to a dangerous room keeps firing in a safe one and fleeing every time it rings stops the brain from ever learning the room changed.
 - [Why Subtraction Beats Addition](https://jamesoliver.xyz/papers/why-subtraction-beats-addition.md): We adapt fast to new gains and slowly to ongoing friction, so removing one persistent irritant raises baseline well-being more than adding many pleasures.
 - [Why Societies Converge on the Same Basic Rules](https://jamesoliver.xyz/papers/why-societies-converge-on-the-same-basic-rules.md): Societies converge on honesty, reciprocity and non-violence because repeated interaction makes cooperation pay more than cheating whenever people expect to meet again.
-- [why-years-feel-faster-as-you-age](https://jamesoliver.xyz/papers/why-years-feel-faster-as-you-age.md)
+- [Why Years Feel Faster as You Age](https://jamesoliver.xyz/papers/why-years-feel-faster-as-you-age.md): Each new year is a smaller fraction of your lived memory, so subjective time grows logarithmically like the harmonic series while routine compresses repeated days.
 
 ### Economics
 
@@ -58,7 +58,7 @@
 - [Too Integrated to Fail](https://jamesoliver.xyz/papers/too-integrated-to-fail.md): Systemic risk in a financial network scales with how much flow passes through a node rather than how many assets sit on its balance sheet.
 - [Money Is Option Space](https://jamesoliver.xyz/papers/money-is-option-space.md): Money does not create happiness on its own; it only expands the set of options you can afford while well-being depends on what you do inside that space.
 - [Bounded Downside, Open Upside](https://jamesoliver.xyz/papers/bounded-downside-open-upside.md): When your downside is capped and survivable while your upside is many times larger, taking the shot beats playing it safe even when failure is the most likely outcome.
-- [loss-aversion-is-not-a-bias](https://jamesoliver.xyz/papers/loss-aversion-is-not-a-bias.md)
+- [Loss Aversion Is Not a Bias](https://jamesoliver.xyz/papers/loss-aversion-is-not-a-bias.md): In a compounding system a loss demands a steeper percentage gain to break even, so weighing losses heavier than equal gains is survival arithmetic rather than a cognitive bias.
 
 ### Epistemology
 

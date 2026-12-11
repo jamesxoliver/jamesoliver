@@ -1,7 +1,9 @@
 ---
-title: Almost Every Power Plant Just Spins a Magnet
 subject: engineering
+claim: Almost every power plant spins a magnet inside a coil and the real efficiency gap comes from how many conversion steps sit between the primary source and the shaft.
 ---
+
+# Almost Every Power Plant Just Spins a Magnet
 
 Strip away the cooling towers, smokestacks and concrete dams. Almost every power plant on Earth is doing the same nineteenth-century trick: spinning a magnet inside a coil of wire.
 

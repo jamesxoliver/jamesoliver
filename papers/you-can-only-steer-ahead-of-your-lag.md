@@ -1,7 +1,9 @@
 ---
-title: You Can Only Steer Ahead of Your Lag
 subject: engineering
+claim: Any feedback loop with round-trip delay chases the past until its prediction lead exceeds its lag, crossing the line from reactive oscillation to anticipatory control.
 ---
+
+# You Can Only Steer Ahead of Your Lag
 
 Try catching a fly ball by sprinting toward where the ball is right now. You will run in a curve and miss every time. By the time your eyes register the ball, your brain computes a path and your legs move your body, the ball is somewhere else.
 

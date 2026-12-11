@@ -1,7 +1,9 @@
 ---
-title: Why Organisms Split Memory Into Layers
 subject: biology
+claim: Fast memory burns heavy calories while permanent memory updates slowly, so organisms split knowledge across DNA, habits and conscious thought the same way computers split ROM, disk and RAM.
 ---
+
+# Why Organisms Split Memory Into Layers
 
 You do not have to remind your lungs to breathe or your cells how to fold hemoglobin. You had to think hard to tie your shoes at age five, then stopped thinking about it forever. Right now you are holding the start of this sentence in active awareness. You will drop it within seconds.
 

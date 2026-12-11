@@ -1,7 +1,9 @@
 ---
-title: Why Apex Predators Are Rare
 subject: biology
+claim: Each step up a food chain loses roughly nine tenths of its energy to heat and metabolism, shrinking available biomass geometrically and capping ecosystems at four or five tiers.
 ---
+
+# Why Apex Predators Are Rare
 
 Walk across an African savanna and count what you see. You see miles of grass, thousands of grazers and only a handful of lions. Dive into the open ocean and the same ratio holds. Tons of plankton feed shoals of small fish, which feed fewer tuna, which feed a tiny number of sharks.
 
