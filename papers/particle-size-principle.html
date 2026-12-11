@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Particle Size Principle</title>
+<meta name="description" content="Cutting a fixed mass of food into smaller particles multiplies its surface area as 3/r, accelerating enzymatic digestion and nutrient delivery past the rates human chewing evolved to produce.">
+<link rel="alternate" type="text/markdown" href="particle-size-principle.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>The Particle Size Principle</h1>
+<p class="claim"><em>Cutting a fixed mass of food into smaller particles
+multiplies its surface area as 3/r, accelerating enzymatic digestion and
+nutrient delivery past the rates human chewing evolved to
+produce.</em></p>
+<p>A sugar cube and the same weight of powdered sugar contain the exact
+same molecules. Drop both into water and the powder vanishes while the
+cube sits on the bottom. Digestion follows the same rule. Digestive
+enzymes can only break bonds on surfaces they can touch, while molecules
+locked inside an intact particle wait their turn. The question is what
+happens to metabolism when industrial milling shrinks food particles far
+below what teeth can produce.</p>
+<p>The geometry is exact. For a sphere of radius
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>,
+surface area is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4</mn><mi>π</mi><msup><mi>r</mi><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">4\pi r^2</annotation></semantics></math>
+and volume is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac displaystyle="false"><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>r</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">\tfrac{4}{3}\pi r^3</annotation></semantics></math>,
+so the ratio of surface area to volume is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mi>A</mi><mi>V</mi></mfrac><mo>=</mo><mfrac><mn>3</mn><mi>r</mi></mfrac></mrow><annotation encoding="application/x-tex">\frac{A}{V} = \frac{3}{r}</annotation></semantics></math></p>
+<p>Cut the radius by a factor of ten at constant mass and you multiply
+the exposed surface by ten. Grind a whole almond or grain down to fine
+flour and you multiply the enzyme contact area by roughly a hundred.</p>
+<figure id="particle-figure">
+<canvas style="width:100%;aspect-ratio:2.8/1;box-sizing:border-box;border:1px solid currentColor" aria-label="One fixed mass of food cut into smaller particles while exposed surface area multiplies">
+</canvas>
+<p>
+<label for="particle-n">Cuts per side</label>
+<input id="particle-n" type="range" min="1" max="16" step="1" value="1" style="vertical-align:middle">
+</p>
+<p>
+<output for="particle-n" aria-live="off">
+</output>
+</p>
+<figcaption>
+One fixed mass of food divided along each axis. Total volume and
+calories stay constant while total exposed surface area grows in direct
+proportion to the number of cuts.
+</figcaption>
+</figure>
+<script src="particle-size-principle.js?v=20496351"></script>
+<p>For most of human history, teeth set the floor on particle size. Even
+thorough chewing rarely breaks fibrous plant tissue below roughly one
+millimeter, or 1,000 microns. Stone grinding pushed that floor down into
+the hundreds of microns. Steel roller mills reached tens of microns, and
+modern industrial processing routinely produces particles below 50
+microns.</p>
+<p>Human hormone and gut timing evolved inside the chewed range.
+First-phase insulin release clears glucose arriving steadily over
+fifteen to thirty minutes, while intestinal transporters absorb at a
+finite rate. When milling strips away intact cell walls and multiplies
+exposed surface area by one or two orders of magnitude, digestible
+starch and sugar hit the gut wall far faster than whole food allows.</p>
+<p>Controlled feeding studies show the effect directly. Whole apples,
+applesauce and apple juice carry the same sugar yet produce
+progressively sharper blood glucose spikes as structure disappears.
+Steel-cut oats, rolled oats and instant oats follow the same ladder, and
+whole almonds release far less accessible lipid during digestion than
+finely ground almond flour. In a matched-nutrient ward trial, people
+given ultra-processed foods ate roughly 48 grams per minute against 29
+grams per minute on whole foods and consumed about 500 extra calories a
+day, because pre-milled food requires less chewing and delivers energy
+faster.</p>
+<p>Viscosity and intact fiber can still slow absorption, so particle
+size is one lever among several. Even so, the geometric rule holds
+across every digestible solid. Keeping total calories fixed while
+shrinking
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+changes the speed at which the body has to handle them.</p>
+</body>
+</html>

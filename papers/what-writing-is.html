@@ -36,9 +36,25 @@ mind. The question is how ink on paper lets a dead mind speak to a
 living one.</p>
 <p>A spoken thought dies in the air as soon as the sound fades. If it is
 passed on by memory, each listener retells it from an imperfect recall
-and the pattern drifts with every retelling. Writing breaks that chain
-by moving the pattern out of the brain and into a physical surface. A
-reader fifty generations later does not hear a fiftieth copy of a
+and the pattern drifts with every retelling. If a fraction
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+is lost at each step, then after
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+generations only
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>g</mi></msup><annotation encoding="application/x-tex">(1 - d)^g</annotation></semantics></math>
+remains. Writing breaks that chain by moving the pattern out of the
+brain and into a physical surface. It pays a single encoding loss
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ε</mi><annotation encoding="application/x-tex">\varepsilon</annotation></semantics></math>
+once, leaving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">1 - \varepsilon</annotation></semantics></math>
+no matter how many generations pass:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mtext mathvariant="normal">oral</mtext></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>g</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>g</mi></msup><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><msub><mi>F</mi><mtext mathvariant="normal">written</mtext></msub><mo>=</mo><mn>1</mn><mo>−</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">F_{\text{oral}}(g) = (1 - d)^g \qquad\qquad F_{\text{written}} = 1 - \varepsilon</annotation></semantics></math></p>
+<p>Oral speech wins at one generation because it keeps tone and shared
+context. Writing wins as soon as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>g</mi></msup><mo>&lt;</mo><mn>1</mn><mo>−</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">(1 - d)^g &lt; 1 - \varepsilon</annotation></semantics></math>,
+which happens once
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>&gt;</mo><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ε</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">g &gt; \ln(1 - \varepsilon) / \ln(1 - d)</annotation></semantics></math>.
+A reader fifty generations later does not hear a fiftieth copy of a
 memory. The reader decodes a direct copy of the original marks.</p>
 <figure id="writing-figure">
 <canvas style="width:100%;aspect-ratio:2.8/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Oral transmission drift compared against written transmission across generations">

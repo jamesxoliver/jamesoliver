@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Portable Equator</title>
+<meta name="description" content="Humans are equatorial primates whose naked bodies require 27 to 31 degrees Celsius and bright daytime light, so living at high latitudes or indoors depends on carrying an artificial equator around the body.">
+<link rel="alternate" type="text/markdown" href="the-portable-equator.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>The Portable Equator</h1>
+<p class="claim"><em>Humans are equatorial primates whose naked bodies
+require 27 to 31 degrees Celsius and bright daytime light, so living at
+high latitudes or indoors depends on carrying an artificial equator
+around the body.</em></p>
+<p>Put a naked human outside in Minneapolis in January and survival is
+measured in minutes. Put an Arctic fox in the same snow and it sleeps
+comfortably. Humans live from Singapore to Anchorage without fur or
+blubber. The question is how a hairless tropical primate spread across
+the entire planet and what breaks when we seal ourselves inside
+buildings.</p>
+<p>Every mammal has a thermoneutral zone, the range of air temperatures
+where a resting body spends no extra energy to shiver or sweat. For a
+naked human that band is narrow and warm:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>T</mi><mtext mathvariant="normal">TNZ</mtext></msub><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><msup><mn>27</mn><mo>∘</mo></msup><mtext mathvariant="normal">C</mtext><mo>,</mo><mspace width="0.167em"></mspace><msup><mn>31</mn><mo>∘</mo></msup><mtext mathvariant="normal">C</mtext><mo stretchy="true" form="postfix">]</mo></mrow><mspace width="1.0em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><msup><mn>80</mn><mo>∘</mo></msup><mrow><mtext mathvariant="normal">F to </mtext><mspace width="0.333em"></mspace></mrow><msup><mn>88</mn><mo>∘</mo></msup><mtext mathvariant="normal">F</mtext><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">T_{\text{TNZ}} \in [27^\circ\text{C},\, 31^\circ\text{C}] \quad (80^\circ\text{F to } 88^\circ\text{F})</annotation></semantics></math></p>
+<p>Outside that band, metabolic heating or cooling load grows with the
+gap
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">|</mo><msub><mi>T</mi><mtext mathvariant="normal">amb</mtext></msub><mo>−</mo><msub><mi>T</mi><mtext mathvariant="normal">TNZ</mtext></msub><mo stretchy="true" form="postfix">|</mo></mrow><annotation encoding="application/x-tex">|T_{\text{amb}} - T_{\text{TNZ}}|</annotation></semantics></math>.
+The second baseline is light. Near the equator, daylight delivers
+roughly twelve hours of bright sun between
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">10{,}000</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">100{,}000</annotation></semantics></math>
+lux followed by twelve hours of darkness, anchoring cortisol in the
+morning and melatonin at night.</p>
+<figure id="equator-figure">
+<canvas style="width:100%;aspect-ratio:2.6/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Ambient temperature and light compared against the human equatorial baseline">
+</canvas>
+<p>
+<label for="eq-lat">Latitude (winter)</label>
+<input id="eq-lat" type="range" min="0" max="65" step="1" value="45" style="vertical-align:middle">
+  <label><input id="eq-indoor" type="checkbox"> Inside an office</label>
+</p>
+<p>
+<output for="eq-lat eq-indoor" aria-live="off">
+</output>
+</p>
+<figcaption>
+Winter ambient temperature and daytime light by latitude compared
+against the human naked thermoneutral band (27 to 31 °C) and outdoor
+daylight. Moving indoors solves the cold while cutting daytime light by
+roughly two orders of magnitude.
+</figcaption>
+</figure>
+<script src="the-portable-equator.js?v=bfd8ac3a"></script>
+<p>Humans did not wait for genetic evolution to grow fur before leaving
+Africa. Regional traits such as lighter skin for vitamin D synthesis or
+altitude adaptations appeared over thousands of years, while the
+underlying chassis stayed tropical. Instead we used niche construction.
+Fire, pelts, wool, insulated houses and central heating all do one
+physical job: they trap a thin shell of equatorial air right next to the
+skin. A spacesuit on the Moon is the same invention taken to vacuum.</p>
+<p>The catch is what happened when we moved inside to escape the cold.
+Standard indoor offices hold temperature close to comfort with clothing,
+while cutting daytime illumination from roughly
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>,</mo><mn>000</mn></mrow><annotation encoding="application/x-tex">50{,}000</annotation></semantics></math>
+lux outdoors down to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>300</mn><annotation encoding="application/x-tex">300</annotation></semantics></math>
+lux indoors:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>L</mi><mtext mathvariant="normal">out</mtext></msub><msub><mi>L</mi><mtext mathvariant="normal">in</mtext></msub></mfrac><mo>≈</mo><mfrac><mrow><mn>50</mn><mo>,</mo><mn>000</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> lux</mtext></mrow></mrow><mrow><mn>300</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> lux</mtext></mrow></mrow></mfrac><mo>≈</mo><mn>170</mn><mo>×</mo></mrow><annotation encoding="application/x-tex">\frac{L_{\text{out}}}{L_{\text{in}}} \approx \frac{50{,}000\text{ lux}}{300\text{ lux}} \approx 170\times</annotation></semantics></math></p>
+<p>At high latitudes in winter, short days and dim indoor rooms starve
+the circadian clock of its daytime signal, shifting melatonin timing and
+driving seasonal fatigue and mood drop. A spacesuit or a winter
+apartment keeps the body alive by rebuilding equatorial temperature.
+Rebuilding equatorial health requires matching the light cycle too.</p>
+</body>
+</html>

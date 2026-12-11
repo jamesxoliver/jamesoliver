@@ -17,7 +17,11 @@ A thought cannot travel directly from one brain to another. It has to pass throu
 </figure>
 <script src="language-is-compression.js"></script>
 
-That collapse always throws detail away. The word tree covers oaks, pines, saplings and fallen logs. Every word trades scope for precision. A broad word like work can mean digging a ditch, holding a job, painting a wall or force times distance, so it says little until context narrows it. A narrow word points to one thing and fits nowhere else. Adding modifiers or definitions buys precision back by shrinking what the word can stand for.
+That collapse always throws detail away. Cutting a continuous range of width $W$ into $N$ discrete words fixes both the scope of each word and the worst error at any boundary:
+
+$$\text{scope} = \frac{W}{N} \qquad\qquad \text{max error} = \frac{W}{2N}$$
+
+The two are exact reciprocals. Doubling the number of words halves the span each word covers and halves the worst error at a cut, while adding one bit to the $\log_2 N$ bits a choice of word can carry. The word tree covers oaks, pines, saplings and fallen logs. Every word trades scope for precision. A broad word like work can mean digging a ditch, holding a job, painting a wall or force times distance, so it says little until context narrows it. A narrow word points to one thing and fits nowhere else. Adding modifiers or definitions buys precision back by shrinking what the word can stand for.
 
 Once a mind has separate words for red and orange, it starts treating the cut as a feature of light instead of a feature of the word. The same mistake happens everywhere else. One person is a parent, a coworker, a neighbor and an animal at the same time. Each label is a valid fraction built from the same numerator divided by a different denominator. Many arguments are just two people dividing the same thing by different denominators and mistaking the two answers for a contradiction.
 

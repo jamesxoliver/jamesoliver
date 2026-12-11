@@ -7,7 +7,11 @@ claim: Writing stores a pattern of thought in marks that outlive the speaker and
 
 Nearly two thousand years ago Marcus Aurelius sat in a camp tent along the Danube and wrote private notes to himself in Greek. His body, his empire and every person who heard his voice are long gone. Yet a reader can open those pages tonight and follow the exact turn of his mind. The question is how ink on paper lets a dead mind speak to a living one.
 
-A spoken thought dies in the air as soon as the sound fades. If it is passed on by memory, each listener retells it from an imperfect recall and the pattern drifts with every retelling. Writing breaks that chain by moving the pattern out of the brain and into a physical surface. A reader fifty generations later does not hear a fiftieth copy of a memory. The reader decodes a direct copy of the original marks.
+A spoken thought dies in the air as soon as the sound fades. If it is passed on by memory, each listener retells it from an imperfect recall and the pattern drifts with every retelling. If a fraction $d$ is lost at each step, then after $g$ generations only $(1 - d)^g$ remains. Writing breaks that chain by moving the pattern out of the brain and into a physical surface. It pays a single encoding loss $\varepsilon$ once, leaving $1 - \varepsilon$ no matter how many generations pass:
+
+$$F_{\text{oral}}(g) = (1 - d)^g \qquad\qquad F_{\text{written}} = 1 - \varepsilon$$
+
+Oral speech wins at one generation because it keeps tone and shared context. Writing wins as soon as $(1 - d)^g < 1 - \varepsilon$, which happens once $g > \ln(1 - \varepsilon) / \ln(1 - d)$. A reader fifty generations later does not hear a fiftieth copy of a memory. The reader decodes a direct copy of the original marks.
 
 <figure id="writing-figure">
 <canvas style="width:100%;aspect-ratio:2.8/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Oral transmission drift compared against written transmission across generations"></canvas>

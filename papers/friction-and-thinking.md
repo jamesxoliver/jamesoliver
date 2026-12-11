@@ -7,7 +7,11 @@ claim: Every communication tool from writing to printing to software draws the s
 
 In Plato's Phaedrus, Socrates warns that writing will ruin memory and leave students with only the appearance of wisdom. Centuries later the printing press drew the same charge. Pocket calculators, word processors and software that drafts text each met the same objection in turn. The question is why the same fear repeats at every step in the history of communication.
 
-Putting a thought into shareable form takes two different kinds of work. First you have to form the idea, test it against what you know and throw away the weak parts. Then you have to encode it into neat sentences, spelling, formatting and copies. When encoding is slow and hard, the two kinds of work blur together. People begin to treat the sweat of transcription as proof that real thinking took place.
+Putting a thought into shareable form takes two different kinds of work inside one fixed budget of time:
+
+$$T_{\text{total}} = T_{\text{encode}} + T_{\text{think}}$$
+
+First you have to form the idea, test it against what you know and throw away the weak parts. Then you have to encode it into neat sentences, spelling, formatting and copies. When $T_{\text{encode}}$ is slow and hard, the two kinds of work blur together. People begin to treat the sweat of transcription as proof that real thinking took place.
 
 <figure id="friction-figure">
 <canvas style="width:100%;aspect-ratio:3/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Split of a fixed hour between encoding friction and thinking"></canvas>
