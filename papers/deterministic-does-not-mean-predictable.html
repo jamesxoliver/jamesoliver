@@ -66,7 +66,7 @@ double pendulum, nearby starting points pull apart exponentially fast.
 An initial measurement gap
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>δ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\delta_0</annotation></semantics></math>
 grows with time as</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>≈</mo><msub><mi>δ</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>λ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\delta(t) \approx \delta_0\,e^{\lambda t}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo stretchy="false" form="prefix">(</mo><mi>t</mi><mo stretchy="false" form="postfix">)</mo><mo>≈</mo><msub><mi>δ</mi><mn>0</mn></msub><mspace width="0.167em"></mspace><msup><mi>e</mi><mrow><mi>λ</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">\delta(t) \approx \delta_0\,e^{\lambda t}</annotation></semantics></math></p>
 <p>where
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\lambda &gt; 0</annotation></semantics></math>
 is the Lyapunov exponent, the rate at which the system stretches tiny
@@ -76,17 +76,17 @@ differences.</p>
 the time it takes for your tiny starting error
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>δ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\delta_0</annotation></semantics></math>
 to blow up to the size
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math>
 of the whole system, at which point your forecast is no better than a
 guess:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>≈</mo><mfrac><mn>1</mn><mi>λ</mi></mfrac><mo>ln</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi>Δ</mi><msub><mi>δ</mi><mn>0</mn></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">T \approx \frac{1}{\lambda}\ln\!\left(\frac{\Delta}{\delta_0}\right).</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>≈</mo><mfrac><mn>1</mn><mi>λ</mi></mfrac><mrow><mi>ln</mi><mo>&#8289;</mo></mrow><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mi mathvariant="normal">Δ</mi><msub><mi>δ</mi><mn>0</mn></msub></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">T \approx \frac{1}{\lambda}\ln\!\left(\frac{\Delta}{\delta_0}\right).</annotation></semantics></math></p>
 <p>Look at where your measurement precision
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>δ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\delta_0</annotation></semantics></math>
 sits. It is trapped inside a logarithm. That one fact kills Laplace’s
 dream in practice. If you spend billions of dollars to make your weather
 sensors ten times more accurate, you do not get ten times longer
 forecasts. You add one fixed step of
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mo>ln</mo><mn>10</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mi>λ</mi></mrow><annotation encoding="application/x-tex">(\ln 10)/\lambda</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mrow><mi>ln</mi><mo>&#8289;</mo></mrow><mn>10</mn><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>λ</mi></mrow><annotation encoding="application/x-tex">(\ln 10)/\lambda</annotation></semantics></math>,
 a day or two. Make your sensors a thousand times more accurate and you
 add three of those steps. To predict the weather a year out, you would
 need to know the motion of every air molecule down to scales where
