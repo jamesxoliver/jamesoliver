@@ -1,0 +1,24 @@
+---
+subject: epistemology
+claim: Writing stores a pattern of thought in marks that outlive the speaker and let another mind rebuild the thought across centuries.
+---
+
+# What Writing Is
+
+Nearly two thousand years ago Marcus Aurelius sat in a camp tent along the Danube and wrote private notes to himself in Greek. His body, his empire and every person who heard his voice are long gone. Yet a reader can open those pages tonight and follow the exact turn of his mind. The question is how ink on paper lets a dead mind speak to a living one.
+
+A spoken thought dies in the air as soon as the sound fades. If it is passed on by memory, each listener retells it from an imperfect recall and the pattern drifts with every retelling. Writing breaks that chain by moving the pattern out of the brain and into a physical surface. A reader fifty generations later does not hear a fiftieth copy of a memory. The reader decodes a direct copy of the original marks.
+
+<figure id="writing-figure">
+<canvas style="width:100%;aspect-ratio:2.8/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Oral transmission drift compared against written transmission across generations"></canvas>
+<p><label for="writing-g">Generations</label> <input id="writing-g" type="range" min="1" max="50" step="1" value="15" style="vertical-align:middle"> &nbsp; <label for="writing-d">Memory drift per retelling</label> <input id="writing-d" type="range" min="1" max="15" step="1" value="6" style="vertical-align:middle"></p>
+<p><output for="writing-g writing-d" aria-live="off"></output></p>
+<figcaption>Signal kept after repeated retellings by memory compared against reading from a written record. Each oral step compounds the loss, while a written copy pays the encoding cost once.</figcaption>
+</figure>
+<script src="what-writing-is.js"></script>
+
+The marks themselves carry no meaning on their own. Black ink on white paper is only pigment arranged in shapes. Writing works because the reader's brain already holds a dense store of sights, sounds, smells and feelings tied to those shapes. Read the word lemon and your mouth reacts before you decide to think about citrus. Read a description of rough bark or distant thunder and sensory regions of the cortex fire as if the bark or thunder were nearby.
+
+Because both writer and reader share a similar body and a learned code, a short string of marks can trigger a vivid simulation in another head. Two people who have never met, separated by oceans and centuries, can build nearly the same mental scene from the same line of text. A book is an external memory that runs inside whatever mind opens it.
+
+Writing is still lossy and still mortal. Words drop tone of voice, facial expression and the shared room, and paper rots unless someone copies it again. Even with those limits, externalizing thought into durable marks changed the scale of human memory. A species that once lost whatever a generation forgot could begin stacking what one mind learned on top of another.
