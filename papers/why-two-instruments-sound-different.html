@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Two Instruments Playing the Same Note Sound Different</title>
+<meta name="description" content="Instruments playing the same pitch share one fundamental frequency and differ in which integer overtones their physical boundaries allow to survive.">
+<link rel="alternate" type="text/markdown" href="why-two-instruments-sound-different.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why Two Instruments Playing the Same Note Sound Different</h1>
+<p class="claim"><em>Instruments playing the same pitch share one
+fundamental frequency and differ in which integer overtones their
+physical boundaries allow to survive.</em></p>
+<p>A flute, a clarinet and a violin all play the same A at 440 hertz. In
+all three cases the air pressure repeats 440 times every second, yet a
+listener tells them apart in a fraction of a second. If the pitch is the
+same and the volume is matched, what carries the difference through the
+air?</p>
+<p>The difference is the shape of each single cycle, which is set by
+which integer overtones the instrument’s physical boundaries allow to
+survive. By Fourier’s theorem, any steady periodic sound of fundamental
+frequency
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mn>0</mn></msub><annotation encoding="application/x-tex">f_0</annotation></semantics></math>
+can be written as a sum of sine waves at integer multiples of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mn>0</mn></msub><annotation encoding="application/x-tex">f_0</annotation></semantics></math>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><munderover><mo>∑</mo><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><mo accent="false">∞</mo></munderover><msub><mi>A</mi><mi>n</mi></msub><mo>sin</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>π</mi><mi>n</mi><msub><mi>f</mi><mn>0</mn></msub><mi>t</mi><mo>+</mo><msub><mi>ϕ</mi><mi>n</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">p(t) = \sum_{n=1}^{\infty} A_n \sin(2\pi n f_0 t + \phi_n).</annotation></semantics></math></p>
+<p>The fundamental
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>f</mi><mn>0</mn></msub><annotation encoding="application/x-tex">f_0</annotation></semantics></math>
+sets the pitch. The relative weights
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>A</mi><mn>1</mn></msub><mo>,</mo><msub><mi>A</mi><mn>2</mn></msub><mo>,</mo><msub><mi>A</mi><mn>3</mn></msub></mrow><annotation encoding="application/x-tex">A_1, A_2, A_3</annotation></semantics></math>
+and so on set the steady tone color, or timbre. Those weights are not
+arbitrary. They are filtered by the geometry of the resonator.</p>
+<p><strong>Definition 1.</strong> A <em>standing wave</em> in a
+resonator is a vibration whose nodes and antinodes satisfy the physical
+boundary conditions at both ends.</p>
+<p><strong>Theorem 1.</strong> <em>A tube open at both ends, or a string
+fixed at both ends, supports every integer harmonic
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub><mo>=</mo><mi>n</mi><mspace width="0.167em"></mspace><mi>c</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f_n = n\,c/(2L)</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">n = 1, 2, 3, \dots</annotation></semantics></math>.
+A cylindrical tube closed at one end and open at the other supports only
+odd harmonics:</em></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub><mo>=</mo><mfrac><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>c</mi></mrow><mrow><mn>4</mn><mi>L</mi></mrow></mfrac><mo>,</mo><mspace width="2.0em"></mspace><mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>5</mn><mo>,</mo><mi>…</mi></mrow><annotation encoding="application/x-tex">f_n = \frac{(2k - 1)\,c}{4L}, \qquad n = 1, 3, 5, \dots</annotation></semantics></math></p>
+<p><em>Proof.</em> An open-open tube requires pressure nodes at both
+ends, so the tube length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>
+must hold an integer number of half-wavelengths:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mi>n</mi><mi>λ</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">L = n\lambda/2</annotation></semantics></math>,
+giving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub><mo>=</mo><mi>c</mi><mi>/</mi><mi>λ</mi><mo>=</mo><mi>n</mi><mspace width="0.167em"></mspace><mi>c</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f_n = c/\lambda = n\,c/(2L)</annotation></semantics></math>.
+A closed-open cylinder requires a pressure maximum at the closed
+mouthpiece and a pressure node at the open bell, so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>L</mi><annotation encoding="application/x-tex">L</annotation></semantics></math>
+must hold an odd number of quarter-wavelengths:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>λ</mi><mi>/</mi><mn>4</mn></mrow><annotation encoding="application/x-tex">L = (2k - 1)\lambda/4</annotation></semantics></math>,
+giving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mi>n</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mi>k</mi><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>c</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>4</mn><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f_n = (2k - 1)\,c/(4L)</annotation></semantics></math>.
+Even multiples place a node at the closed end and cannot sustain a
+standing wave.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
+<p><strong>Corollary 1.</strong> <em>Physical boundary conditions map
+directly to audible tone color.</em></p>
+<p>A clarinet behaves like a cylindrical pipe closed at the reed and
+open at the bell, so its low register suppresses even harmonics
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><msub><mi>f</mi><mn>0</mn></msub><mo>,</mo><mn>4</mn><msub><mi>f</mi><mn>0</mn></msub><mo>,</mo><mn>6</mn><msub><mi>f</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">2f_0, 4f_0, 6f_0</annotation></semantics></math>).
+Summing only odd harmonics produces a square-like wave that the ear
+hears as woody and hollow. A bowed violin string is fixed at both ends
+and pulled in a stick-slip sawtooth motion, exciting every integer
+harmonic with weights falling near
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>n</mi></mrow><annotation encoding="application/x-tex">1/n</annotation></semantics></math>
+and giving a bright edge. A flute puts most of its energy into the
+fundamental and second harmonic, approaching a smooth sine wave.</p>
+<p><strong>Corollary 2.</strong> <em>The opening fraction of a second
+completes the fingerprint.</em></p>
+<p>Steady overtone weights are not the whole story. If you slice off the
+first fifty milliseconds of a recording, removing the bow scrape, the
+hammer strike or the reed burst, listeners struggle to distinguish
+instruments whose steady spectra look similar. The attack transient
+reveals how energy entered the resonator while the overtone spectrum
+reveals the resonator’s shape.</p>
+<figure id="timbre-figure">
+<canvas style="width:100%;aspect-ratio:1.9/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Harmonic overtone spectrum and resulting waveform for flute, clarinet, violin and brass">
+</canvas>
+<p>
+<label for="timbre-inst">Instrument</label>
+<select id="timbre-inst" style="vertical-align:middle"><option value="flute">Flute
+(fundamental heavy)</option><option value="clarinet" selected>Clarinet
+(odd harmonics only)</option><option value="violin">Violin (all
+harmonics, 1/n)</option><option value="brass">Brass (bright upper
+harmonics)</option></select>
+</p>
+<p>
+<label for="timbre-bright">Overtone strength</label>
+<input id="timbre-bright" type="range" min="0" max="100" step="2" value="100" style="vertical-align:middle">
+</p>
+<p>
+<button type="button" id="timbre-play">
+Play tone (1s)
+</button>
+</p>
+<p>
+<output for="timbre-inst timbre-bright" aria-live="off">
+</output>
+</p>
+<figcaption>
+Left: relative amplitudes of the first eight harmonics at 440 hertz
+(orange bars mark even harmonics, suppressed in a closed-open clarinet
+bore). Right: two cycles of the summed pressure wave. Drag overtone
+strength to zero to strip every instrument down to the same pure sine
+wave.
+</figcaption>
+</figure>
+<script src="why-two-instruments-sound-different.js?v=7367832a"></script>
+<p>The theorem covers harmonic resonators such as strings, wind pipes
+and the human vocal tract. Stiff bars, bells and drumheads vibrate in
+modes that are not integer multiples of one fundamental, which is why
+they sound metallic or unpitched. The claim would be false if a
+closed-open cylindrical pipe radiated strong even harmonics at low
+driving pressure, or if resynthesizing an instrument’s measured harmonic
+spectrum and attack envelope failed to reproduce its tone color.</p>
+<p>Strip away the overtones and a flute, a clarinet and a violin
+collapse into the same sine wave. What you hear as an instrument is the
+shape of its boundaries printed onto the air.</p>
+</body>
+</html>

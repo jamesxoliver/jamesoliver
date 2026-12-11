@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple Rules, Large Outputs</title>
+<meta name="description" content="A short rule applied over and over can generate an arbitrarily large and unpredictable output, so an intricate surface never proves an intricate rule.">
+<link rel="alternate" type="text/markdown" href="simple-rules-large-outputs.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Simple Rules, Large Outputs</h1>
+<p class="claim"><em>A short rule applied over and over can generate an
+arbitrarily large and unpredictable output, so an intricate surface
+never proves an intricate rule.</em></p>
+<p>Look at the shell of a cone snail, the swirls behind a bridge pier or
+a row of cells updated by a handful of switches. The surface looks messy
+enough to demand a thick book of laws. Yet a rule eight bits long can
+paint a pattern that no human eye can distinguish from noise. The
+question is why simple rules produce outputs that look complicated and
+what separates the two.</p>
+<p>The answer is the gap between the size of a rule and the size of what
+it generates. A rule has a fixed description length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>.
+An output grows as the rule runs step after step. People call a system
+complex when they mistake the size of the trajectory for the size of the
+generator.</p>
+<p>Consider a one-dimensional line of cells, each either zero or one. At
+every step each cell updates based only on itself and its two immediate
+neighbors. There are
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">2^3 = 8</annotation></semantics></math>
+possible three-cell neighborhoods, so an entire update rule is specified
+by eight bits.</p>
+<p><strong>Definition 1.</strong> The <em>rule length</em>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+is the number of bits needed to specify the update rule. The <em>output
+size</em> after
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+steps is the number of cells generated, growing as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>t</mi><mn>2</mn></msup><annotation encoding="application/x-tex">t^2</annotation></semantics></math>
+from a single active cell.</p>
+<p><strong>Theorem 1.</strong> <em>A rule of fixed length
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>K</mi><annotation encoding="application/x-tex">K</annotation></semantics></math>
+can generate an output whose raw size grows without bound in
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>,
+so the ratio of raw output size to rule length diverges as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+grows.</em></p>
+<p><em>Proof.</em> Starting from one active cell, the active region
+widens by two cells on each step, covering
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo>+</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">(t + 1)^2</annotation></semantics></math>
+cells after
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+steps. Recording the grid cell by cell takes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>t</mi><mn>2</mn></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">O(t^2)</annotation></semantics></math>
+bits while the rule itself remains
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>K</mi><mo>=</mo><mn>8</mn></mrow><annotation encoding="application/x-tex">K = 8</annotation></semantics></math>
+bits for every
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
+<p><strong>Corollary 1.</strong> <em>Describing the surface bloats with
+the output while finding the generator keeps the description
+constant.</em></p>
+<p>If you try to fit the pattern by memorizing rows or listing surface
+correlations, the table grows with every step you add. If you discover
+the eight-bit rule, one byte predicts row ten and row ten thousand
+alike.</p>
+<p><strong>Corollary 2.</strong> <em>A short rule does not guarantee a
+shortcut to its future.</em></p>
+<p>Some eight-bit rules, such as Rule 90 (addition modulo two), admit
+algebraic shortcuts that jump straight to row
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.
+Others, such as Rule 30 or Rule 110, show computational irreducibility:
+even with the full rule in hand, the fastest known way to find row
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+is to run the rule step by step. Hard to predict is a statement about
+computation time, never a proof that the underlying rule is
+complicated.</p>
+<figure id="ca-figure">
+<canvas style="width:100%;aspect-ratio:1.85/1;box-sizing:border-box;border:1px solid currentColor" aria-label="An eight-bit cellular automaton rule table and the pattern it generates over time">
+</canvas>
+<p>
+<label for="ca-rule">Rule</label>
+<select id="ca-rule" style="vertical-align:middle"><option value="30">Rule
+30 (chaotic)</option><option value="90">Rule 90
+(fractal)</option><option value="110">Rule 110
+(universal)</option><option value="184">Rule 184 (traffic
+flow)</option></select>
+</p>
+<p>
+<label for="ca-steps">Steps (t)</label>
+<input id="ca-steps" type="range" min="4" max="64" step="2" value="44" style="vertical-align:middle">
+</p>
+<p>
+<output for="ca-rule ca-steps" aria-live="off">
+</output>
+</p>
+<figcaption>
+Top: all eight bits of the update rule, mapping each three-cell
+neighborhood to one output cell. Bottom: the grid unfolding from a
+single dark cell. The rule never grows past eight bits while the output
+expands as the square of the steps.
+</figcaption>
+</figure>
+<script src="simple-rules-large-outputs.js?v=be4c4dcc"></script>
+<p>The theorem does not say that every messy signal hides a short rule.
+A genuinely random string of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+bits has no generator shorter than about
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+bits. What the theorem shows is the converse: an intricate surface never
+proves an intricate law. It would be false if fixed-length rules could
+only generate periodic or easily predictable patterns, which Rule 30
+refutes by direct computation.</p>
+<p>The pattern looks thick because it ran for a long time, while the
+rule that made it fits inside a single byte.</p>
+</body>
+</html>
