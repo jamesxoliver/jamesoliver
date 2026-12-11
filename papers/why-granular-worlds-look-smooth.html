@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Granular Worlds Look Smooth</title>
+<meta name="description" content="Discrete, jittery events look perfectly smooth at human scale because averaging N independent fluctuations shrinks relative noise as 1 over the square root of N.">
+<link rel="alternate" type="text/markdown" href="why-granular-worlds-look-smooth.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why Granular Worlds Look Smooth</h1>
+<p class="claim"><em>Discrete, jittery events look perfectly smooth at
+human scale because averaging N independent fluctuations shrinks
+relative noise as 1 over the square root of N.</em></p>
+<p>Look at the glass of water on your desk. Its surface looks like a
+seamless sheet of continuous glass. Its temperature reads a steady
+twenty-two degrees. Yet zoom in far enough and every bit of that
+smoothness vanishes. The water is a storm of discrete molecules slamming
+into each other billions of times a second. The screen you are reading
+this on is a grid of discrete pixels. The air pressing on your eardrum
+is a hail of individual nitrogen and oxygen impacts.</p>
+<p>If everything underneath is grainy and jumpy, why do continuous
+equations like fluid dynamics and thermodynamics work to twelve decimal
+places?</p>
+<p>The answer is one of the strongest averaging laws in mathematics.
+Suppose you measure a quantity made by summing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+independent discrete events, each with average size
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>
+and random spread
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>.
+The total signal grows linearly with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+(as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mi>μ</mi></mrow><annotation encoding="application/x-tex">N\mu</annotation></semantics></math>).
+Because random ups and downs partly cancel each other out, the total
+random fluctuation grows only as the square root of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+(as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>N</mi></msqrt><mspace width="0.167em"></mspace><mi>σ</mi></mrow><annotation encoding="application/x-tex">\sqrt{N}\,\sigma</annotation></semantics></math>).
+Divide the noise by the signal to get the relative jaggedness:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mtext mathvariant="normal">noise</mtext><mtext mathvariant="normal">signal</mtext></mfrac><mo>=</mo><mfrac><mrow><msqrt><mi>N</mi></msqrt><mspace width="0.167em"></mspace><mi>σ</mi></mrow><mrow><mi>N</mi><mspace width="0.167em"></mspace><mi>μ</mi></mrow></mfrac><mo>=</mo><mfrac><mn>1</mn><msqrt><mi>N</mi></msqrt></mfrac><mspace width="0.167em"></mspace><mfrac><mi>σ</mi><mi>μ</mi></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac{\text{noise}}{\text{signal}} = \frac{\sqrt{N}\,\sigma}{N\,\mu} = \frac{1}{\sqrt{N}}\,\frac{\sigma}{\mu}.</annotation></semantics></math></p>
+<p>That
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mi>N</mi></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt{N}</annotation></semantics></math>
+factor is the bridge between discrete reality and smooth appearance.</p>
+<p>Watch what happens as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+climbs. Average ten noisy events and the relative jitter is still
+roughly thirty percent. Average one thousand and it drops to three
+percent. Average one million and it drops to a tenth of a percent.
+Inside a single cubic centimeter of air at room temperature,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+is roughly
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.5</mn><mo>×</mo><msup><mn>10</mn><mn>19</mn></msup></mrow><annotation encoding="application/x-tex">2.5 \times 10^{19}</annotation></semantics></math>
+molecules. Taking the square root shrinks relative pressure fluctuations
+to about one part in five billion. To any human eye or laboratory gauge,
+a storm of discrete collisions becomes indistinguishable from a smooth,
+continuous fluid.</p>
+<figure id="avg-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="A noisy discrete signal smoothing out as the number of averaged samples N increases from 1 to 10000">
+</canvas>
+<p>
+<label for="avg-n">Averaged samples N (log scale)</label>
+<input id="avg-n" type="range" min="0" max="40" step="1" value="10" style="vertical-align:middle">
+</p>
+<p>
+<output for="avg-n" aria-live="off">
+</output>
+</p>
+<figcaption>
+Left: the same underlying wave reconstructed by averaging N noisy
+discrete measurements at each point. Right: relative noise collapsing as
+1/√N. Every tenfold increase in N cuts visible jaggedness by a factor of
+3.16.
+</figcaption>
+</figure>
+<script src="why-granular-worlds-look-smooth.js?v=7f06c1e5"></script>
+<p>The same
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mi>N</mi></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt{N}</annotation></semantics></math>
+law tells you exactly when smooth models break. Whenever a system
+shrinks until
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>N</mi><annotation encoding="application/x-tex">N</annotation></semantics></math>
+is small, the grain comes roaring back. A bacterium swimming in water is
+small enough that uneven molecular hits kick it sideways in Brownian
+motion. A tiny polling sample of twenty voters swings wildly from week
+to week. A dim camera sensor catching only a few photons per pixel turns
+a smooth night sky into shot noise.</p>
+<p>The law also relies on independence. If the parts move in lockstep
+instead of canceling randomly, as in a financial panic or a resonance on
+a bridge, the noise adds linearly instead of as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msqrt><mi>N</mi></msqrt><annotation encoding="application/x-tex">\sqrt{N}</annotation></semantics></math>
+and the smoothing disappears.</p>
+<p>Smoothness is rarely a fundamental ingredient of the world. Most of
+the time it is what a huge crowd of discrete events looks like after
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msqrt><mi>N</mi></msqrt></mrow><annotation encoding="application/x-tex">1/\sqrt{N}</annotation></semantics></math>
+wipes away the grain.</p>
+</body>
+</html>

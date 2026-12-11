@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bounded Downside, Open Upside</title>
+<meta name="description" content="When your downside is capped and survivable while your upside is many times larger, taking the shot beats playing it safe even when failure is the most likely outcome.">
+<link rel="alternate" type="text/markdown" href="bounded-downside-open-upside.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Bounded Downside, Open Upside</h1>
+<p class="claim"><em>When your downside is capped and survivable while
+your upside is many times larger, taking the shot beats playing it safe
+even when failure is the most likely outcome.</em></p>
+<p>Most people judge a risk by how likely it is to fail. Tell someone a
+project has an eighty percent chance of failing and they walk away. That
+instinct works fine when wins and losses are roughly the same size. It
+breaks down when the payoffs are lopsided.</p>
+<p>Suppose a decision costs a fixed, survivable amount
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+if it fails and pays a much larger reward
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+if it succeeds, with probability
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>.
+The expected value is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mi mathvariant="normal">E</mi><mi mathvariant="normal">V</mi></mrow><mo>=</mo><mi>p</mi><mspace width="0.167em"></mspace><mi>R</mi><mo>−</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>C</mi><mi>.</mi></mrow><annotation encoding="application/x-tex">\mathrm{EV} = p\,R - (1 - p)\,C.</annotation></semantics></math></p>
+<p>That number turns positive as soon as the chance of success clears
+one simple line:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mo>&gt;</mo><mfrac><mi>C</mi><mrow><mi>R</mi><mo>+</mo><mi>C</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">p &gt; \frac{C}{R + C}.</annotation></semantics></math></p>
+<p>Plug in real numbers. If a bet can lose one dollar and win one
+hundred dollars, you do not need a fifty-one percent chance of winning.
+You only need better than a one percent chance. Even if you fail nine
+times out of ten, a ten percent chance of a hundredfold payoff earns
+nine times your stake on average.</p>
+<p>You do not need literal infinity to see why rational optimism beats
+cynicism in asymmetric domains. (In fact, literal infinity breaks
+decision theory through paradoxes like Pascal’s Mugging, where any
+absurd story with a tiny probability hijacks the math.) You only need
+two practical conditions: a <strong>capped, survivable downside</strong>
+and an <strong>open, convex upside</strong> where
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>≫</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">R \gg C</annotation></semantics></math>.</p>
+<p>That single structure explains why venture capital, basic research,
+writing in public and asking someone out all follow the same rule. A
+failed experiment, a rejected email or a capped seed check hurts once
+and leaves you standing. A hit compounds for decades. Cynics who
+optimize for avoiding embarrassment or never looking wrong end up
+filtering out the exact bets whose math is most heavily in their
+favor.</p>
+<p>Now flip the sign on the equation and you get the exact mirror image:
+<strong>insurance</strong>. Insurance exists for the opposite asymmetry,
+where the upside is tiny (nothing bad happens today) and the downside is
+ruinous (your house burns down or a hospital bill wipes you out). Paying
+a small capped premium
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>
+to chop off a catastrophic loss
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>L</mi><mo>≫</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">L \gg C</annotation></semantics></math>
+obeys the same inequality in reverse.</p>
+<figure id="asym-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Breakeven curve showing how large upside multiples make low-probability bets positive expected value">
+</canvas>
+<p>
+<label for="asym-p">Chance of success p (%)</label>
+<input id="asym-p" type="range" min="1" max="50" step="1" value="10" style="vertical-align:middle">
+</p>
+<p>
+<label for="asym-mult">Upside multiple (R / C)</label>
+<input id="asym-mult" type="range" min="2" max="100" step="2" value="25" style="vertical-align:middle">
+</p>
+<p>
+<output for="asym-p asym-mult" aria-live="off">
+</output>
+</p>
+<figcaption>
+Left: the breakeven curve p* = 1 / (1 + R/C). Any point in the green
+zone above the curve has positive expected value even when failure is
+far more likely than success. Right: expected return per $1 risked.
+</figcaption>
+</figure>
+<script src="bounded-downside-open-upside.js?v=6b310823"></script>
+<p>The catch is the word <strong>survivable</strong>. Expected value
+only works if you stay in the game long enough to take multiple shots.
+Bet your entire net worth on a ten percent chance at a hundredfold
+payoff and you will almost certainly go broke on turn one before the
+average ever arrives. Rational risk-taking is always a pair of moves:
+cap the downside so no single loss can end you, then take repeated shots
+wherever the upside stays open.</p>
+<p>Never ask only how often an attempt will fail. Ask how much it costs
+to be wrong and how big it gets if you are right.</p>
+</body>
+</html>
