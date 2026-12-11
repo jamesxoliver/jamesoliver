@@ -41,7 +41,11 @@ boundaries do to thought.</p>
 pass through sound in the air or marks on a page. Continuous signals
 smear under noise and cannot be copied cleanly. Discrete symbols survive
 the trip because a listener only has to tell one symbol from another. A
-word works by collapsing a wide range of things into one token.</p>
+word works by collapsing a wide range of things into one token. Digital
+audio runs the same loop: air is discrete molecules at microscopic
+scale, a microphone averages them into a smooth pressure wave and a
+converter chops that wave back into discrete numbers so it can survive
+storage and copying.</p>
 <figure id="spectrum-figure">
 <canvas style="width:100%;aspect-ratio:3/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Continuous visible spectrum above discrete color word buckets">
 </canvas>
@@ -72,7 +76,7 @@ any boundary:</p>
 error is half the scope. Doubling the number of words halves the span
 each word covers and halves the worst error at a cut, while adding one
 bit to the
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi>log</mi><mo>&#8289;</mo></mrow><mn>2</mn></msub><mi>N</mi></mrow><annotation encoding="application/x-tex">\log_2 N</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>log</mo><mn>2</mn></msub><mi>N</mi></mrow><annotation encoding="application/x-tex">\log_2 N</annotation></semantics></math>
 bits a choice of word can carry. The word tree covers oaks, pines,
 saplings and birches. Every word trades scope for precision. A broad
 word like work can mean digging a ditch, holding a job, painting a wall
