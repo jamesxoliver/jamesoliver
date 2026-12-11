@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Entry Is Cheaper Than Exit</title>
+<meta name="description" content="Entering a system is almost always cheaper than leaving it because time builds dependencies that raise exit cost far above the original entry price.">
+<link rel="alternate" type="text/markdown" href="why-entry-is-cheaper-than-exit.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why Entry Is Cheaper Than Exit</h1>
+<p class="claim"><em>Entering a system is almost always cheaper than
+leaving it because time builds dependencies that raise exit cost far
+above the original entry price.</em></p>
+<p>Signing up for a cloud provider, taking a job, marrying into a family
+or standardizing a factory on one part all start with a small, visible
+entry cost. Leaving five years later costs a fortune.</p>
+<p>That gap is integration asymmetry. The moment two systems connect,
+they begin forming dependencies. Data accumulates in one format.
+Workflows adapt around one quirk. Suppliers, habits and muscle memory
+wire themselves to the new interface. Each link takes almost zero effort
+to add one at a time, yet every link must be unwound simultaneously to
+leave.</p>
+<p>Write
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>C</mi><mtext mathvariant="normal">in</mtext></msub><annotation encoding="application/x-tex">C_{\text{in}}</annotation></semantics></math>
+for the one-time price of joining and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+for the rate at which dependencies accumulate over time
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>.
+The cost of leaving grows while you stand still:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mtext mathvariant="normal">out</mtext></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>C</mi><mtext mathvariant="normal">in</mtext></msub><mo>+</mo><msubsup><mo>∫</mo><mn>0</mn><mi>t</mi></msubsup><mi>λ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>τ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mi>d</mi><mi>τ</mi></mrow><annotation encoding="application/x-tex">C_{\text{out}}(t) = C_{\text{in}} + \int_0^t \lambda(\tau)\, d\tau</annotation></semantics></math></p>
+<p>In physics this is hysteresis: the energy you get back by reversing a
+path is smaller than the energy it took to trace it, because bonds
+rearranged along the way. In software, finance and institutions, it is
+the hidden half of every contract.</p>
+<figure id="entry-exit">
+<canvas width="640" height="295" aria-label="Interactive chart showing flat entry cost versus rising exit cost as dependencies accumulate">
+</canvas>
+<p>
+<label for="ee-time">Years integrated (<span id="ee-time-val">5</span>
+yrs):</label>
+<input id="ee-time" type="range" min="0" max="10" step="0.5" value="5">
+</p>
+<p>
+<label for="ee-rate">Dependency rate (<span
+id="ee-rate-val">Medium</span>):</label>
+<input id="ee-rate" type="range" min="1" max="5" step="0.5" value="2.5">
+</p>
+<figcaption>
+Entry cost is paid once on day zero. Exit cost compounds with every
+workflow, file and habit built on top of the choice.
+</figcaption>
+</figure>
+<script src="why-entry-is-cheaper-than-exit.js?v=2a63447b"></script>
+<p>Smart buyers and engineers price the exit before they sign the entry.
+A free tool with steep switching costs is far more expensive than a paid
+tool you can walk away from in an afternoon.</p>
+</body>
+</html>

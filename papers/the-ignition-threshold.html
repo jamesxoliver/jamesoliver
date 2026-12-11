@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Ignition Threshold</title>
+<meta name="description" content="A chain reaction becomes self-sustaining only when the energy or copies released per cycle exceed the activation cost needed to trigger the next cycle.">
+<link rel="alternate" type="text/markdown" href="the-ignition-threshold.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>The Ignition Threshold</h1>
+<p class="claim"><em>A chain reaction becomes self-sustaining only when
+the energy or copies released per cycle exceed the activation cost
+needed to trigger the next cycle.</em></p>
+<p>Hold a match to a damp log and nothing happens. Heat the same log
+past its ignition point and the fire feeds itself until the wood is
+gone. A virus with reproduction number
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.9</mn><annotation encoding="application/x-tex">0.9</annotation></semantics></math>
+dies out quietly. At
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1.1</mn><annotation encoding="application/x-tex">1.1</annotation></semantics></math>
+it sweeps a continent.</p>
+<p>Fire, nuclear fission, epidemics and word-of-mouth products all obey
+the same tipping point. Every cycle consumes some activation input
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mtext mathvariant="normal">act</mtext></msub><annotation encoding="application/x-tex">E_{\text{act}}</annotation></semantics></math>
+and releases some usable output
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mtext mathvariant="normal">out</mtext></msub><annotation encoding="application/x-tex">E_{\text{out}}</annotation></semantics></math>
+back into neighboring fuel. Define the reproduction ratio:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mfrac><msub><mi>E</mi><mtext mathvariant="normal">out</mtext></msub><msub><mi>E</mi><mtext mathvariant="normal">act</mtext></msub></mfrac></mrow><annotation encoding="application/x-tex">R = \frac{E_{\text{out}}}{E_{\text{act}}}</annotation></semantics></math></p>
+<p>When
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">R &lt; 1</annotation></semantics></math>,
+each generation is smaller than the one before it and the cascade decays
+geometrically to zero. You have to keep pouring outside energy in just
+to keep it alive. The instant
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>&gt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">R &gt; 1</annotation></semantics></math>,
+each cycle triggers more than one successor and the process turns
+self-sustaining until it runs out of fuel.</p>
+<figure id="ignition-fig">
+<canvas width="640" height="295" aria-label="Interactive chain reaction showing decay below R=1 and self-sustaining growth above R=1">
+</canvas>
+<p>
+<label for="ig-r">Cycle reproduction ratio
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><msub><mi>E</mi><mtext mathvariant="normal">out</mtext></msub><mi>/</mi><msub><mi>E</mi><mtext mathvariant="normal">act</mtext></msub></mrow><annotation encoding="application/x-tex">R = E_{\text{out}} / E_{\text{act}}</annotation></semantics></math>
+(<span id="ig-r-val">0.95</span>):</label>
+<input id="ig-r" type="range" min="0.5" max="1.6" step="0.05" value="0.95">
+</p>
+<figcaption>
+Slide
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+across
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1.0</mn><annotation encoding="application/x-tex">1.0</annotation></semantics></math>.
+Below one, a burst of 10 active units fizzles out. Above one, the same
+spark ignites into exponential growth until the ceiling is reached.
+</figcaption>
+</figure>
+<script src="the-ignition-threshold.js?v=384aa539"></script>
+<p>That is why so many systems look dead right up until they explode.
+Moving
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>R</mi><annotation encoding="application/x-tex">R</annotation></semantics></math>
+from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.5</mn><annotation encoding="application/x-tex">0.5</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.95</mn><annotation encoding="application/x-tex">0.95</annotation></semantics></math>
+burns almost all your effort with little visible change, while moving
+from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.95</mn><annotation encoding="application/x-tex">0.95</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>1.05</mn><annotation encoding="application/x-tex">1.05</annotation></semantics></math>
+flips the entire regime from decay to runaway ignition.</p>
+</body>
+</html>

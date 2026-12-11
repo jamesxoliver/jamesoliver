@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Correlation Is Not Independence</title>
+<meta name="description" content="Low historical correlation is no proof of diversification because two assets that move independently in calm weather can crash together when they share a hidden causal driver.">
+<link rel="alternate" type="text/markdown" href="correlation-is-not-independence.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Correlation Is Not Independence</h1>
+<p class="claim"><em>Low historical correlation is no proof of
+diversification because two assets that move independently in calm
+weather can crash together when they share a hidden causal
+driver.</em></p>
+<p>Open any portfolio textbook and diversification looks simple: find
+two assets whose historical correlation is close to zero, combine them
+and watch your risk shrink.</p>
+<p>That trick works only when the two assets are driven by genuinely
+separate causes. In real markets, two assets can wander independently
+during ninety-nine calm months while sitting on the exact same hidden
+fault line. A tech stock and a corporate bond look uncorrelated while
+credit is cheap. The afternoon liquidity dries up, margin calls hit both
+books at once and their correlation snaps straight to one.</p>
+<p>Write each asset’s return as a mix of its own noise and a shared rare
+shock
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>r</mi><mi>A</mi></msub><mo>=</mo><msub><mi>ϵ</mi><mi>A</mi></msub><mo>+</mo><mi>β</mi><mi>S</mi><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><msub><mi>r</mi><mi>B</mi></msub><mo>=</mo><msub><mi>ϵ</mi><mi>B</mi></msub><mo>+</mo><mi>β</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">r_A = \epsilon_A + \beta S \qquad\qquad r_B = \epsilon_B + \beta S</annotation></semantics></math></p>
+<p>In calm periods
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">S = 0</annotation></semantics></math>,
+so
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>A</mi></msub><annotation encoding="application/x-tex">r_A</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>r</mi><mi>B</mi></msub><annotation encoding="application/x-tex">r_B</annotation></semantics></math>
+show zero measured correlation. The moment the shared shock fires,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>S</mi><annotation encoding="application/x-tex">S</annotation></semantics></math>
+dominates both equations and the diversification you counted on vanishes
+on the exact day you need it.</p>
+<figure id="corr-indep">
+<canvas width="640" height="300" aria-label="Interactive scatter plot of two assets in calm regime versus shared shock regime">
+</canvas>
+<p>
+<label for="ci-shock">Shared liquidity shock strength (<span
+id="ci-shock-val">0%</span>):</label>
+<input id="ci-shock" type="range" min="0" max="100" step="5" value="0">
+</p>
+<figcaption>
+At zero shock, the two assets look uncorrelated (r near 0). Dial up the
+shared causal shock and watch the cloud collapse onto a diagonal line.
+</figcaption>
+</figure>
+<script src="correlation-is-not-independence.js?v=01985fea"></script>
+<p>Historical correlation measures how two series moved in the weather
+you already saw. Real independence is a causal statement about whether
+the same storm can hit both roofs at once.</p>
+</body>
+</html>

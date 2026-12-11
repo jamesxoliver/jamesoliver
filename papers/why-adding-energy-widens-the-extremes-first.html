@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Adding Energy Widens the Extremes First</title>
+<meta name="description" content="Adding energy to a system widens its variance and explodes the probability of extreme tail events long before the average looks alarming.">
+<link rel="alternate" type="text/markdown" href="why-adding-energy-widens-the-extremes-first.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why Adding Energy Widens the Extremes First</h1>
+<p class="claim"><em>Adding energy to a system widens its variance and
+explodes the probability of extreme tail events long before the average
+looks alarming.</em></p>
+<p>When people hear that average global temperature rose by one or two
+degrees, they picture a mild afternoon getting slightly warmer. That
+misses how distributions behave when you pump energy into a physical
+system.</p>
+<p>Bridges, levees, power grids and crop belts are designed for a
+historical band of variation, usually two or three standard deviations
+around the old mean. Engineers call that assumption stationarity: the
+idea that next century’s extremes will stay inside last century’s
+envelope.</p>
+<p>Now nudge both the mean
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>μ</mi><annotation encoding="application/x-tex">\mu</annotation></semantics></math>
+and the spread
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
+upward. In a bell curve, the probability of crossing a fixed design
+threshold
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+sits in the thin exponential tail. Even a small widening of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>σ</mi><annotation encoding="application/x-tex">\sigma</annotation></semantics></math>
+multiplies the area past
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
+by ten or fifty times:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>x</mi><mo>&gt;</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>erfc</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>X</mi><mo>−</mo><mi>μ</mi></mrow><mrow><mi>σ</mi><msqrt><mn>2</mn></msqrt></mrow></mfrac><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">P(x &gt; X) = \frac{1}{2}\operatorname{erfc}\!\left(\frac{X - \mu}{\sigma\sqrt{2}}\right)</annotation></semantics></math></p>
+<figure id="envelope-fig">
+<canvas width="640" height="300" aria-label="Interactive normal distribution showing tail exceedance exploding as mean and variance expand">
+</canvas>
+<p>
+<label for="ev-shift">Mean shift
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>μ</mi></mrow><annotation encoding="application/x-tex">\Delta\mu</annotation></semantics></math>
+(<span id="ev-shift-val">0.4</span>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>σ</mi><mn>0</mn></msub><annotation encoding="application/x-tex">\sigma_0</annotation></semantics></math>):</label>
+<input id="ev-shift" type="range" min="0" max="1.5" step="0.1" value="0.4">
+</p>
+<p>
+<label for="ev-spread">Spread multiplier
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mi>/</mi><msub><mi>σ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\sigma / \sigma_0</annotation></semantics></math>
+(<span id="ev-spread-val">1.3</span>x):</label>
+<input id="ev-spread" type="range" min="1.0" max="2.0" step="0.05" value="1.3">
+</p>
+<figcaption>
+The dashed curve is the historical baseline with a 1-in-100-year design
+threshold at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.33</mn><msub><mi>σ</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">2.33\sigma_0</annotation></semantics></math>.
+Nudge the mean and spread slightly and watch how fast the red
+extreme-event tail multiplies.
+</figcaption>
+</figure>
+<script src="why-adding-energy-widens-the-extremes-first.js?v=94b353b5"></script>
+<p>The average barely moves while the tails explode. A once-in-a-century
+flood or heatwave turns into a once-in-five-years event. Infrastructure
+fails at the edges, never at the mean.</p>
+<p>Whenever you inject extra energy into a complex system, watch the
+envelope instead of the average. Stationarity dies in the tails
+first.</p>
+</body>
+</html>

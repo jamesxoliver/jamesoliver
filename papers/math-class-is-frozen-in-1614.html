@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math Class Is Frozen in 1614</title>
+<meta name="description" content="School mathematics teaches addition and straight lines for a decade before logarithms and compounding because the curriculum froze around what humans could compute by hand before 1614.">
+<link rel="alternate" type="text/markdown" href="math-class-is-frozen-in-1614.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Math Class Is Frozen in 1614</h1>
+<p class="claim"><em>School mathematics teaches addition and straight
+lines for a decade before logarithms and compounding because the
+curriculum froze around what humans could compute by hand before
+1614.</em></p>
+<p>Children spend years drilling addition, subtraction and straight
+lines before they ever see an exponent or a logarithm. By the time
+compounding shows up in late high school, their intuition is already
+wired to project every trend along a ruler.</p>
+<p>Nature rarely adds. Populations multiply. Infections multiply.
+Interest multiplies. Radioactive decay multiplies. Brightness, sound and
+pitch scale by ratios. Straight lines appear only when you zoom in on a
+tiny slice of a curve.</p>
+<p>So why is the entire school curriculum ordered upside down? Because
+of a computational bottleneck that ended in 1614. Before John Napier
+published tables of logarithms, multiplying large numbers or computing
+fractional powers by hand was brutal, slow work. Teachers organized math
+around what a student with chalk and slate could actually execute:
+linear arithmetic first, geometry next, exponents last.</p>
+<p>Logarithms turn multiplication into addition on a single line:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>⋅</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>a</mi><mi>n</mi></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>n</mi><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\ln(a \cdot b) = \ln(a) + \ln(b) \qquad\qquad \ln(a^n) = n \ln(a)</annotation></semantics></math></p>
+<figure id="log-linear">
+<canvas width="640" height="295" aria-label="Interactive toggle comparing linear versus logarithmic view of compounding growth">
+</canvas>
+<p>
+<label for="ll-rate">Compounding rate per step (<span
+id="ll-rate-val">25%</span>):</label>
+<input id="ll-rate" type="range" min="5" max="50" step="5" value="25">
+</p>
+<p>
+<label for="ll-scale">Vertical axis scale (<span
+id="ll-scale-val">Linear</span>):</label>
+<input id="ll-scale" type="range" min="0" max="100" step="5" value="0">
+</p>
+<figcaption>
+Slide the vertical scale from linear (0%) to logarithmic (100%). On a
+linear chart compounding looks flat for years and then explodes. On a
+log chart the exact same growth is a clean straight line.
+</figcaption>
+</figure>
+<script src="math-class-is-frozen-in-1614.js?v=d9f98b77"></script>
+<p>Log tables broke the hand-calculation barrier four centuries ago.
+Pocket calculators erased it fifty years ago. Yet every generation of
+teachers learned math in the old order and passes the same linear
+reflexes to the next. We still train people to think in straight lines
+inside a world that compounds.</p>
+</body>
+</html>
