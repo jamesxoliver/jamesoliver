@@ -10,10 +10,10 @@ Someone tells you they are happy to help while their voice comes out flat, tight
 Speech never travels on a single track. One channel carries the words, which are discrete symbols chosen consciously. The second channel carries vocal prosody: pitch, pace, breath tension, loudness and small shifts in rhythm. Words are cheap to pick and easy to fake. Prosody is tied directly to breathing, heart rate and muscle tension in the throat and chest, which are governed largely by the autonomic nervous system.
 
 <figure id="speech-figure">
-<canvas style="width:100%;aspect-ratio:2.8/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Word channel and vocal tone channel alignment"></canvas>
-<p><label for="speech-w">Words (cold to warm)</label> <input id="speech-w" type="range" min="-100" max="100" step="5" value="75" style="vertical-align:middle"> &nbsp; <label for="speech-t">Voice tone (tense to warm)</label> <input id="speech-t" type="range" min="-100" max="100" step="5" value="-60" style="vertical-align:middle"></p>
+<canvas style="width:100%;aspect-ratio:1.9/1;box-sizing:border-box;border:1px solid currentColor" aria-label="2 by 2 plane of chosen words versus vocal tone"></canvas>
+<p><label for="speech-w">Words</label> <input id="speech-w" type="range" min="-100" max="100" step="5" value="75" style="vertical-align:middle"> &nbsp; <label for="speech-t">Vocal tone</label> <input id="speech-t" type="range" min="-100" max="100" step="5" value="-60" style="vertical-align:middle"></p>
 <p><output for="speech-w speech-t" aria-live="off"></output></p>
-<figcaption>Two simultaneous channels in speech. When the word channel and the vocal tone channel point in the same direction, trust rises. When they pull apart, listeners weight the harder-to-fake vocal signal.</figcaption>
+<figcaption>Drag the point directly on the plane or move the sliders. Along the dashed diagonal both channels agree. Off the diagonal, the two channels pull apart and the harder-to-fake vocal tone decides how the sentence lands.</figcaption>
 </figure>
 <script src="two-channels-in-speech.js"></script>
 
