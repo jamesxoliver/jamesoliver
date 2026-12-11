@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>why-years-feel-faster-as-you-age</title>
+<link rel="alternate" type="text/markdown" href="why-years-feel-faster-as-you-age.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>why-years-feel-faster-as-you-age</h1>
+<p>A summer at age eight felt endless. A whole year at age forty slips
+by in a blink. Almost everyone notices this. Almost everyone blames it
+on being busy.</p>
+<p>Busyness plays a part, yet the deeper reason is how the brain
+measures ratios. Human senses almost never respond on a linear scale.
+Sound loudness runs on decibels, a log scale. Perceived brightness
+follows a log scale. Pitch doubles in frequency for every equal-sounding
+octave. A ratio-based brain can handle signals spanning millions of
+times in magnitude without saturating.</p>
+<p>Time appears to run on the same proportional ruler. When you are five
+years old, one new year equals one fifth of your entire lived memory.
+When you are fifty, one new year is only one fiftieth of what you
+already have on file. Each new year
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+adds roughly
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">1 / k</annotation></semantics></math>
+to your total felt life, so cumulative subjective time grows like the
+harmonic series:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mi>n</mi></msub><mo>=</mo><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mfrac><mn>1</mn><mi>k</mi></mfrac><mo>≈</mo><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>n</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>0.577</mn></mrow><annotation encoding="application/x-tex">H_n = \sum_{k=1}^{n} \frac{1}{k} \approx \ln(n) + 0.577</annotation></semantics></math></p>
+<p>Because a logarithm flattens as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+grows, the midpoint of your felt life arrives far earlier than the
+midpoint of your calendar life. Measured from early memory around age
+three to a lifespan of eighty, half of your subjective life passes
+before you turn twenty.</p>
+<figure id="log-time">
+<canvas width="640" height="270" aria-label="Comparison of linear calendar age versus logarithmic perceived time">
+</canvas>
+<p>
+<label for="lt-age">Current age (<span
+id="lt-age-val">35</span>):</label>
+<input id="lt-age" type="range" min="5" max="90" step="1" value="35">
+</p>
+<p>
+<label for="lt-span">Lifespan (<span id="lt-span-val">80</span>
+years):</label>
+<input id="lt-span" type="range" min="60" max="100" step="5" value="80">
+</p>
+<figcaption>
+Top bar: calendar years. Bottom bar: cumulative subjective time weighted
+by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>k</mi></mrow><annotation encoding="application/x-tex">1/k</annotation></semantics></math>
+starting from age 3. Notice how early the perceived halfway mark
+arrives.
+</figcaption>
+</figure>
+<script src="why-years-feel-faster-as-you-age.js?v=577f2a02"></script>
+<p>Routine compounds the effect. Memory compresses repeated days into a
+single file and keeps separate timestamps mainly for novel events. A
+decade of identical Tuesdays takes up less mental shelf space than one
+unfamiliar month abroad.</p>
+<p>You cannot stop the denominator
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+from growing. The only lever left to stretch subjective time is novelty,
+forcing the brain to lay down new markers instead of filing another copy
+of last week.</p>
+</body>
+</html>
