@@ -49,9 +49,9 @@ was, correct too late in the opposite direction and end up oscillating
 around the goal.</p>
 <p>To actually steer a moving system, your model has to project ahead by
 a prediction lead
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
 that beats your own delay:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi><mo>&gt;</mo><mi>τ</mi></mrow><annotation encoding="application/x-tex">\Delta t &gt; \tau</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi><mo>&gt;</mo><mi>τ</mi></mrow><annotation encoding="application/x-tex">\Delta t &gt; \tau</annotation></semantics></math></p>
 <p>That single inequality is the line between reacting to history and
 steering the future. Below it, you are chasing effects that have already
 happened. Above it, you act inside the window before the outcome locks
@@ -67,7 +67,7 @@ in.</p>
 </p>
 <p>
 <label for="lc-lead">Prediction lead
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
 (<span id="lc-lead-val">100</span> ms):</label>
 <input id="lc-lead" type="range" min="0" max="800" step="25" value="100">
 </p>
@@ -79,7 +79,7 @@ tracker snap onto the path.
 </figure>
 <script src="you-can-only-steer-ahead-of-your-lag.js?v=4038c312"></script>
 <p>Good prediction has a limit too. Push
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">\Delta t</annotation></semantics></math>
 far past
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>τ</mi><annotation encoding="application/x-tex">\tau</annotation></semantics></math>
 and small measurement errors get amplified when you extrapolate too far
