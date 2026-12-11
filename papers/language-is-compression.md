@@ -1,0 +1,18 @@
+---
+subject: epistemology
+claim: Language cuts a continuous world into discrete words, trading scope for precision and fixing a frame around what gets noticed.
+---
+
+# Language Is Compression
+
+Light runs smoothly from violet to red with no line anywhere between them. Every eye receives the same unbroken band of wavelengths. English cuts that band into red, orange, yellow, green, blue and violet, while other languages place the cuts elsewhere or use one word for green and blue. The question is why language puts boundaries where the world has none and what those boundaries do to thought.
+
+A thought cannot travel directly from one brain to another. It has to pass through sound in the air or marks on a page. Continuous signals smear under noise and cannot be copied cleanly. Discrete symbols survive the trip because a listener only has to tell one symbol from another. A word works by collapsing a wide range of things into one token.
+
+That collapse always throws detail away. The word tree covers oaks, pines, saplings and fallen logs. Every word trades scope for precision. A broad word like work can mean digging a ditch, holding a job, painting a wall or force times distance, so it says little until context narrows it. A narrow word points to one thing and fits nowhere else. Adding modifiers or definitions buys precision back by shrinking what the word can stand for.
+
+Once a mind has separate words for red and orange, it starts treating the cut as a feature of light instead of a feature of the word. The same mistake happens everywhere else. One person is a parent, a coworker, a neighbor and an animal at the same time. Each label is a valid fraction built from the same numerator divided by a different denominator. Many arguments are just two people dividing the same thing by different denominators and mistaking the two answers for a contradiction.
+
+A word also carries the point of view that named it. Calling light a wave points your eye toward interference. Calling it a particle points your eye toward single hits on a screen. One puppet casts different shadows depending on where you hold the lamp. Changing the word does not change the thing. It moves the lamp so different parts of the thing come into view.
+
+Words work because they keep enough of the pattern for another mind to rebuild what you meant. They fail when we forget that the cuts belong to the word.
