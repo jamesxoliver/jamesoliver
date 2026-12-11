@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Symptom Trap</title>
+<meta name="description" content="When clients cannot verify whether a permanent cure exists, recurring symptom management earns more than a cure and annual insurer churn stops payers from funding prevention.">
+<link rel="alternate" type="text/markdown" href="the-symptom-trap.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>The Symptom Trap</h1>
+<p class="claim"><em>When clients cannot verify whether a permanent cure
+exists, recurring symptom management earns more than a cure and annual
+insurer churn stops payers from funding prevention.</em></p>
+<p>Take your car to a mechanic because the engine knocks. Suppose the
+mechanic can fix the root seal once for four hundred dollars, or flush
+the line every three months for one hundred dollars forever. If you know
+nothing about engines, you cannot tell whether a permanent fix exists.
+From the mechanic’s ledger, the math is blunt: a cured customer leaves
+and a managed customer pays rent.</p>
+<p>Economists call services like auto repair, medicine and enterprise
+consulting credence goods, because the buyer cannot verify what they
+needed even after buying it. When a permanent cure has a ceiling on what
+a client can pay upfront (say
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>R</mi><mi>c</mi></msub><annotation encoding="application/x-tex">R_c</annotation></semantics></math>
+with cost
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>k</mi><mi>c</mi></msub><annotation encoding="application/x-tex">k_c</annotation></semantics></math>),
+while recurring management earns a steady net margin
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>r</mi><mi>p</mi></msub><mo>−</mo><msub><mi>k</mi><mi>p</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(r_p - k_p)</annotation></semantics></math>
+across
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+periods discounted at rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>,
+the present value of managing the symptom is</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Π</mi><mi>p</mi></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>r</mi><mi>p</mi></msub><mo>−</mo><msub><mi>k</mi><mi>p</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mfrac><mrow><mi>δ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><msup><mi>δ</mi><mi>n</mi></msup><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mn>1</mn><mo>−</mo><mi>δ</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\Pi_p = (r_p - k_p)\,\frac{\delta(1 - \delta^n)}{1 - \delta}.</annotation></semantics></math></p>
+<p>Whenever
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Π</mi><mi>p</mi></msub><mo>&gt;</mo><msub><mi>R</mi><mi>c</mi></msub><mo>−</mo><msub><mi>k</mi><mi>c</mi></msub></mrow><annotation encoding="application/x-tex">\Pi_p &gt; R_c - k_c</annotation></semantics></math>,
+a profit-maximizing provider loses money by curing the client. Nobody in
+the room has to be evil for the trap to close. The provider who sells
+the permanent cure shrinks their own customer base while the provider
+who manages symptoms builds recurring revenue, raises more capital and
+buys the clinic across the street.</p>
+<p>Even when a third party pays the bill, a second trap blocks
+prevention: payer churn. Suppose a health insurer could spend two
+thousand dollars today on a nutrition and coaching program that prevents
+a twenty-thousand-dollar complication ten years from now. That looks
+like a ten-to-one return for society. Yet if twenty-five percent of the
+insurer’s members switch plans every year, the average member stays only
+four years. The insurer who pays for prevention today hands the ten-year
+savings to a competitor.</p>
+<figure id="symptom-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Present value of recurring symptom management versus a one-time cure alongside payer churn savings capture">
+</canvas>
+<p>
+<label for="sym-years">Years of management (n)</label>
+<input id="sym-years" type="range" min="1" max="15" step="1" value="8" style="vertical-align:middle">
+</p>
+<p>
+<label for="sym-churn">Annual payer churn (%)</label>
+<input id="sym-churn" type="range" min="0" max="40" step="2" value="22" style="vertical-align:middle">
+</p>
+<p>
+<output for="sym-years sym-churn" aria-live="off">
+</output>
+</p>
+<figcaption>
+Left: cumulative profit from recurring symptom management (orange)
+overtaking a one-time cure (green) after just a few years. Right: share
+of 10-year prevention savings an insurer actually keeps as annual member
+churn rises.
+</figcaption>
+</figure>
+<script src="the-symptom-trap.js?v=77674080"></script>
+<p>The trap breaks only when you change the contract structure rather
+than lecturing providers about ethics. Separating diagnosis from
+treatment removes the conflict of interest, which is why you hire an
+independent home inspector who is barred from doing the repairs.
+Outcome-based payment, where a provider gets paid a bonus when the
+patient stays well rather than a fee for every visit, flips the sign on
+the ledger. Long-term capitation or single-payer risk pools eliminate
+churn so the party paying for prevention also collects the ten-year
+payoff.</p>
+<p>Whenever an industry sells recurring relief to buyers who cannot
+verify whether a cure exists, the spreadsheet will quietly choose
+management over cure until the rules of payment change.</p>
+</body>
+</html>

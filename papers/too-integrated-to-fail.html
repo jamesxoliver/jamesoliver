@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Too Integrated to Fail</title>
+<meta name="description" content="Systemic risk in a financial network scales with how much flow passes through a node rather than how many assets sit on its balance sheet.">
+<link rel="alternate" type="text/markdown" href="too-integrated-to-fail.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Too Integrated to Fail</h1>
+<p class="claim"><em>Systemic risk in a financial network scales with
+how much flow passes through a node rather than how many assets sit on
+its balance sheet.</em></p>
+<p>Regulators love to rank banks by total assets on a balance sheet. A
+bank holding a trillion dollars looks ten times more dangerous than a
+firm holding a hundred billion. Then a mid-sized clearinghouse,
+money-market fund or payment rail freezes on a Tuesday afternoon and
+half the financial system locks up before Wednesday morning.</p>
+<p>The mistake is confusing stock with flow. A giant vault holding quiet
+long-term bonds can lose half its value and hurt its own shareholders
+without stopping anyone else from paying payroll. A much smaller firm
+sitting in the middle of daily settlements, moving trillions of dollars
+of liquidity between hundreds of counterparties, is a different animal
+altogether. When a high-flow conduit stops, the money it was moving does
+not vanish peacefully. It has to reroute through the remaining pipes
+immediately.</p>
+<p>Picture a financial network as a directed graph where node
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+carries a daily flow
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mi>i</mi></msub><annotation encoding="application/x-tex">F_i</annotation></semantics></math>
+while every surviving neighbor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+has a finite amount of spare liquidity capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>j</mi></msub><annotation encoding="application/x-tex">S_j</annotation></semantics></math>.
+When node
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math>
+fails, its flow splits across its neighbors. If the extra load pushed
+onto neighbor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+exceeds its spare capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>S</mi><mi>j</mi></msub><annotation encoding="application/x-tex">S_j</annotation></semantics></math>,
+then neighbor
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>j</mi><annotation encoding="application/x-tex">j</annotation></semantics></math>
+freezes too, dumping both
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mi>i</mi></msub><annotation encoding="application/x-tex">F_i</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>F</mi><mi>j</mi></msub><annotation encoding="application/x-tex">F_j</annotation></semantics></math>
+onto the next ring of nodes.</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mtext mathvariant="normal">Cascade triggers when </mtext><mspace width="0.333em"></mspace></mrow><mi>Δ</mi><msub><mi>F</mi><mi>j</mi></msub><mo>&gt;</mo><msub><mi>S</mi><mi>j</mi></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">\text{Cascade triggers when } \Delta F_j &gt; S_j.</annotation></semantics></math></p>
+<p>That single inequality explains why size alone misses the real
+danger. A huge institution with low daily turnover and few connections
+fails locally. A small clearing conduit with high turnover and dozens of
+dependent counterparties triggers a nonlinear overload the moment spare
+capacity in the rest of the network is thin.</p>
+<figure id="flow-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Interactive network comparing the failure of a large low-flow vault against a small high-flow clearing conduit">
+</canvas>
+<p>
+<label for="flow-mode">Failed node</label>
+<select id="flow-mode" style="vertical-align:middle"><option value="vault">Large
+quiet vault (high assets, low
+flow)</option><option value="conduit" selected>Small clearing conduit
+(low assets, high flow)</option></select>
+</p>
+<p>
+<label for="flow-spare">Spare rerouting capacity</label>
+<input id="flow-spare" type="range" min="5" max="60" step="5" value="20" style="vertical-align:middle">
+</p>
+<p>
+<output for="flow-mode flow-spare" aria-live="off">
+</output>
+</p>
+<figcaption>
+Both networks hold the same total assets. Failing the large quiet vault
+(left) leaves neighboring nodes within capacity. Failing the small
+clearing conduit forces massive flow onto neighbors, overloading them
+and freezing the network unless spare capacity is high.
+</figcaption>
+</figure>
+<script src="too-integrated-to-fail.js?v=73b79329"></script>
+<p>The same network geometry governs power grids, shipping straits and
+cloud providers. When a single undersea cable, substation or cloud
+region carries thirty percent of regional traffic, its book value is
+tiny compared to the economy riding on top of it. Modern banking rules
+(like Basel III interconnectedness scores) try to measure this, yet
+every new generation of plumbing invents a fresh central bottleneck
+outside the old perimeter.</p>
+<p>To find out what can break a system, stop asking who owns the biggest
+pile. Ask who sits on the narrowest bridge.</p>
+</body>
+</html>

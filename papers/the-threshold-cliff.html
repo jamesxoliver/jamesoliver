@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Threshold Cliff</title>
+<meta name="description" content="Turning a continuous measurement into a binary cutoff throws away its slope, so two people on the same side of a diagnostic line can be heading in opposite directions.">
+<link rel="alternate" type="text/markdown" href="the-threshold-cliff.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>The Threshold Cliff</h1>
+<p class="claim"><em>Turning a continuous measurement into a binary
+cutoff throws away its slope, so two people on the same side of a
+diagnostic line can be heading in opposite directions.</em></p>
+<p>A patient gets their blood work back and their HbA1c is 6.4 percent.
+The cutoff for diabetes is 6.5. The portal lights up green: no
+diagnosis, no billing code, see you next year. Twelve months later the
+number hits 6.6. Overnight the portal turns red, a diagnosis code gets
+stamped onto the chart and prescriptions begin.</p>
+<p>Nothing magical happened in the bloodstream between 6.4 and 6.6.
+Physiology is continuous. Institutions are binary.</p>
+<p>Insurance payers, diagnostic manuals, legal standards and software
+alerts all want clean yes-or-no buckets because a binary rule is easy to
+audit and bill. Taking a continuous curve
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">x(t)</annotation></semantics></math>
+and compressing it into a single threshold check
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo>≥</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">x \ge \theta</annotation></semantics></math>)
+throws away two vital pieces of information: how close you are to the
+edge and how fast you are moving toward it
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>x</mi><mi>/</mi><mi>d</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">dx/dt</annotation></semantics></math>).</p>
+<p>Compare two people sitting just below the line today:</p>
+<ul>
+<li><strong>Person A</strong> has hovered flat at 6.2 percent for ten
+straight years
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>x</mi><mi>/</mi><mi>d</mi><mi>t</mi><mo>≈</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">dx/dt \approx 0</annotation></semantics></math>).</li>
+<li><strong>Person B</strong> climbed from 5.1 to 6.1 percent in three
+years
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>x</mi><mi>/</mi><mi>d</mi><mi>t</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">dx/dt &gt; 0</annotation></semantics></math>).</li>
+</ul>
+<p>A single snapshot at the binary cutoff says Person A looks slightly
+worse and neither person has a problem. Looking at the slope tells you
+the opposite: Person A is stable while Person B is accelerating straight
+toward the cliff. The exact same blind spot shows up in kidney function
+(eGFR), blood pressure, bridge fatigue and server memory leaks.</p>
+<figure id="cliff-figure">
+<canvas style="width:100%;aspect-ratio:2/1;box-sizing:border-box;border:1px solid currentColor" aria-label="Two patients below a diagnostic cutoff: one flat and stable, one climbing rapidly toward the threshold">
+</canvas>
+<p>
+<label for="cliff-cut">Binary cutoff θ (%)</label>
+<input id="cliff-cut" type="range" min="5.7" max="6.8" step="0.1" value="6.5" style="vertical-align:middle">
+</p>
+<p>
+<label for="cliff-slope">Alert mode</label>
+<select id="cliff-slope" style="vertical-align:middle"><option value="binary" selected>Binary
+threshold only</option><option value="slope">Threshold + slope
+check</option></select>
+</p>
+<p>
+<output for="cliff-cut cliff-slope" aria-live="off">
+</output>
+</p>
+<figcaption>
+Patient A (blue) sits steady at 6.2% for years. Patient B (orange)
+climbs rapidly from 5.1% to 6.1%. Under a binary cutoff at 6.5%, both
+look “normal” today even though Patient B crosses the cliff in two
+years. Turning on a slope check flags the rapid climber early.
+</figcaption>
+</figure>
+<script src="the-threshold-cliff.js?v=94145576"></script>
+<p>There is a real tradeoff here, which is why medicine does not simply
+lower every threshold to zero. Lowering a cutoff catches more early
+cases at the cost of more false positives, extra anxiety and
+overtreatment of people like Person A who were never going to progress.
+Good risk models (like kidney eGFR-slope tracking or cardiovascular risk
+calculators) resolve that tradeoff by combining <strong>level</strong>
+and <strong>velocity</strong> rather than relying on one static
+line.</p>
+<p>A threshold tells you whether something has already broken. Only the
+slope tells you whether it is about to.</p>
+</body>
+</html>
