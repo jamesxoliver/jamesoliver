@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clarity Is Not Intelligence</title>
+<meta name="description" content="Intelligence is processing speed while clarity is picking the right binding variable, so raw force aimed at the wrong angle produces elaborate motion with zero forward work.">
+<link rel="alternate" type="text/markdown" href="clarity-is-not-intelligence.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Clarity Is Not Intelligence</h1>
+<p class="claim"><em>Intelligence is processing speed while clarity is
+picking the right binding variable, so raw force aimed at the wrong
+angle produces elaborate motion with zero forward work.</em></p>
+<p>Everyone has met a brilliant person who builds an airtight,
+twelve-step argument that misses the one fact that actually decides the
+problem. They are fast, articulate and armed with data, yet they end up
+further from the answer than someone with a simpler model.</p>
+<p>The split is identical to vectors in physics. Work done along a
+target direction depends on both the size of the force
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+and the cosine of the angle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>
+between your push and the real constraint:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mi>F</mi><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>θ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">W = F \cos(\theta)</annotation></semantics></math></p>
+<p>Intelligence is the magnitude
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>:
+raw processing speed, memory and analytical horsepower. Clarity is the
+angle
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>:
+seeing which single variable actually governs the outcome. Aim enormous
+horsepower ninety degrees off the real constraint and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><msup><mn>90</mn><mo>∘</mo></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\cos(90^\circ) = 0</annotation></semantics></math>.
+You burn huge energy and move nothing. Aim past ninety degrees and
+higher intelligence actually drives you backward faster.</p>
+<figure id="clarity-vec">
+<canvas width="640" height="295" aria-label="Interactive vector projection showing useful work F cos(theta) versus raw force F">
+</canvas>
+<p>
+<label for="cv-force">Raw processing force
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>
+(<span id="cv-force-val">80</span>):</label>
+<input id="cv-force" type="range" min="20" max="100" step="5" value="80">
+</p>
+<p>
+<label for="cv-angle">Alignment error
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>θ</mi><annotation encoding="application/x-tex">\theta</annotation></semantics></math>
+(<span id="cv-angle-val">60</span> deg):</label>
+<input id="cv-angle" type="range" min="0" max="135" step="5" value="60">
+</p>
+<figcaption>
+Blue arrow: raw effort
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>F</mi><annotation encoding="application/x-tex">F</annotation></semantics></math>.
+Green projection: actual useful work
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>F</mi><mo>cos</mo><mi>θ</mi></mrow><annotation encoding="application/x-tex">F \cos\theta</annotation></semantics></math>
+along the true constraint. Lowering the angle beats doubling the force.
+</figcaption>
+</figure>
+<script src="clarity-is-not-intelligence.js?v=7a39d4f6"></script>
+<p>Modest horsepower aimed straight at the binding constraint beats
+genius aimed at a side quest every time. Before adding more compute,
+check the angle.</p>
+</body>
+</html>

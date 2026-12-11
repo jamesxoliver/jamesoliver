@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Synthetic Swamps Authentic</title>
+<meta name="description" content="When authentic human output grows linearly while synthetic output grows exponentially, the authentic share of any open channel collapses toward zero regardless of how big the human head start was.">
+<link rel="alternate" type="text/markdown" href="when-synthetic-swamps-authentic.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>When Synthetic Swamps Authentic</h1>
+<p class="claim"><em>When authentic human output grows linearly while
+synthetic output grows exponentially, the authentic share of any open
+channel collapses toward zero regardless of how big the human head start
+was.</em></p>
+<p>Humans write, film and speak at a rate capped by population and
+waking hours. Across a whole civilization, authentic human output grows
+roughly linearly with time:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>A</mi><mn>0</mn></msub><mo>+</mo><mi>L</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">A(t) = A_0 + L t</annotation></semantics></math>.</p>
+<p>Synthetic generation has no biological ceiling. Once software can
+copy, remix and publish at near-zero marginal cost, synthetic output
+grows exponentially with compute:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>S</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>k</mi><mi>t</mi></mrow></msup></mrow><annotation encoding="application/x-tex">S(t) = S_0 e^{kt}</annotation></semantics></math>.</p>
+<p>Write the authentic share of the open information pool as a
+ratio:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mtext mathvariant="normal">authentic</mtext></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><msub><mi>A</mi><mn>0</mn></msub><mo>+</mo><mi>L</mi><mi>t</mi></mrow><mrow><msub><mi>A</mi><mn>0</mn></msub><mo>+</mo><mi>L</mi><mi>t</mi><mo>+</mo><msub><mi>S</mi><mn>0</mn></msub><msup><mi>e</mi><mrow><mi>k</mi><mi>t</mi></mrow></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">f_{\text{authentic}}(t) = \frac{A_0 + L t}{A_0 + L t + S_0 e^{kt}}</annotation></semantics></math></p>
+<p>An exponential always overtakes a line. No matter how huge the human
+archive
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>A</mi><mn>0</mn></msub><annotation encoding="application/x-tex">A_0</annotation></semantics></math>
+is on day one, once
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">k &gt; 0</annotation></semantics></math>
+the denominator blows up and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>f</mi><mtext mathvariant="normal">authentic</mtext></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">f_{\text{authentic}}(t)</annotation></semantics></math>
+collapses toward zero.</p>
+<figure id="synth-collapse">
+<canvas width="640" height="295" aria-label="Interactive curve showing linear authentic output swamped by exponential synthetic output">
+</canvas>
+<p>
+<label for="sc-rate">Synthetic annual growth rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>k</mi><annotation encoding="application/x-tex">k</annotation></semantics></math>
+(<span id="sc-rate-val">90%</span>/yr):</label>
+<input id="sc-rate" type="range" min="20" max="180" step="10" value="90">
+</p>
+<p>
+<label for="sc-start">Initial synthetic share on day 0 (<span
+id="sc-start-val">2%</span>):</label>
+<input id="sc-start" type="range" min="1" max="20" step="1" value="2">
+</p>
+<figcaption>
+Even starting at 98% authentic human content, an exponential synthetic
+stream drives the authentic share of an open feed toward zero within a
+few years.
+</figcaption>
+</figure>
+<script src="when-synthetic-swamps-authentic.js?v=0fcb09ff"></script>
+<p>Once the authentic share drops close to zero, open discovery breaks
+down. You can no longer tell real from synthetic by skimming a public
+feed. Trust migrates away from open volume and back to cryptographic
+provenance, signed identities and small verified networks whose walls
+keep the exponential flood outside.</p>
+</body>
+</html>

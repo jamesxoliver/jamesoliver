@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same Mechanism, Opposite Outcome</title>
+<meta name="description" content="No physical mechanism is inherently good or bad. The exact same reaction can save a system in one location and destroy it in another.">
+<link rel="alternate" type="text/markdown" href="same-mechanism-opposite-outcome.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Same Mechanism, Opposite Outcome</h1>
+<p class="claim"><em>No physical mechanism is inherently good or bad.
+The exact same reaction can save a system in one location and destroy it
+in another.</em></p>
+<p>Cut your finger and platelets rush to the tear, weave a fibrin net
+and seal the leak in minutes. That single coagulation cascade saves your
+life. Now trigger the exact same cascade with the exact same proteins
+inside a coronary artery. Blood flow stops and the heart muscle
+dies.</p>
+<p>The chemistry did not turn evil between your finger and your chest.
+Every enzyme, receptor and dose is identical. What flipped the outcome
+from survival to death is location.</p>
+<p>People love to tag mechanisms with permanent moral labels:
+inflammation is bad, stress is bad, friction is bad, debt is bad,
+conformity is bad. Every one of those labels fails the moment you move
+the mechanism to a different boundary. Inflammation clears infection at
+a wound and wrecks joints when stuck on chronically. Friction wastes
+fuel inside an engine cylinder and keeps your tires from sliding off a
+wet road.</p>
+<figure id="same-mech">
+<canvas width="640" height="275" aria-label="Interactive comparison showing identical clotting mechanism sealing a surface cut versus blocking an internal artery">
+</canvas>
+<p>
+<label for="sm-loc">Location of clotting cascade:</label>
+<select id="sm-loc"> <option value="skin" selected>Broken vessel wall at
+skin (seals leak)</option> <option value="artery">Intact coronary artery
+(blocks flow)</option> </select>
+</p>
+<p>
+<label for="sm-dose">Clotting response intensity (<span
+id="sm-dose-val">70%</span>):</label>
+<input id="sm-dose" type="range" min="10" max="100" step="5" value="70">
+</p>
+<figcaption>
+The exact same biochemical reaction raises survival at an open breach
+and collapses blood flow inside an intact pipe.
+</figcaption>
+</figure>
+<script src="same-mechanism-opposite-outcome.js?v=d8ba0211"></script>
+<p>Nature has no good mechanisms and bad mechanisms. It has mechanisms
+running inside boundaries where they preserve flow and mechanisms
+running outside them. Before you judge an action, check the geometry
+around it.</p>
+</body>
+</html>

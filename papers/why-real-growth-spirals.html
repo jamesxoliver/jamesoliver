@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Real Growth Spirals</title>
+<meta name="description" content="Real growth almost never follows a smooth monotonic curve. It combines compounding and oscillation in a spiral governed by e to the power of (a + bi)t.">
+<link rel="alternate" type="text/markdown" href="why-real-growth-spirals.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why Real Growth Spirals</h1>
+<p class="claim"><em>Real growth almost never follows a smooth monotonic
+curve. It combines compounding and oscillation in a spiral governed by e
+to the power of (a + bi)t.</em></p>
+<p>Textbooks draw compounding as a smooth curve climbing steadily
+upward:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi></msup><annotation encoding="application/x-tex">(1 + r)^t</annotation></semantics></math>.
+Real markets, ecosystems, skills and economies almost never look like
+that. They surge, pull back, overshoot, recover and climb higher on the
+next swing.</p>
+<p>That shape is built into the full exponential function when the
+exponent has both a real growth rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+and a rotation frequency
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>z</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mi>e</mi><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi></mrow></msup><mo>=</mo><msup><mi>e</mi><mrow><mi>a</mi><mi>t</mi></mrow></msup><mo minsize="1.2" maxsize="1.2" stretchy="false" form="prefix">(</mo><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>i</mi><mo>sin</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo minsize="1.2" maxsize="1.2" stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">z(t) = e^{(a + bi)t} = e^{at}\bigl(\cos(bt) + i\sin(bt)\bigr)</annotation></semantics></math></p>
+<p>Set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">b = 0</annotation></semantics></math>
+and you get pure textbook compounding with zero cycles. Set
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a = 0</annotation></semantics></math>
+and you get a pure circle repeating forever with zero growth. Turn both
+on at once and the path traces an expanding spiral. Seen from the side,
+it looks like a growing wave of booms and busts.</p>
+<figure id="helix-growth">
+<canvas width="640" height="300" aria-label="Interactive spiral showing e^((a+bi)t) combining growth rate a and oscillation frequency b">
+</canvas>
+<p>
+<label for="hg-a">Growth rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>a</mi><annotation encoding="application/x-tex">a</annotation></semantics></math>
+(<span id="hg-a-val">0.12</span>):</label>
+<input id="hg-a" type="range" min="-0.15" max="0.25" step="0.01" value="0.12">
+</p>
+<p>
+<label for="hg-b">Cycle frequency
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>
+(<span id="hg-b-val">1.4</span>):</label>
+<input id="hg-b" type="range" min="0" max="3.0" step="0.1" value="1.4">
+</p>
+<figcaption>
+Left: the spiral
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mi>i</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi></mrow></msup><annotation encoding="application/x-tex">e^{(a+bi)t}</annotation></semantics></math>
+in the complex plane. Right: its side projection
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>e</mi><mrow><mi>a</mi><mi>t</mi></mrow></msup><mo>cos</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>b</mi><mi>t</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">e^{at}\cos(bt)</annotation></semantics></math>,
+showing how smooth underlying compounding looks like booms and busts.
+</figcaption>
+</figure>
+<script src="why-real-growth-spirals.js?v=065f8289"></script>
+<p>People who expect pure exponential growth panic on every downward
+swing of the cycle, mistaking rotation
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>b</mi><annotation encoding="application/x-tex">b</annotation></semantics></math>)
+for decay
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>&lt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">a &lt; 0</annotation></semantics></math>).
+Separating the two terms tells you whether a pullback is a dying trend
+or just the back side of a healthy spiral.</p>
+</body>
+</html>

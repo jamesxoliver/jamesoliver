@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Decisions Fail Mid-Effort</title>
+<meta name="description" content="Decisions made in the middle of painful effort are biased by immediate discomfort, so reliable execution requires moving the stop-or-continue choice upstream before the cost arrives.">
+<link rel="alternate" type="text/markdown" href="why-decisions-fail-mid-effort.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Why Decisions Fail Mid-Effort</h1>
+<p class="claim"><em>Decisions made in the middle of painful effort are
+biased by immediate discomfort, so reliable execution requires moving
+the stop-or-continue choice upstream before the cost arrives.</em></p>
+<p>Almost nobody quits a marathon before the starting gun. Almost nobody
+breaks a diet while writing the grocery list. People break commitments
+in the exact middle of the effort, when discomfort peaks and the reward
+still sits far away.</p>
+<p>A brain evaluating whether to continue <em>during</em> the effort is
+running a corrupted sensor. Right at the middle of hard work, perceived
+pain spikes while distant payoffs feel abstract and heavily discounted.
+If the stop-or-continue switch stays live in real time, the brain keeps
+re-running the vote every thirty seconds until a temporary spike of
+fatigue wins one vote and terminates the whole run.</p>
+<p>Moving the decision upstream changes the geometry of the choice.
+Decide the exit rule <em>before</em> you start, when your evaluation of
+long-term value is calm and undistorted. During execution, you stop
+debating whether you feel like continuing and only check whether an
+objective stop condition was hit.</p>
+<figure id="upstream-dec">
+<canvas width="640" height="295" aria-label="Interactive effort curve showing mid-effort discomfort spike crossing the quit threshold">
+</canvas>
+<p>
+<label for="ud-noise">Mid-effort discomfort spike (<span
+id="ud-noise-val">65%</span>):</label>
+<input id="ud-noise" type="range" min="10" max="100" step="5" value="65">
+</p>
+<p>
+<label for="ud-mode">Decision rule (<span id="ud-mode-val">Live
+mid-effort voting</span>):</label>
+<input id="ud-mode" type="range" min="0" max="1" step="1" value="0">
+</p>
+<figcaption>
+Toggle between live mid-effort voting (0) and an upstream commitment
+(1). Live voting quits the instant transient discomfort crosses
+perceived value. Upstream commitment rides through the trough to the
+payoff.
+</figcaption>
+</figure>
+<script src="why-decisions-fail-mid-effort.js?v=11153b5a"></script>
+<p>Odysseus tying himself to the mast was an engineering fix, not a
+display of willpower. He knew his mid-effort brain would make a bad
+trade, so he moved the steering wheel upstream while he could still see
+straight.</p>
+</body>
+</html>

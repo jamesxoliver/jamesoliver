@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every Real Moat Is an Energy Barrier</title>
+<meta name="description" content="Every durable competitive moat is an activation energy barrier at the customer&#x27;s switching decision, so a challenger must beat the incumbent by more than the height of that barrier to trigger a switch.">
+<link rel="alternate" type="text/markdown" href="every-real-moat-is-an-energy-barrier.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Every Real Moat Is an Energy Barrier</h1>
+<p class="claim"><em>Every durable competitive moat is an activation
+energy barrier at the customer’s switching decision, so a challenger
+must beat the incumbent by more than the height of that barrier to
+trigger a switch.</em></p>
+<p>Founders often measure a competitive moat by how hard it would be for
+a rival to copy their product. That looks at the wrong side of the
+transaction.</p>
+<p>In chemistry, a molecule sitting in a stable valley will not react
+into a lower-energy state until you supply enough activation energy
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mi>a</mi></msub><annotation encoding="application/x-tex">E_a</annotation></semantics></math>
+to push it over the hill between them. Customers behave the same way.
+Even if a new product is genuinely better by some value gap
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">\Delta V</annotation></semantics></math>,
+the customer stays put unless the improvement exceeds the time, risk,
+retraining and migration cost required to switch:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>V</mi><mo>&gt;</mo><msub><mi>E</mi><mtext mathvariant="normal">switch</mtext></msub></mrow><annotation encoding="application/x-tex">\Delta V &gt; E_{\text{switch}}</annotation></semantics></math></p>
+<p>When
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mtext mathvariant="normal">switch</mtext></msub><annotation encoding="application/x-tex">E_{\text{switch}}</annotation></semantics></math>
+is tall, a challenger that is twenty percent better gets almost zero
+adoption. That is why superior keyboards never replaced QWERTY, why
+slightly better software loses to entrenched spreadsheets and why
+network effects protect products with clunky interfaces.</p>
+<figure id="moat-barrier">
+<canvas width="640" height="295" aria-label="Interactive activation energy barrier showing incumbent valley, switching hill and challenger valley">
+</canvas>
+<p>
+<label for="mb-gap">Challenger advantage
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">\Delta V</annotation></semantics></math>
+(<span id="mb-gap-val">30</span>):</label>
+<input id="mb-gap" type="range" min="5" max="100" step="5" value="30">
+</p>
+<p>
+<label for="mb-wall">Switching energy barrier
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mtext mathvariant="normal">switch</mtext></msub><annotation encoding="application/x-tex">E_{\text{switch}}</annotation></semantics></math>
+(<span id="mb-wall-val">55</span>):</label>
+<input id="mb-wall" type="range" min="10" max="100" step="5" value="55">
+</p>
+<figcaption>
+A customer only crosses from the incumbent to the challenger when the
+perceived gain
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">\Delta V</annotation></semantics></math>
+clears the switching barrier
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>E</mi><mtext mathvariant="normal">switch</mtext></msub><annotation encoding="application/x-tex">E_{\text{switch}}</annotation></semantics></math>
+between them.
+</figcaption>
+</figure>
+<script src="every-real-moat-is-an-energy-barrier.js?v=28f4c919"></script>
+<p>A moat is measured at the customer’s decision point, never in the
+competitor’s engineering lab. Either raise the switching barrier by
+embedding deeper into workflows, or as a challenger, slash the migration
+friction to zero.</p>
+</body>
+</html>

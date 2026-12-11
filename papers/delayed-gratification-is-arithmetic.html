@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delayed Gratification Is Arithmetic</title>
+<meta name="description" content="Delayed gratification is a compounding inequality comparing the growth rate of waiting against the decay or discount rate of time.">
+<link rel="alternate" type="text/markdown" href="delayed-gratification-is-arithmetic.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Delayed Gratification Is Arithmetic</h1>
+<p class="claim"><em>Delayed gratification is a compounding inequality
+comparing the growth rate of waiting against the decay or discount rate
+of time.</em></p>
+<p>Waiting for a bigger reward is usually preached as a test of
+character. The classic marshmallow test is told as a story about which
+four-year-olds had willpower and which ones did not.</p>
+<p>Strip away the moralizing and waiting is a single math check. Suppose
+you can consume
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>V</mi><mn>0</mn></msub><annotation encoding="application/x-tex">V_0</annotation></semantics></math>
+today, or keep it invested at a compounding rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>t</mi><annotation encoding="application/x-tex">t</annotation></semantics></math>
+periods while time, inflation, uncertainty or impatience discounts the
+future at rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>.
+Waiting beats taking the reward now if and only if:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi></msup><mo>&gt;</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi></msup><mo>⇔</mo><mi>r</mi><mo>&gt;</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">(1 + r)^t &gt; (1 + d)^t \iff r &gt; d</annotation></semantics></math></p>
+<p>That one inequality explains both sides of human impatience. If a
+child grew up in an unreliable home where promised treats often
+vanished, their effective discount rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+is huge. Eating the marshmallow immediately is rational when the future
+payout is unlikely to arrive. Conversely, once your environment is
+stable and you can clearly see a compounder with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>&gt;</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">r &gt; d</annotation></semantics></math>,
+waiting stops feeling like self-denial and starts feeling like an
+obvious trade.</p>
+<figure id="delay-arith">
+<canvas width="640" height="295" aria-label="Interactive comparison of compounding return rate r versus discount rate d">
+</canvas>
+<p>
+<label for="da-r">Compounding rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+(<span id="da-r-val">12%</span>/yr):</label>
+<input id="da-r" type="range" min="2" max="25" step="1" value="12">
+</p>
+<p>
+<label for="da-d">Discount / risk rate
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+(<span id="da-d-val">8%</span>/yr):</label>
+<input id="da-d" type="range" min="2" max="25" step="1" value="8">
+</p>
+<figcaption>
+The curve shows the present value of waiting:
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">(</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mi>t</mi></msup><annotation encoding="application/x-tex">((1+r)/(1+d))^t</annotation></semantics></math>.
+Whenever
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>&gt;</mo><mi>d</mi></mrow><annotation encoding="application/x-tex">r &gt; d</annotation></semantics></math>,
+waiting compounds upward. Flip the inequality and waiting destroys
+value.
+</figcaption>
+</figure>
+<script src="delayed-gratification-is-arithmetic.js?v=7d0f7f82"></script>
+<p>Calling patience a virtue hides the real variables. You do not fix
+impatience by lecturing people on willpower. You fix it by raising the
+reliability of the future (lowering
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>)
+and making the compounding payoff legible (seeing
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>).</p>
+</body>
+</html>
