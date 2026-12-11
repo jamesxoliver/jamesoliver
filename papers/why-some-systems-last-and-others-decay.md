@@ -1,4 +1,5 @@
 ---
+subject: physics
 claim: A system that removes errors more slowly than they arrive has a lifespan and one that removes them faster has only a half-life.
 ---
 

@@ -168,9 +168,10 @@ def build_branch(path, crumbs):
 # the title). A finished .html is used as is. The front page then lists
 # every piece in papers/, oldest first, by the order it was added to git.
 #
-# A .md piece may open with a front-matter block. All three keys are optional:
+# A .md piece may open with a front-matter block. All keys are optional:
 #
 #   ---
+#   subject: physics
 #   claim: The one-sentence claim, shown under the title and on the front page.
 #   doi: 10.5281/zenodo.0000000
 #   pdf: https://zenodo.org/records/0000000/files/paper.pdf
@@ -204,11 +205,48 @@ def stamp_scripts(page_path):
     if new != src:
         write(page_path, new)
 
+SUBJECT_ORDER = [
+    "physics",
+    "engineering",
+    "mathematics",
+    "biology",
+    "health",
+    "psychology",
+    "economics",
+    "civilization",
+    "epistemology",
+]
+
+def front_matter_field(src, key):
+    """A single scalar field from a piece's opening front-matter block."""
+    block = re.match(r"---\n(.*?)\n---\n", src, re.S)
+    m = re.search(rf"^{re.escape(key)}:\s*(.+)$", block.group(1), re.M) if block else None
+    return m.group(1).strip().strip("\"'") if m else ""
+
 def front_matter_claim(src):
     """The claim: line of a piece's opening front-matter block, as plain text."""
-    block = re.match(r"---\n(.*?)\n---\n", src, re.S)
-    m = re.search(r"^claim:\s*(.+)$", block.group(1), re.M) if block else None
-    return m.group(1).strip().strip("\"'") if m else ""
+    return front_matter_field(src, "claim")
+
+def paper_subject(page_path):
+    """The subject: line of a paper's .md source, lowercased (empty if unset)."""
+    md = os.path.splitext(page_path)[0] + ".md"
+    if not os.path.exists(md):
+        return ""
+    return front_matter_field(read(md), "subject").lower()
+
+def group_by_subject(pages):
+    """Group pages by subject, preserving canonical subject order then first-seen order."""
+    groups = {}
+    for p in pages:
+        subj = paper_subject(p) or "other"
+        groups.setdefault(subj, []).append(p)
+    ordered = []
+    for s in SUBJECT_ORDER:
+        if s in groups:
+            ordered.append((s, groups.pop(s)))
+    for s, ps in groups.items():
+        ordered.append((s, ps))
+    return ordered
 
 def site_url():
     cname = os.path.join(ROOT, "CNAME")
@@ -232,14 +270,22 @@ def build_agent_files(pages):
              "Links point to the markdown source, with equations in LaTeX.", "",
              "## Papers", ""]
     urls = [base + "/"]
-    for p in pages:
-        rel = os.path.relpath(p, ROOT).replace(os.sep, "/")
-        md = os.path.splitext(p)[0] + ".md"
-        link = os.path.splitext(rel)[0] + ".md" if os.path.exists(md) else rel
-        claim = paper_claim(p)
-        lines.append(f"- [{paper_title(p)}]({base}/{link})" + (f": {claim}" if claim else ""))
-        urls.append(f"{base}/{rel}")
-    write(os.path.join(ROOT, "llms.txt"), "\n".join(lines) + "\n")
+    groups = group_by_subject(pages)
+    has_subjects = any(s != "other" for s, _ in groups)
+    for subj, ps in groups:
+        if has_subjects:
+            lines.append(f"### {subj.title()}")
+            lines.append("")
+        for p in ps:
+            rel = os.path.relpath(p, ROOT).replace(os.sep, "/")
+            md = os.path.splitext(p)[0] + ".md"
+            link = os.path.splitext(rel)[0] + ".md" if os.path.exists(md) else rel
+            claim = paper_claim(p)
+            lines.append(f"- [{paper_title(p)}]({base}/{link})" + (f": {claim}" if claim else ""))
+            urls.append(f"{base}/{rel}")
+        if has_subjects:
+            lines.append("")
+    write(os.path.join(ROOT, "llms.txt"), "\n".join(lines).rstrip() + "\n")
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"  <url><loc>{html.escape(u)}</loc></url>" for u in urls]
@@ -281,7 +327,22 @@ def build_publish():
                               if os.path.exists(os.path.splitext(p)[0] + ".md")
                               else added_order(p)))
     if pages:
-        body = papers_list(pages, ROOT).replace("<ul>", '<ul class="notes">', 1) + "\n"
+        groups = group_by_subject(pages)
+        has_subjects = any(s != "other" for s, _ in groups)
+        if has_subjects:
+            parts = []
+            if len(groups) >= 5:
+                nav = " &middot; ".join(
+                    f'<a href="#{re.sub(r"[^a-z0-9]+", "-", s).strip("-")}">{html.escape(s)}</a>'
+                    for s, _ in groups
+                )
+                parts.append(f"<nav>{nav}</nav>")
+            for s, ps in groups:
+                slug = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+                parts.append(f'<h2 id="{slug}">{html.escape(s)}</h2>\n' + papers_list(ps, ROOT))
+            body = '<div class="notes">\n' + "\n\n".join(parts) + "\n</div>\n"
+        else:
+            body = papers_list(pages, ROOT).replace("<ul>", '<ul class="notes">', 1) + "\n"
     else:
         body = "<p>Nothing published yet.</p>\n"
     write(os.path.join(ROOT, "index.html"), page(SITE_TITLE, body))

@@ -1,4 +1,5 @@
 ---
+subject: physics
 claim: Entropy is the count of the arrangements that fit a description and a shuffled system is found where the count is largest.
 ---
 

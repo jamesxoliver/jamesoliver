@@ -1,4 +1,5 @@
 ---
+subject: physics
 claim: Temperature is the energy each molecule of a thin gas carries and pressure is the push the crowd of molecules delivers to a surface, so they are two measurements of one motion and the gas law relates them.
 ---
 
