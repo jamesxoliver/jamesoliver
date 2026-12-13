@@ -68,7 +68,7 @@ def page(title, body):
 
 def is_branch(path):
     name = os.path.basename(path)
-    return os.path.isdir(path) and not name.startswith((".", "_")) and name != PUBLISH
+    return os.path.isdir(path) and not name.startswith((".", "_")) and name not in (PUBLISH, "archive")
 
 def is_paper(path):
     name = os.path.basename(path)
