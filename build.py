@@ -235,22 +235,26 @@ def group_by_subject(pages):
 
 def sidebar_html(subjects, active=None, prefix="", link_active=False):
     home_href = prefix if prefix else "./"
+    if active is None and not prefix:
+        title_el = f'<strong class="site-title">{html.escape(SITE_TITLE)}</strong>'
+    else:
+        title_el = f'<a class="site-title" href="{home_href}">{html.escape(SITE_TITLE)}</a>'
     items = []
     for s in subjects:
         slug = subject_slug(s)
         if s == active and not link_active:
-            items.append(f'  <li><span class="active" aria-current="page">{html.escape(s)}</span></li>')
+            items.append(f'  <li><strong aria-current="page">{html.escape(s)}</strong></li>')
         elif s == active and link_active:
-            items.append(f'  <li><a class="active" href="{prefix}{slug}.html">{html.escape(s)}</a></li>')
+            items.append(f'  <li><strong><a href="{prefix}{slug}.html">{html.escape(s)}</a></strong></li>')
         else:
             items.append(f'  <li><a href="{prefix}{slug}.html">{html.escape(s)}</a></li>')
     if active == "all" and not link_active:
-        items.append('  <li class="all-link"><span class="active" aria-current="page">all</span></li>')
+        items.append('  <li class="all-link"><strong aria-current="page">all</strong></li>')
     else:
         items.append(f'  <li class="all-link"><a href="{prefix}all.html">all</a></li>')
     return (
         '<nav class="sidebar" aria-label="Subjects">\n'
-        f'<a class="site-title" href="{home_href}">{html.escape(SITE_TITLE)}</a>\n'
+        f'{title_el}\n'
         '<ul>\n' + "\n".join(items) + '\n</ul>\n'
         '</nav>'
     )
@@ -348,14 +352,9 @@ def build_publish():
     if pages:
         groups = group_by_subject(pages)
         subjects = [s for s, _ in groups]
-        home_content = (
-            "<p>Notes on mechanisms that repeat across fields.</p>\n"
-            "<p>Each piece states one claim, illustrates it with an interactive model, "
-            "and marks where the claim stops holding.</p>"
-        )
         write(
             os.path.join(ROOT, "index.html"),
-            page(SITE_TITLE, layout_body(sidebar_html(subjects), home_content)),
+            page(SITE_TITLE, layout_body(sidebar_html(subjects), "")),
         )
         for s, ps in groups:
             slug = subject_slug(s)
