@@ -29,4 +29,6 @@ $$x_{n+1} = x_n + r\,x_n\!\left(1 - \frac{x_n}{K}\right) - \lambda\,x_n$$
 
 Money is different because a financial ledger is an abstracted system. Adding a zero to an account balance does not generate friction, radiate heat or bump into physical walls on the paper itself. Watch a balance grow at five percent a year on a screen and it looks like it can climb forever. That is why finance is the one place humans think they are watching lossless recursion run uninterrupted for decades.
 
+The lossless model describes the accounting identity on the ledger itself, not the real purchasing power underneath it. Inflation, taxes, fees and diminishing returns as capital grows relative to the economy all act as real-world leakage terms $\lambda$ that eventually bend financial growth back toward physical limits.
+
 Even a ledger cannot escape reality forever. Fees, taxes, inflation, leverage blowups and the finite size of the physical economy underneath eventually reintroduce leakage into financial compounding too. Compounding feels miraculous only because we spend our lives inside leaky physical systems and forget how fast recursion runs when you remove the drag.

@@ -35,4 +35,6 @@ Because temperature is the slope of log-states with respect to energy, $1 / T = 
 
 Change either exponent and the physics changes on cue. For a photon gas, energy is linear in momentum ($E = pc$, so $\alpha = 1$), which turns the exponent from $3/2$ into $3/1 = 3$ and gives radiation twice the energy per degree of freedom of a cold gas. Put molecules on a flat two-dimensional surface ($d = 2, \alpha = 2$) and the exponent drops to $2 / 2 = 1$.
 
+The exact fraction $3 / 2$ holds for a classical monatomic gas whose particles store energy only in three translational speeds. Diatomic molecules add rotational and vibrational modes as temperature rises, lifting the effective exponent to $5 / 2$ or $7 / 2$, while quantum degeneracy at low temperature freezes out the classical equipartition rule.
+
 Thermodynamics is not inventing weird fractions. It is counting the volume of a sphere in momentum space and dividing the dimension by the power of the energy law.

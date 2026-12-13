@@ -29,4 +29,6 @@ Because $W$ has no values between $1$ and $2$, small local disturbances cannot e
 
 Physics uses this trick at the deepest scales. Quantized vortices in superfluids, magnetic flux quanta in superconductors, skyrmions in magnets and conserved topological charges in quantum fields all survive local thermal noise for the same reason. No local probe can even see the integer by looking at one tiny patch of the curve. It lives only in how the whole loop glues back onto itself.
 
+Topological protection holds only while the local noise stays below the energy needed to tear the loop or push a defect across the forbidden core. Once a kick exceeds that global barrier, the integer jumps discontinuously from $W$ to $W - 1$ and the protection resets at the new count.
+
 Persistence in a noisy universe comes down to two prices. Pay continuous work to fight drift, or encode what matters as an integer that noise cannot nudge.

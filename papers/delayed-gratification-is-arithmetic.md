@@ -27,4 +27,6 @@ $$(1 + r)^t > (1 + d)^t \iff r > d$$
 
 That one inequality explains both sides of human impatience. If a child grew up in an unreliable home where promised treats often vanished, their effective discount rate $d$ is huge. Eating the marshmallow immediately is rational when the future payout is unlikely to arrive. Conversely, once your environment is stable and you can clearly see a compounder with $r > d$, waiting stops feeling like self-denial and starts feeling like an obvious trade.
 
+The clean inequality $r > d$ assumes exponential discounting and a known return $r$. Real humans often discount hyperbolically, valuing right now far more steeply than any future gap. Real compounders also carry uncertainty that makes $r$ a distribution rather than a guaranteed constant.
+
 Calling patience a virtue hides the real variables. You do not fix impatience by lecturing people on willpower. You fix it by raising the reliability of the future (lowering $d$) and making the compounding payoff legible (seeing $r$).

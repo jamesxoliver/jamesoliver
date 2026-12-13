@@ -27,4 +27,6 @@ The denominator $X$ is the reference class you chose to stand inside. Change wha
 
 The denominator also tells you how strong a mechanism is. Drop a stone once and it falls. A deterministic law settles in $n = 1$ trial. A weak statistical edge takes thousands of trials before the ratio stops wandering. The minimum sample size $n$ required for a frequency to stabilize is an inverse measure of how tightly the cause drives the effect.
 
+Splitting a denominator too finely creates the opposite trap: tiny subgroups lose sample size and turn into pure noise. Choosing the right conditioning variable requires a causal model of what confounds the outcome, because data alone cannot tell you whether the pooled or split view answers your question.
+
 Whenever someone hands you a percentage, ask two questions before reacting: what sits in the denominator and how many trials did it take to settle?

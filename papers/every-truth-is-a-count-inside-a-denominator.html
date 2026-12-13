@@ -56,7 +56,7 @@ both groups together reverses the headline number. Statisticians call
 this Simpson’s paradox. Nothing was faked. Both numbers are true inside
 their own denominator.</p>
 <p>Every empirical claim is a fraction:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mo>∣</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mfrac><mrow><mtext mathvariant="normal">count</mtext><mo stretchy="false" form="prefix">(</mo><mi>Y</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> and </mtext><mspace width="0.333em"></mspace></mrow><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow><mrow><mtext mathvariant="normal">count</mtext><mo stretchy="false" form="prefix">(</mo><mi>X</mi><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(Y \mid X) = \frac{\text{count}(Y \text{ and } X)}{\text{count}(X)}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mo>∣</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mtext mathvariant="normal">count</mtext><mrow><mo stretchy="true" form="prefix">(</mo><mi>Y</mi><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> and </mtext><mspace width="0.333em"></mspace></mrow><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mrow><mtext mathvariant="normal">count</mtext><mrow><mo stretchy="true" form="prefix">(</mo><mi>X</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></mfrac></mrow><annotation encoding="application/x-tex">P(Y \mid X) = \frac{\text{count}(Y \text{ and } X)}{\text{count}(X)}</annotation></semantics></math></p>
 <p>The denominator
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>X</mi><annotation encoding="application/x-tex">X</annotation></semantics></math>
 is the reference class you chose to stand inside. Change what gets
@@ -73,6 +73,11 @@ ratio stops wandering. The minimum sample size
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
 required for a frequency to stabilize is an inverse measure of how
 tightly the cause drives the effect.</p>
+<p>Splitting a denominator too finely creates the opposite trap: tiny
+subgroups lose sample size and turn into pure noise. Choosing the right
+conditioning variable requires a causal model of what confounds the
+outcome, because data alone cannot tell you whether the pooled or split
+view answers your question.</p>
 <p>Whenever someone hands you a percentage, ask two questions before
 reacting: what sits in the denominator and how many trials did it take
 to settle?</p>

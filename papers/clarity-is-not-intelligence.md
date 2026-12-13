@@ -27,4 +27,6 @@ $$W = F \cos(\theta)$$
 
 Intelligence is the magnitude $F$: raw processing speed, memory and analytical horsepower. Clarity is the angle $\theta$: seeing which single variable actually governs the outcome. Aim enormous horsepower ninety degrees off the real constraint and $\cos(90^\circ) = 0$. You burn huge energy and move nothing. Aim past ninety degrees and higher intelligence actually drives you backward faster.
 
+The vector formula $W = F \cos\theta$ is a structural analogy rather than a literal physical measurement of cognition. In real discovery, you rarely know the exact angle $\theta$ in advance, so raw analytical force often helps you run experiments faster to find where the true constraint lies.
+
 Modest horsepower aimed straight at the binding constraint beats genius aimed at a side quest every time. Before adding more compute, check the angle.

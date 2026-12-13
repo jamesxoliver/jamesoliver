@@ -29,4 +29,6 @@ Logarithms turn multiplication into addition on a single line:
 
 $$\ln(a \cdot b) = \ln(a) + \ln(b) \qquad\qquad \ln(a^n) = n \ln(a)$$
 
+Linear tools are still essential for accounting, counting discrete items and building local approximations. The error is waiting until late adolescence to introduce ratios and logarithms, after a decade of training has already cemented straight-line habits.
+
 Log tables broke the hand-calculation barrier four centuries ago. Pocket calculators erased it fifty years ago. Yet every generation of teachers learned math in the old order and passes the same linear reflexes to the next. We still train people to think in straight lines inside a world that compounds.

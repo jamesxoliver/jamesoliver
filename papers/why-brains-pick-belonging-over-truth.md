@@ -25,4 +25,6 @@ It is survival math left over from the environment that built our brains. For ni
 
 Compare the four boxes of the ancestral payoff table: being right while included wins, being wrong while included still survives, while being right and exiled is lethal. When the penalty of social exclusion ($C_{\text{exile}}$) dwarfs the reward of being privately right ($R_{\text{truth}}$), a survival-seeking brain rationally weights consensus above accuracy.
 
+This payoff table is a simplified evolutionary model rather than a claim that humans never seek truth. When an entire group faces an immediate physical threat, or when dissent can earn status inside a competing community, accuracy and belonging stop pulling in opposite directions.
+
 That is why truth-seeking thrives only in niches where reality punishes error faster than the crowd punishes dissent: engineering bridges, landing rockets, betting your own capital. Everywhere else, people are still running the ancient software that checks the room before it checks the facts.

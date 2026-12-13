@@ -29,4 +29,6 @@ When $v / c \ll 1$, Newtonian mechanics is the exact invariant of that corner of
 
 Because the seams between tiles are singular limits, new phenomena are born right on the borders. Turbulence lives at high Reynolds number, never in the smooth equations of a single molecule. Phase transitions live at the seam where thermal energy matches binding energy.
 
+In smooth regular limits, one law really does nest cleanly inside another: letting $v / c \to 0$ turns special relativity smoothly back into Newton's equations. The mosaic picture bites at singular limits like turbulence as Reynolds number goes to infinity or phase transitions as particle count grows, where the limit changes the qualitative structure of the equations and cannot be recovered by a simple series expansion.
+
 Physics is a mosaic of exact local invariants stitched together at dimensionless seams. Knowing which law applies starts by dividing one scale by another until the units cancel.

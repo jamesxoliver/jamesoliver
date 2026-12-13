@@ -23,4 +23,6 @@ Because two coupled oscillations trace a joint path through their shared phase s
 
 If the ratio is complex or irrational, the trajectory never closes. It wanders endlessly across the entire space, taking repeated irregular kicks until friction or gravitational tugs push it into the nearest low-integer lock or eject it altogether.
 
+Resonance cuts both ways in orbital mechanics: depending on orbital geometry and damping, a small-integer ratio can either lock bodies into a protected rhythm like Pluto and Neptune or pump eccentricity until it clears a Kirkwood gap in the asteroid belt. In both cases, small integers dominate because their kicks repeat coherently on the same short loop.
+
 A consonant chord and a stable orbital resonance are the same physical mechanism running on two different substrates. Stability in coupled cycles comes from closing the loop quickly.

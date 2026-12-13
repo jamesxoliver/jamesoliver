@@ -27,4 +27,6 @@ $$z(t) = e^{(a + bi)t} = e^{at}\bigl(\cos(bt) + i\sin(bt)\bigr)$$
 
 Set $b = 0$ and you get pure textbook compounding with zero cycles. Set $a = 0$ and you get a pure circle repeating forever with zero growth. Turn both on at once and the path traces an expanding spiral. Seen from the side, it looks like a growing wave of booms and busts.
 
+The single-mode equation $e^{(a+bi)t}$ describes linear systems with constant growth and fixed cycle frequency. Real economies and ecosystems combine multiple frequencies plus nonlinear saturation ceilings, so their cycles stretch, dampen or break instead of repeating on one rigid clock.
+
 People who expect pure exponential growth panic on every downward swing of the cycle, mistaking rotation ($b$) for decay ($a < 0$). Separating the two terms tells you whether a pullback is a dying trend or just the back side of a healthy spiral.

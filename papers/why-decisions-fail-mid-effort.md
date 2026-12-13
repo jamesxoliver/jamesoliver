@@ -25,4 +25,6 @@ A brain evaluating whether to continue *during* the effort is running a corrupte
 
 Moving the decision upstream changes the geometry of the choice. Decide the exit rule *before* you start, when your evaluation of long-term value is calm and undistorted. During execution, you stop debating whether you feel like continuing and only check whether an objective stop condition was hit.
 
+Upstream commitment has one clear failure mode: if new information arrives mid-effort showing the goal itself was wrong or physically dangerous, blind pre-commitment turns into sunk-cost stubbornness. Good upstream rules pre-specify objective abort conditions rather than forbidding all exits.
+
 Odysseus tying himself to the mast was an engineering fix, not a display of willpower. He knew his mid-effort brain would make a bad trade, so he moved the steering wheel upstream while he could still see straight.

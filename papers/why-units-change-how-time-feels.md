@@ -30,4 +30,6 @@ Both numbers measure the exact same physical duration. Nothing about the clock c
 
 Human brains do not feel raw durations directly. They feel the count of visible tiles on a mental grid. Coarse units like decades or years hide the daily drain of time inside a single big block, making a wasted afternoon invisible. Fine units like weeks or days put each tile on the table in front of you so every spent unit registers immediately.
 
+Zooming in too far has its own limit: staring at a countdown of seconds creates panic without giving you room to plan across years. The right resolution matches the horizon of the decision in front of you.
+
 The same resolution effect shows up in budgets and attention. A subscription priced at two dollars a day sounds trivial, while seven hundred thirty dollars a year triggers an immediate pause. Choice of unit is never neutral. It sets the lens through which your nervous system prices scarcity.

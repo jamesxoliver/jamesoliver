@@ -31,4 +31,6 @@ Because a logarithm flattens as $n$ grows, the midpoint of your felt life arrive
 
 Routine compounds the effect. Memory compresses repeated days into a single file and keeps separate timestamps mainly for novel events. A decade of identical Tuesdays takes up less mental shelf space than one unfamiliar month abroad.
 
+The $1 / k$ harmonic series is a mathematical model of proportional memory rather than a direct law of neuroscience. Empirical studies show that retrospective time also depends heavily on how many distinct new memories a period encodes, so an eventful year at age forty can still feel longer in hindsight than a repetitive year at age twenty.
+
 You cannot stop the denominator $k$ from growing. The only lever left to stretch subjective time is novelty, forcing the brain to lay down new markers instead of filing another copy of last week.

@@ -28,4 +28,6 @@ The chemistry did not turn evil between your finger and your chest. Every enzyme
 
 People love to tag mechanisms with permanent moral labels: inflammation is bad, stress is bad, friction is bad, debt is bad, conformity is bad. Every one of those labels fails the moment you move the mechanism to a different boundary. Inflammation clears infection at a wound and wrecks joints when stuck on chronically. Friction wastes fuel inside an engine cylinder and keeps your tires from sliding off a wet road.
 
+This does not mean every action is relative or that rules do not matter. Some boundary violations, like deliberate fraud or unprovoked violence, break cooperation across almost every human setting, which is why societies treat them as near-universal prohibitions rather than case-by-case choices.
+
 Nature has no good mechanisms and bad mechanisms. It has mechanisms running inside boundaries where they preserve flow and mechanisms running outside them. Before you judge an action, check the geometry around it.

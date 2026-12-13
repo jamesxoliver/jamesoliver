@@ -25,4 +25,6 @@ $$r_A = \epsilon_A + \beta S \qquad\qquad r_B = \epsilon_B + \beta S$$
 
 In calm periods $S = 0$, so $r_A$ and $r_B$ show zero measured correlation. The moment the shared shock fires, $S$ dominates both equations and the diversification you counted on vanishes on the exact day you need it.
 
+Pearson correlation also misses nonlinear dependencies even in calm weather: two variables linked by $y = x^2$ over a symmetric range have zero linear correlation while moving in exact lockstep. Testing for true independence means mapping shared failure modes rather than reading one summary number.
+
 Historical correlation measures how two series moved in the weather you already saw. Real independence is a causal statement about whether the same storm can hit both roofs at once.

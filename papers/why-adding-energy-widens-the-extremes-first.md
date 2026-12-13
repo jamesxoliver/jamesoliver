@@ -29,4 +29,6 @@ $$P(x > X) = \frac{1}{2}\operatorname{erfc}\!\left(\frac{X - \mu}{\sigma\sqrt{2}
 
 The average barely moves while the tails explode. A once-in-a-century flood or heatwave turns into a once-in-five-years event. Infrastructure fails at the edges, never at the mean.
 
+The bell-curve formula shows the cleanest case of tail amplification. Real climate and financial distributions often carry even heavier power-law tails, where variance expansion pushes extremes out faster than a Gaussian predicts, while systems with hard physical damping can clip the tail before it runs away.
+
 Whenever you inject extra energy into a complex system, watch the envelope instead of the average. Stationarity dies in the tails first.

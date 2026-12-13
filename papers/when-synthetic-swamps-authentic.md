@@ -29,4 +29,6 @@ $$f_{\text{authentic}}(t) = \frac{A_0 + L t}{A_0 + L t + S_0 e^{kt}}$$
 
 An exponential always overtakes a line. No matter how huge the human archive $A_0$ is on day one, once $k > 0$ the denominator blows up and $f_{\text{authentic}}(t)$ collapses toward zero.
 
+The exponential collapse holds for open, unpriced channels where publishing costs approach zero. Introduce an economic cost per post, a rate limit or cryptographic identity verification at the gate and the synthetic term $S(t)$ stops growing exponentially inside that walled space.
+
 Once the authentic share drops close to zero, open discovery breaks down. You can no longer tell real from synthetic by skimming a public feed. Trust migrates away from open volume and back to cryptographic provenance, signed identities and small verified networks whose walls keep the exponential flood outside.

@@ -23,4 +23,6 @@ $$R = \frac{E_{\text{out}}}{E_{\text{act}}}$$
 
 When $R < 1$, each generation is smaller than the one before it and the cascade decays geometrically to zero. You have to keep pouring outside energy in just to keep it alive. The instant $R > 1$, each cycle triggers more than one successor and the process turns self-sustaining until it runs out of fuel.
 
+A single scalar ratio $R$ assumes well-mixed fuel and uniform transmission. In patchy networks or clustered habitats, local pockets can ignite while the wider medium stays sub-critical, or a spark above $R = 1$ can still die out by random chance in its first few steps.
+
 That is why so many systems look dead right up until they explode. Moving $R$ from $0.5$ to $0.95$ burns almost all your effort with little visible change, while moving from $0.95$ to $1.05$ flips the entire regime from decay to runaway ignition.

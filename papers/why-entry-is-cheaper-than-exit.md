@@ -29,4 +29,6 @@ $$C_{\text{out}}(t) = C_{\text{in}} + \int_0^t \lambda(\tau)\, d\tau$$
 
 In physics this is hysteresis: the energy you get back by reversing a path is smaller than the energy it took to trace it, because bonds rearranged along the way. In software, finance and institutions, it is the hidden half of every contract.
 
+The integral above is a structural model of lock-in rather than a fixed physical law. Standardized open interfaces, modular data exports or short-term contracts can flatten $\lambda$ so exit stays nearly as cheap as entry.
+
 Smart buyers and engineers price the exit before they sign the entry. A free tool with steep switching costs is far more expensive than a paid tool you can walk away from in an afternoon.

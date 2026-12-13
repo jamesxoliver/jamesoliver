@@ -21,4 +21,6 @@ You only know you reached *a* summit. On any rugged landscape with multiple hill
 
 That trap hits evolution, markets, careers and machine learning alike. A company optimizes its existing product until every tweak yields shrinking returns, refusing to take the temporary dip required to build a better architecture. An algorithm with zero exploration noise locks onto the first mediocre answer it finds.
 
+Exploration carries its own failure mode: stepping downhill too often or with too much noise prevents you from ever climbing any peak high enough to survive. Real optimization balances the two, exploring early when uncertainty is high and narrowing down once a broad region proves itself.
+
 Success reinforces the habits that climbed the first hill and punishes the exploration needed to leave it. The better you get at optimizing one peak, the harder it becomes to see the valley separating you from a higher one.

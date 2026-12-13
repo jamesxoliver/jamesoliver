@@ -31,4 +31,6 @@ When the gap is much wider than thermal noise, random kicks almost never have en
 
 Raise the temperature past the gap and the abstraction breaks. Heat water hot enough and molecules split into atoms. Heat atoms hotter and electrons strip off into plasma. Heat plasma hotter still and nuclei break into protons and neutrons.
 
+The Boltzmann picture assumes thermal equilibrium and a discrete excited gap. Far from equilibrium, a directed beam or resonant drive can break a unit even when average ambient temperature stays low. Gapless systems like metals or critical fluids never freeze out cleanly across every scale.
+
 The hierarchy of nature is a staircase of energy gaps. Every layer exists as a clean object only inside the temperature band where its own walls stand taller than the noise outside.

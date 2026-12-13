@@ -27,4 +27,6 @@ $$\Delta V > E_{\text{switch}}$$
 
 When $E_{\text{switch}}$ is tall, a challenger that is twenty percent better gets almost zero adoption. That is why superior keyboards never replaced QWERTY, why slightly better software loses to entrenched spreadsheets and why network effects protect products with clunky interfaces.
 
+Energy barriers are not permanent. A challenger that subsidizes migration, an open data standard or a new regulation mandating portability can flatten $E_{\text{switch}}$ overnight, turning a deep moat into a level floor.
+
 A moat is measured at the customer's decision point, never in the competitor's engineering lab. Either raise the switching barrier by embedding deeper into workflows, or as a challenger, slash the migration friction to zero.

@@ -36,13 +36,13 @@ or the Reynolds number cross one.</em></p>
 </canvas>
 <p>
 <label for="lt-vc">Speed ratio
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi>log</mi><mo>&#8289;</mo></mrow><mn>10</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mi>/</mi><mi>c</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\log_{10}(v / c)</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>log</mo><mn>10</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>v</mi><mi>/</mi><mi>c</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\log_{10}(v / c)</annotation></semantics></math>
 (<span id="lt-vc-val">-6.0</span>):</label>
 <input id="lt-vc" type="range" min="-8" max="0" step="0.2" value="-6">
 </p>
 <p>
 <label for="lt-sh">Action ratio
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mrow><mi>log</mi><mo>&#8289;</mo></mrow><mn>10</mn></msub><mo stretchy="false" form="prefix">(</mo><mi>S</mi><mi>/</mi><mi>ℏ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">\log_{10}(S / \hbar)</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mo>log</mo><mn>10</mn></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>S</mi><mi>/</mi><mi>ℏ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">\log_{10}(S / \hbar)</annotation></semantics></math>
 (<span id="lt-sh-val">8.0</span>):</label>
 <input id="lt-sh" type="range" min="0" max="12" step="0.2" value="8">
 </p>
@@ -76,6 +76,14 @@ thousands, turbulence takes over.</p>
 are born right on the borders. Turbulence lives at high Reynolds number,
 never in the smooth equations of a single molecule. Phase transitions
 live at the seam where thermal energy matches binding energy.</p>
+<p>In smooth regular limits, one law really does nest cleanly inside
+another: letting
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mi>/</mi><mi>c</mi><mo>→</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">v / c \to 0</annotation></semantics></math>
+turns special relativity smoothly back into Newton’s equations. The
+mosaic picture bites at singular limits like turbulence as Reynolds
+number goes to infinity or phase transitions as particle count grows,
+where the limit changes the qualitative structure of the equations and
+cannot be recovered by a simple series expansion.</p>
 <p>Physics is a mosaic of exact local invariants stitched together at
 dimensionless seams. Knowing which law applies starts by dividing one
 scale by another until the units cancel.</p>

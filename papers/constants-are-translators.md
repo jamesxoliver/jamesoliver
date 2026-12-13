@@ -23,4 +23,6 @@ Every major mathematical constant is a translator between two incompatible coord
 2. **$e$ translates between discrete steps and continuous compounding.** Compound $100\%$ in $n$ discrete steps per period and you get $(1 + 1/n)^n$. Push $n$ to infinity so growth never pauses between steps and the limit lands on $e$.
 3. **$i$ translates between scaling and rotation.** Multiplying by $-1$ flips a line by $180^\circ$. Multiplying by $i$ does half of that flip, turning a line by $90^\circ$ into the perpendicular axis.
 
+This translator view describes the algebraic constants that bridge coordinate structures. Dimensionful physical constants like the speed of light $c$ or Planck's constant $\hbar$ play a different role, setting the physical scale of our universe rather than a pure geometric conversion.
+
 That is why $\pi$, $e$ and $i$ keep popping up in fields that seem unrelated, from finance to quantum waves to population biology. Whenever a problem forces you to cross between straight and curved, or discrete and continuous, you have to pay the exchange rate at the border.

@@ -23,4 +23,6 @@ In a whole apple or intact grain, sugar sits locked inside tough plant cell wall
 
 That also explains why fiber's benefit is conditional. If you eat foods whose natural structure is intact, the rate limiter is already built into the package. Fiber becomes an urgent supplement only when industrial processing deletes the physical walls from food and turns slow fuel into a flood.
 
+One nuance matters for biology: soluble fiber is not purely inert, because gut bacteria ferment a portion of it into short-chain fatty acids that feed colon cells. Its main mechanical role in glucose control still comes from slowing physical transit and absorption in the small intestine.
+
 Calling fiber a nutrient misses the mechanism. It is a valve that matches the speed of an input to the throughput of the engine receiving it.

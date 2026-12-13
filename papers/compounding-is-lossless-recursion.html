@@ -61,7 +61,7 @@ compounding is just recursion where the output of step
 becomes the input of step
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">n + 1</annotation></semantics></math>
 with zero leakage:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo><mspace width="0.167em"></mspace><msub><mi>x</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">x_{n+1} = (1 + r)\,x_n</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>x</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>+</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><msub><mi>x</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">x_{n+1} = (1 + r)\,x_n</annotation></semantics></math></p>
 <p>Pure compounding never happens in physical reality. Every real
 physical reaction loses energy on every cycle. A fire radiates waste
 heat and runs out of wood. A rolling snowball drags against friction and
@@ -78,6 +78,12 @@ radiate heat or bump into physical walls on the paper itself. Watch a
 balance grow at five percent a year on a screen and it looks like it can
 climb forever. That is why finance is the one place humans think they
 are watching lossless recursion run uninterrupted for decades.</p>
+<p>The lossless model describes the accounting identity on the ledger
+itself, not the real purchasing power underneath it. Inflation, taxes,
+fees and diminishing returns as capital grows relative to the economy
+all act as real-world leakage terms
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>
+that eventually bend financial growth back toward physical limits.</p>
 <p>Even a ledger cannot escape reality forever. Fees, taxes, inflation,
 leverage blowups and the finite size of the physical economy underneath
 eventually reintroduce leakage into financial compounding too.

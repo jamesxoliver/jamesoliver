@@ -33,4 +33,6 @@ That is no coincidence. When you inflate any $d$-dimensional ball by a thin shel
 
 $$\frac{d V_d(r)}{dr} = S_d(r)$$
 
+The identity $dV / dr = S$ holds whenever expanding the scale parameter $r$ pushes every point on the boundary outward by the same uniform thickness $dr$, as with spheres, cubes measured by half-width or regular polygons measured by inradius. Stretch a rectangle or ellipse by one axis alone and the shell thickness varies around the rim, so the simple radial derivative breaks.
+
 Even the $1$-dimensional line segment of radius $r$ obeys the rule: its length is $2r$ and its derivative is $2$, the two endpoints bounding it. What look like separate formulas in a textbook are just the visible crests of one connected geometric structure.
