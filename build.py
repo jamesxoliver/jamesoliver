@@ -205,17 +205,8 @@ def stamp_scripts(page_path):
     if new != src:
         write(page_path, new)
 
-SUBJECT_ORDER = [
-    "physics",
-    "engineering",
-    "mathematics",
-    "biology",
-    "health",
-    "psychology",
-    "economics",
-    "civilization",
-    "epistemology",
-]
+def subject_slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 def front_matter_field(src, key):
     """A single scalar field from a piece's opening front-matter block."""
@@ -235,18 +226,38 @@ def paper_subject(page_path):
     return front_matter_field(read(md), "subject").lower()
 
 def group_by_subject(pages):
-    """Group pages by subject, preserving canonical subject order then first-seen order."""
+    """Group pages by subject in alphabetical order."""
     groups = {}
     for p in pages:
         subj = paper_subject(p) or "other"
         groups.setdefault(subj, []).append(p)
-    ordered = []
-    for s in SUBJECT_ORDER:
-        if s in groups:
-            ordered.append((s, groups.pop(s)))
-    for s, ps in groups.items():
-        ordered.append((s, ps))
-    return ordered
+    return sorted(groups.items(), key=lambda item: item[0])
+
+def sidebar_html(subjects, active=None, prefix="", link_active=False):
+    home_href = prefix if prefix else "./"
+    items = []
+    for s in subjects:
+        slug = subject_slug(s)
+        if s == active and not link_active:
+            items.append(f'  <li><span class="active" aria-current="page">{html.escape(s)}</span></li>')
+        elif s == active and link_active:
+            items.append(f'  <li><a class="active" href="{prefix}{slug}.html">{html.escape(s)}</a></li>')
+        else:
+            items.append(f'  <li><a href="{prefix}{slug}.html">{html.escape(s)}</a></li>')
+    if active == "all" and not link_active:
+        items.append('  <li class="all-link"><span class="active" aria-current="page">all</span></li>')
+    else:
+        items.append(f'  <li class="all-link"><a href="{prefix}all.html">all</a></li>')
+    return (
+        '<nav class="sidebar" aria-label="Subjects">\n'
+        f'<a class="site-title" href="{home_href}">{html.escape(SITE_TITLE)}</a>\n'
+        '<ul>\n' + "\n".join(items) + '\n</ul>\n'
+        '</nav>'
+    )
+
+def layout_body(sidebar, content, notes=False):
+    cls = "content notes" if notes else "content"
+    return f'<div class="layout">\n{sidebar}\n<main class="{cls}">\n{content}\n</main>\n</div>\n'
 
 def site_url():
     cname = os.path.join(ROOT, "CNAME")
@@ -272,6 +283,10 @@ def build_agent_files(pages):
     urls = [base + "/"]
     groups = group_by_subject(pages)
     has_subjects = any(s != "other" for s, _ in groups)
+    if has_subjects:
+        for subj, _ in groups:
+            urls.append(f"{base}/{subject_slug(subj)}.html")
+        urls.append(f"{base}/all.html")
     for subj, ps in groups:
         if has_subjects:
             lines.append(f"### {subj.title()}")
@@ -294,7 +309,7 @@ def build_agent_files(pages):
     write(os.path.join(ROOT, "robots.txt"),
           f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n")
 
-def convert_md(md):
+def convert_md(md, subjects):
     src = read(md)
     m = re.search(r"^#\s+(.+)$", src, re.M)
     title = m.group(1).strip() if m else os.path.splitext(os.path.basename(md))[0]
@@ -305,20 +320,24 @@ def convert_md(md):
     claim = front_matter_claim(src)
     if claim:
         args += ["-V", f"description={html.escape(claim, quote=True)}"]
+    subj = front_matter_field(src, "subject").lower()
     html_out = subprocess.run(
         ["pandoc", "-f", "markdown", "-t", "html5", "--mathml",
          "--template", os.path.join(ROOT, "_paper-template.html"),
          "-M", f"title={title}"] + args,
         input=src, capture_output=True, text=True, check=True).stdout
+    sb = sidebar_html(subjects, active=subj, prefix="../", link_active=True)
+    html_out = html_out.replace("<!-- SIDEBAR -->", sb, 1)
     write(out, html_out)
 
 def build_publish():
     folder = os.path.join(ROOT, PUBLISH)
     if not os.path.isdir(folder):
         return
-    for name in sorted(os.listdir(folder)):
-        if name.endswith(".md"):
-            convert_md(os.path.join(folder, name))
+    md_files = [os.path.join(folder, n) for n in sorted(os.listdir(folder)) if n.endswith(".md")]
+    subjects = sorted({front_matter_field(read(m), "subject").lower() or "other" for m in md_files})
+    for md in md_files:
+        convert_md(md, subjects)
     pages = [os.path.join(folder, n) for n in os.listdir(folder) if is_paper(os.path.join(folder, n))]
     for p in pages:
         restamp_css(p)
@@ -328,24 +347,35 @@ def build_publish():
                               else added_order(p)))
     if pages:
         groups = group_by_subject(pages)
-        has_subjects = any(s != "other" for s, _ in groups)
-        if has_subjects:
-            parts = []
-            if len(groups) >= 5:
-                nav = " &middot; ".join(
-                    f'<a href="#{re.sub(r"[^a-z0-9]+", "-", s).strip("-")}">{html.escape(s)}</a>'
-                    for s, _ in groups
-                )
-                parts.append(f"<nav>{nav}</nav>")
-            for s, ps in groups:
-                slug = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
-                parts.append(f'<h2 id="{slug}">{html.escape(s)}</h2>\n' + papers_list(ps, ROOT))
-            body = '<div class="notes">\n' + "\n\n".join(parts) + "\n</div>\n"
-        else:
-            body = papers_list(pages, ROOT).replace("<ul>", '<ul class="notes">', 1) + "\n"
+        subjects = [s for s, _ in groups]
+        home_content = (
+            "<p>Notes on mechanisms that repeat across fields.</p>\n"
+            "<p>Each piece states one claim, illustrates it with an interactive model, "
+            "and marks where the claim stops holding.</p>"
+        )
+        write(
+            os.path.join(ROOT, "index.html"),
+            page(SITE_TITLE, layout_body(sidebar_html(subjects), home_content)),
+        )
+        for s, ps in groups:
+            slug = subject_slug(s)
+            subj_content = f"<h1>{html.escape(s)}</h1>\n" + papers_list(ps, ROOT)
+            write(
+                os.path.join(ROOT, f"{slug}.html"),
+                page(f"{s} — {SITE_TITLE}", layout_body(sidebar_html(subjects, active=s), subj_content, notes=True)),
+            )
+        all_parts = []
+        for s, ps in groups:
+            slug = subject_slug(s)
+            all_parts.append(f'<h2 id="{slug}">{html.escape(s)}</h2>\n' + papers_list(ps, ROOT))
+        all_content = "<h1>all</h1>\n\n" + "\n\n".join(all_parts)
+        write(
+            os.path.join(ROOT, "all.html"),
+            page(f"all — {SITE_TITLE}", layout_body(sidebar_html(subjects, active="all"), all_content, notes=True)),
+        )
     else:
         body = "<p>Nothing published yet.</p>\n"
-    write(os.path.join(ROOT, "index.html"), page(SITE_TITLE, body))
+        write(os.path.join(ROOT, "index.html"), page(SITE_TITLE, body))
     build_agent_files(pages)
 
 # ---------- root pages ----------

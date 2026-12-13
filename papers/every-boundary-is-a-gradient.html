@@ -8,25 +8,61 @@
 <link rel="alternate" type="text/markdown" href="every-boundary-is-a-gradient.md">
 <style>
 @import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
-body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
 :root { color-scheme: light dark; }
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 0; line-height: 1.5; }
+.layout { max-width: 49rem; margin: 3rem auto; padding: 0 1.25rem; display: flex; gap: 3.5rem; align-items: flex-start; }
+.sidebar { width: 9.5rem; flex: 0 0 9.5rem; }
+.sidebar .site-title { display: block; font-weight: 600; text-decoration: none; color: inherit; margin-bottom: 1.25rem; }
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+.sidebar li { margin: 0.25rem 0; }
+.sidebar ul a { color: inherit; opacity: 0.68; text-decoration: none; }
+.sidebar ul a:hover { opacity: 1; text-decoration: underline; }
+.sidebar .active { color: inherit; opacity: 1; font-weight: 600; }
+.sidebar li.all-link { margin-top: 1rem; }
+.content { flex: 1; min-width: 0; max-width: 36rem; }
+.content > :first-child { margin-top: 0; }
 table { border-collapse: collapse; }
 td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
 pre, math[display="block"] { overflow-x: auto; }
 img { max-width: 100%; }
 .notes { text-transform: lowercase; }
+.notes h1 { font-size: 1.15rem; font-weight: 600; margin: 0 0 1rem; }
 .notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
 .notes h2:first-child { margin-top: 0; }
-.notes ul { margin: 0.35rem 0 1.25rem; }
-.notes nav { margin-bottom: 1.25rem; }
+.notes ul { margin: 0.35rem 0 1.25rem; padding-left: 1.15rem; }
+.notes li { margin: 0.45rem 0; }
 output { font-variant-numeric: tabular-nums; }
 figure { margin: 1.5rem 0 1.75rem; }
 figure canvas { width: 100%; height: auto; display: block; }
 figure p { margin: 0.45rem 0; }
+@media (max-width: 760px) {
+  .layout { flex-direction: column; gap: 1.5rem; margin: 1.75rem auto; }
+  .sidebar { width: auto; flex: none; }
+  .sidebar .site-title { margin-bottom: 0.6rem; }
+  .sidebar ul { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+  .sidebar li { margin: 0; }
+  .sidebar li.all-link { margin-top: 0; }
+}
 </style>
 </head>
 <body>
-<nav><a href="../">Home</a></nav>
+<div class="layout">
+<nav class="sidebar" aria-label="Subjects">
+<a class="site-title" href="../">James Oliver</a>
+<ul>
+  <li><a href="../biology.html">biology</a></li>
+  <li><a href="../economics.html">economics</a></li>
+  <li><a href="../engineering.html">engineering</a></li>
+  <li><a href="../epistemology.html">epistemology</a></li>
+  <li><a href="../language.html">language</a></li>
+  <li><a href="../mathematics.html">mathematics</a></li>
+  <li><a href="../music.html">music</a></li>
+  <li><a class="active" href="../physics.html">physics</a></li>
+  <li><a href="../psychology.html">psychology</a></li>
+  <li class="all-link"><a href="../all.html">all</a></li>
+</ul>
+</nav>
+<main class="content">
 <h1>Every Boundary Is a Gradient</h1>
 <p class="claim"><em>Every local physical boundary in space is a
 gradient of finite width because a true zero-thickness step would cost
@@ -68,13 +104,13 @@ same kind of gradient, roughly fourteen orders of magnitude steeper.</p>
 edges. In both quantum mechanics and classical field theory, bending a
 field or density sharply across space stores gradient energy
 proportional to
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">|</mo><mi>∇</mi><mi>ϕ</mi><msup><mo stretchy="false" form="prefix">|</mo><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">|\nabla\phi|^2</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>∇</mi><mi>ϕ</mi><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">|\nabla\phi|^2</annotation></semantics></math>.
 Forcing a physical quantity to jump by
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>ϕ</mi></mrow><annotation encoding="application/x-tex">\Delta\phi</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>ϕ</mi></mrow><annotation encoding="application/x-tex">\Delta\phi</annotation></semantics></math>
 across a thin interface of width
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>
 costs energy scaling as:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mtext mathvariant="normal">interface</mtext></msub><mo>∝</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>ϕ</mi></mrow><mi>w</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><mi>w</mi><mo>=</mo><mfrac><mrow><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">Δ</mi><mi>ϕ</mi><msup><mo stretchy="false" form="postfix">)</mo><mn>2</mn></msup></mrow><mi>w</mi></mfrac></mrow><annotation encoding="application/x-tex">E_{\text{interface}} \propto \left(\frac{\Delta\phi}{w}\right)^2 \cdot w = \frac{(\Delta\phi)^2}{w}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mtext mathvariant="normal">interface</mtext></msub><mo>∝</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>Δ</mi><mi>ϕ</mi></mrow><mi>w</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><mi>w</mi><mo>=</mo><mfrac><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>Δ</mi><mi>ϕ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mi>w</mi></mfrac></mrow><annotation encoding="application/x-tex">E_{\text{interface}} \propto \left(\frac{\Delta\phi}{w}\right)^2 \cdot w = \frac{(\Delta\phi)^2}{w}</annotation></semantics></math></p>
 <p>Shrink the transition width
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>
 toward zero and the required energy climbs toward infinity. In quantum
@@ -119,5 +155,7 @@ whole steps rather than spatial slopes.</p>
 <p>Every local physical boundary in space is a gradient. The crisp lines
 we talk about are either steep slopes we have not zoomed into yet or
 conventions we chose to draw across a smooth one.</p>
+</main>
+</div>
 </body>
 </html>

@@ -8,25 +8,61 @@
 <link rel="alternate" type="text/markdown" href="what-writing-is.md">
 <style>
 @import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
-body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
 :root { color-scheme: light dark; }
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 0; line-height: 1.5; }
+.layout { max-width: 49rem; margin: 3rem auto; padding: 0 1.25rem; display: flex; gap: 3.5rem; align-items: flex-start; }
+.sidebar { width: 9.5rem; flex: 0 0 9.5rem; }
+.sidebar .site-title { display: block; font-weight: 600; text-decoration: none; color: inherit; margin-bottom: 1.25rem; }
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+.sidebar li { margin: 0.25rem 0; }
+.sidebar ul a { color: inherit; opacity: 0.68; text-decoration: none; }
+.sidebar ul a:hover { opacity: 1; text-decoration: underline; }
+.sidebar .active { color: inherit; opacity: 1; font-weight: 600; }
+.sidebar li.all-link { margin-top: 1rem; }
+.content { flex: 1; min-width: 0; max-width: 36rem; }
+.content > :first-child { margin-top: 0; }
 table { border-collapse: collapse; }
 td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
 pre, math[display="block"] { overflow-x: auto; }
 img { max-width: 100%; }
 .notes { text-transform: lowercase; }
+.notes h1 { font-size: 1.15rem; font-weight: 600; margin: 0 0 1rem; }
 .notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
 .notes h2:first-child { margin-top: 0; }
-.notes ul { margin: 0.35rem 0 1.25rem; }
-.notes nav { margin-bottom: 1.25rem; }
+.notes ul { margin: 0.35rem 0 1.25rem; padding-left: 1.15rem; }
+.notes li { margin: 0.45rem 0; }
 output { font-variant-numeric: tabular-nums; }
 figure { margin: 1.5rem 0 1.75rem; }
 figure canvas { width: 100%; height: auto; display: block; }
 figure p { margin: 0.45rem 0; }
+@media (max-width: 760px) {
+  .layout { flex-direction: column; gap: 1.5rem; margin: 1.75rem auto; }
+  .sidebar { width: auto; flex: none; }
+  .sidebar .site-title { margin-bottom: 0.6rem; }
+  .sidebar ul { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+  .sidebar li { margin: 0; }
+  .sidebar li.all-link { margin-top: 0; }
+}
 </style>
 </head>
 <body>
-<nav><a href="../">Home</a></nav>
+<div class="layout">
+<nav class="sidebar" aria-label="Subjects">
+<a class="site-title" href="../">James Oliver</a>
+<ul>
+  <li><a href="../biology.html">biology</a></li>
+  <li><a href="../economics.html">economics</a></li>
+  <li><a href="../engineering.html">engineering</a></li>
+  <li><a href="../epistemology.html">epistemology</a></li>
+  <li><a class="active" href="../language.html">language</a></li>
+  <li><a href="../mathematics.html">mathematics</a></li>
+  <li><a href="../music.html">music</a></li>
+  <li><a href="../physics.html">physics</a></li>
+  <li><a href="../psychology.html">psychology</a></li>
+  <li class="all-link"><a href="../all.html">all</a></li>
+</ul>
+</nav>
+<main class="content">
 <h1>What Writing Is</h1>
 <p class="claim"><em>Writing stores a pattern of thought in marks that
 outlive the speaker and let another mind rebuild the thought across
@@ -66,7 +102,7 @@ and the pattern drifts with every retelling. If a fraction
 is lost at each step, then after
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
 generations only
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>g</mi></msup></mrow><annotation encoding="application/x-tex">(1 - d)^g</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>g</mi></msup><annotation encoding="application/x-tex">(1 - d)^g</annotation></semantics></math>
 remains. Writing breaks that chain by moving the pattern out of the
 brain and into a physical surface. A written text pays a single encoding
 loss
@@ -76,12 +112,12 @@ once (here plotted at
 leaving
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>−</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">1 - \varepsilon</annotation></semantics></math>
 for as long as the copy lasts or is transcribed accurately:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mtext mathvariant="normal">oral</mtext></msub><mo stretchy="false" form="prefix">(</mo><mi>g</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>g</mi></msup><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><msub><mi>F</mi><mtext mathvariant="normal">written</mtext></msub><mo>=</mo><mn>1</mn><mo>−</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">F_{\text{oral}}(g) = (1 - d)^g \qquad\qquad F_{\text{written}} = 1 - \varepsilon</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>F</mi><mtext mathvariant="normal">oral</mtext></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>g</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>g</mi></msup><mspace width="2.0em"></mspace><mspace width="2.0em"></mspace><msub><mi>F</mi><mtext mathvariant="normal">written</mtext></msub><mo>=</mo><mn>1</mn><mo>−</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">F_{\text{oral}}(g) = (1 - d)^g \qquad\qquad F_{\text{written}} = 1 - \varepsilon</annotation></semantics></math></p>
 <p>Oral speech wins at one generation because it keeps tone and shared
 context. Writing wins as soon as
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><msup><mo stretchy="false" form="postfix">)</mo><mi>g</mi></msup><mo>&lt;</mo><mn>1</mn><mo>−</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">(1 - d)^g &lt; 1 - \varepsilon</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>g</mi></msup><mo>&lt;</mo><mn>1</mn><mo>−</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">(1 - d)^g &lt; 1 - \varepsilon</annotation></semantics></math>,
 which happens once
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>&gt;</mo><mrow><mi>ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ε</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mrow><mi>ln</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">g &gt; \ln(1 - \varepsilon) / \ln(1 - d)</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>&gt;</mo><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>ε</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mo>ln</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>−</mo><mi>d</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">g &gt; \ln(1 - \varepsilon) / \ln(1 - d)</annotation></semantics></math>.
 Even when an ancient text like the Meditations survives through periodic
 hand copying, the drift happens only at rare recopying steps rather than
 inside every human memory in between.</p>
@@ -103,5 +139,7 @@ copies it again. Even with those limits, externalizing thought into
 durable marks changed the scale of human memory. A species that once
 lost whatever a generation forgot could begin stacking what one mind
 learned on top of another.</p>
+</main>
+</div>
 </body>
 </html>

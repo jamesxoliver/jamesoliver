@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>physics — James Oliver</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 0; line-height: 1.5; }
+.layout { max-width: 49rem; margin: 3rem auto; padding: 0 1.25rem; display: flex; gap: 3.5rem; align-items: flex-start; }
+.sidebar { width: 9.5rem; flex: 0 0 9.5rem; }
+.sidebar .site-title { display: block; font-weight: 600; text-decoration: none; color: inherit; margin-bottom: 1.25rem; }
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+.sidebar li { margin: 0.25rem 0; }
+.sidebar ul a { color: inherit; opacity: 0.68; text-decoration: none; }
+.sidebar ul a:hover { opacity: 1; text-decoration: underline; }
+.sidebar .active { color: inherit; opacity: 1; font-weight: 600; }
+.sidebar li.all-link { margin-top: 1rem; }
+.content { flex: 1; min-width: 0; max-width: 36rem; }
+.content > :first-child { margin-top: 0; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h1 { font-size: 1.15rem; font-weight: 600; margin: 0 0 1rem; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; padding-left: 1.15rem; }
+.notes li { margin: 0.45rem 0; }
+output { font-variant-numeric: tabular-nums; }
+figure { margin: 1.5rem 0 1.75rem; }
+figure canvas { width: 100%; height: auto; display: block; }
+figure p { margin: 0.45rem 0; }
+@media (max-width: 760px) {
+  .layout { flex-direction: column; gap: 1.5rem; margin: 1.75rem auto; }
+  .sidebar { width: auto; flex: none; }
+  .sidebar .site-title { margin-bottom: 0.6rem; }
+  .sidebar ul { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+  .sidebar li { margin: 0; }
+  .sidebar li.all-link { margin-top: 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="layout">
+<nav class="sidebar" aria-label="Subjects">
+<a class="site-title" href="./">James Oliver</a>
+<ul>
+  <li><a href="biology.html">biology</a></li>
+  <li><a href="economics.html">economics</a></li>
+  <li><a href="engineering.html">engineering</a></li>
+  <li><a href="epistemology.html">epistemology</a></li>
+  <li><a href="language.html">language</a></li>
+  <li><a href="mathematics.html">mathematics</a></li>
+  <li><a href="music.html">music</a></li>
+  <li><span class="active" aria-current="page">physics</span></li>
+  <li><a href="psychology.html">psychology</a></li>
+  <li class="all-link"><a href="all.html">all</a></li>
+</ul>
+</nav>
+<main class="content notes">
+<h1>physics</h1>
+<ul>
+  <li><a href="papers/ideal-gas-law.html">The Ideal Gas Law</a>: Temperature is the energy each molecule of a thin gas carries and pressure is the push the crowd of molecules delivers to a surface, so they are two measurements of one motion and the gas law relates them</li>
+  <li><a href="papers/entropy-is-a-count.html">Entropy Is a Count</a>: Entropy is the count of the arrangements that fit a description and a shuffled system is found where the count is largest</li>
+  <li><a href="papers/why-some-systems-last-and-others-decay.html">Why Some Systems Last and Others Decay</a>: A system that removes errors more slowly than they arrive has a lifespan and one that removes them faster has only a half-life</li>
+  <li><a href="papers/simple-rules-large-outputs.html">Simple Rules, Large Outputs</a>: A short rule applied over and over can generate an arbitrarily large and unpredictable output, so an intricate surface never proves an intricate rule</li>
+  <li><a href="papers/why-so-many-laws-are-inverse-square.html">Why So Many Laws Are Inverse-Square</a>: Gravity, electric fields, light and sound all fall off as the inverse square of distance because any conserved flow spreading evenly in three dimensions crosses a sphere whose area grows as the square of its radius</li>
+  <li><a href="papers/deterministic-does-not-mean-predictable.html">Deterministic Does Not Mean Predictable</a>: Even in a fully deterministic system, chaos doubles small measurement errors until the prediction horizon grows only as the logarithm of your precision</li>
+  <li><a href="papers/why-you-cannot-pin-down-a-wave.html">Why You Cannot Pin Down a Wave</a>: Heisenberg’s uncertainty principle is not a flaw in our instruments but a basic property of waves, because squeezing a wave into a narrow spot in space forces it to contain a wide band of frequencies</li>
+  <li><a href="papers/why-clocks-only-run-downhill.html">Why Clocks Only Run Downhill</a>: Microscopic laws work equally well backward and forward, yet clocks, memories and life only run one way because leaving a permanent record requires spending an energy gradient</li>
+  <li><a href="papers/why-granular-worlds-look-smooth.html">Why Granular Worlds Look Smooth</a>: Discrete, jittery events look perfectly smooth at human scale because averaging N independent fluctuations shrinks relative noise as 1 over the square root of N</li>
+  <li><a href="papers/pay-maintenance-forever-or-be-an-integer.html">Pay Maintenance Forever, or Be an Integer</a>: Continuous states drift under small noise and require ongoing maintenance, whereas topological integers like winding numbers cannot drift and can only jump across a barrier</li>
+  <li><a href="papers/why-the-world-comes-in-clean-building-blocks.html">Why the World Comes in Clean Building Blocks</a>: A composite becomes a stable building block for the next scale up only when its binding energy gap exceeds the ambient thermal noise around it</li>
+  <li><a href="papers/why-physical-laws-tile-instead-of-nest.html">Why Physical Laws Tile Instead of Nest</a>: Physical laws do not fail at fixed absolute sizes. They tile reality across boundaries where dimensionless ratios like v/c or the Reynolds number cross one</li>
+  <li><a href="papers/why-adding-energy-widens-the-extremes-first.html">Why Adding Energy Widens the Extremes First</a>: Adding energy to a system widens its variance and explodes the probability of extreme tail events long before the average looks alarming</li>
+  <li><a href="papers/the-ignition-threshold.html">The Ignition Threshold</a>: A chain reaction becomes self-sustaining only when the energy or copies released per cycle exceed the activation cost needed to trigger the next cycle</li>
+  <li><a href="papers/why-orbits-and-chords-lock-on-the-same-ratios.html">Why Orbits and Chords Lock on the Same Ratios</a>: Coupled oscillators in music and planetary orbits both lock onto simple integer frequency ratios because only small-integer ratios close into a short repeating loop</li>
+  <li><a href="papers/every-boundary-is-a-gradient.html">Every Boundary Is a Gradient</a>: Every local physical boundary in space is a gradient of finite width because a true zero-thickness step would cost infinite gradient energy, so sharp edges exist only where a slope is narrower than your resolution</li>
+</ul>
+</main>
+</div>
+
+</body>
+</html>

@@ -8,25 +8,61 @@
 <link rel="alternate" type="text/markdown" href="why-the-three-halves-in-gas-is-the-same-three-as-a-sphere.md">
 <style>
 @import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
-body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
 :root { color-scheme: light dark; }
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 0; line-height: 1.5; }
+.layout { max-width: 49rem; margin: 3rem auto; padding: 0 1.25rem; display: flex; gap: 3.5rem; align-items: flex-start; }
+.sidebar { width: 9.5rem; flex: 0 0 9.5rem; }
+.sidebar .site-title { display: block; font-weight: 600; text-decoration: none; color: inherit; margin-bottom: 1.25rem; }
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+.sidebar li { margin: 0.25rem 0; }
+.sidebar ul a { color: inherit; opacity: 0.68; text-decoration: none; }
+.sidebar ul a:hover { opacity: 1; text-decoration: underline; }
+.sidebar .active { color: inherit; opacity: 1; font-weight: 600; }
+.sidebar li.all-link { margin-top: 1rem; }
+.content { flex: 1; min-width: 0; max-width: 36rem; }
+.content > :first-child { margin-top: 0; }
 table { border-collapse: collapse; }
 td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
 pre, math[display="block"] { overflow-x: auto; }
 img { max-width: 100%; }
 .notes { text-transform: lowercase; }
+.notes h1 { font-size: 1.15rem; font-weight: 600; margin: 0 0 1rem; }
 .notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
 .notes h2:first-child { margin-top: 0; }
-.notes ul { margin: 0.35rem 0 1.25rem; }
-.notes nav { margin-bottom: 1.25rem; }
+.notes ul { margin: 0.35rem 0 1.25rem; padding-left: 1.15rem; }
+.notes li { margin: 0.45rem 0; }
 output { font-variant-numeric: tabular-nums; }
 figure { margin: 1.5rem 0 1.75rem; }
 figure canvas { width: 100%; height: auto; display: block; }
 figure p { margin: 0.45rem 0; }
+@media (max-width: 760px) {
+  .layout { flex-direction: column; gap: 1.5rem; margin: 1.75rem auto; }
+  .sidebar { width: auto; flex: none; }
+  .sidebar .site-title { margin-bottom: 0.6rem; }
+  .sidebar ul { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+  .sidebar li { margin: 0; }
+  .sidebar li.all-link { margin-top: 0; }
+}
 </style>
 </head>
 <body>
-<nav><a href="../">Home</a></nav>
+<div class="layout">
+<nav class="sidebar" aria-label="Subjects">
+<a class="site-title" href="../">James Oliver</a>
+<ul>
+  <li><a href="../biology.html">biology</a></li>
+  <li><a href="../economics.html">economics</a></li>
+  <li><a href="../engineering.html">engineering</a></li>
+  <li><a href="../epistemology.html">epistemology</a></li>
+  <li><a href="../language.html">language</a></li>
+  <li><a class="active" href="../mathematics.html">mathematics</a></li>
+  <li><a href="../music.html">music</a></li>
+  <li><a href="../physics.html">physics</a></li>
+  <li><a href="../psychology.html">psychology</a></li>
+  <li class="all-link"><a href="../all.html">all</a></li>
+</ul>
+</nav>
+<main class="content">
 <h1>Why the 3/2 in Gas Is the Same 3 as a Sphere</h1>
 <p class="claim"><em>The 3/2 in the energy of an ideal gas and the 3 in
 the volume of a sphere are the same dimension exponent, divided by two
@@ -91,10 +127,10 @@ sphere in velocity space of radius
 Plug that radius into the
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>-ball
 volume law and the number of accessible states scales as:</p>
-<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="prefix">(</mo><mi>E</mi><mo stretchy="false" form="postfix">)</mo><mo>∝</mo><msup><mi>v</mi><mi>d</mi></msup><mo>∝</mo><msup><mi>E</mi><mrow><mi>d</mi><mi>/</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\Omega(E) \propto v^d \propto E^{d/2}</annotation></semantics></math></p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Ω</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>E</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>∝</mo><msup><mi>v</mi><mi>d</mi></msup><mo>∝</mo><msup><mi>E</mi><mrow><mi>d</mi><mi>/</mi><mn>2</mn></mrow></msup></mrow><annotation encoding="application/x-tex">\Omega(E) \propto v^d \propto E^{d/2}</annotation></semantics></math></p>
 <p>Because temperature is the slope of log-states with respect to
 energy,
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>T</mi><mo>=</mo><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mrow><mi>ln</mi><mo>&#8289;</mo></mrow><mi mathvariant="normal">Ω</mi><mo stretchy="false" form="postfix">)</mo><mi>/</mi><mi>d</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">1 / T = d (\ln \Omega) / dE</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><mi>T</mi><mo>=</mo><mi>d</mi><mrow><mo stretchy="true" form="prefix">(</mo><mo>ln</mo><mi>Ω</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mi>d</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">1 / T = d (\ln \Omega) / dE</annotation></semantics></math>,
 the exponent
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mi>/</mi><mn>2</mn></mrow><annotation encoding="application/x-tex">d / 2</annotation></semantics></math>
 drops straight out in front as the heat capacity per particle. For
@@ -132,5 +168,7 @@ equipartition rule.</p>
 <p>Thermodynamics is not inventing weird fractions. It is counting the
 volume of a sphere in momentum space and dividing the dimension by the
 power of the energy law.</p>
+</main>
+</div>
 </body>
 </html>

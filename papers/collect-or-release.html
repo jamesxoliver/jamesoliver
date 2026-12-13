@@ -8,25 +8,61 @@
 <link rel="alternate" type="text/markdown" href="collect-or-release.md">
 <style>
 @import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
-body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
 :root { color-scheme: light dark; }
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 0; line-height: 1.5; }
+.layout { max-width: 49rem; margin: 3rem auto; padding: 0 1.25rem; display: flex; gap: 3.5rem; align-items: flex-start; }
+.sidebar { width: 9.5rem; flex: 0 0 9.5rem; }
+.sidebar .site-title { display: block; font-weight: 600; text-decoration: none; color: inherit; margin-bottom: 1.25rem; }
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+.sidebar li { margin: 0.25rem 0; }
+.sidebar ul a { color: inherit; opacity: 0.68; text-decoration: none; }
+.sidebar ul a:hover { opacity: 1; text-decoration: underline; }
+.sidebar .active { color: inherit; opacity: 1; font-weight: 600; }
+.sidebar li.all-link { margin-top: 1rem; }
+.content { flex: 1; min-width: 0; max-width: 36rem; }
+.content > :first-child { margin-top: 0; }
 table { border-collapse: collapse; }
 td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
 pre, math[display="block"] { overflow-x: auto; }
 img { max-width: 100%; }
 .notes { text-transform: lowercase; }
+.notes h1 { font-size: 1.15rem; font-weight: 600; margin: 0 0 1rem; }
 .notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
 .notes h2:first-child { margin-top: 0; }
-.notes ul { margin: 0.35rem 0 1.25rem; }
-.notes nav { margin-bottom: 1.25rem; }
+.notes ul { margin: 0.35rem 0 1.25rem; padding-left: 1.15rem; }
+.notes li { margin: 0.45rem 0; }
 output { font-variant-numeric: tabular-nums; }
 figure { margin: 1.5rem 0 1.75rem; }
 figure canvas { width: 100%; height: auto; display: block; }
 figure p { margin: 0.45rem 0; }
+@media (max-width: 760px) {
+  .layout { flex-direction: column; gap: 1.5rem; margin: 1.75rem auto; }
+  .sidebar { width: auto; flex: none; }
+  .sidebar .site-title { margin-bottom: 0.6rem; }
+  .sidebar ul { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+  .sidebar li { margin: 0; }
+  .sidebar li.all-link { margin-top: 0; }
+}
 </style>
 </head>
 <body>
-<nav><a href="../">Home</a></nav>
+<div class="layout">
+<nav class="sidebar" aria-label="Subjects">
+<a class="site-title" href="../">James Oliver</a>
+<ul>
+  <li><a href="../biology.html">biology</a></li>
+  <li><a href="../economics.html">economics</a></li>
+  <li><a class="active" href="../engineering.html">engineering</a></li>
+  <li><a href="../epistemology.html">epistemology</a></li>
+  <li><a href="../language.html">language</a></li>
+  <li><a href="../mathematics.html">mathematics</a></li>
+  <li><a href="../music.html">music</a></li>
+  <li><a href="../physics.html">physics</a></li>
+  <li><a href="../psychology.html">psychology</a></li>
+  <li class="all-link"><a href="../all.html">all</a></li>
+</ul>
+</nav>
+<main class="content">
 <h1>Collect or Release</h1>
 <p class="claim"><em>We either collect energy already in motion or
 release energy held in a store and what separates the two is whether the
@@ -95,7 +131,7 @@ Where that is zero or more the store never falls. Where it is less the
 store falls from
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
 to nothing in the time
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E/(P - r)</annotation></semantics></math>.
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">E/(P - r)</annotation></semantics></math>.
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>▫</mi><annotation encoding="application/x-tex">\square</annotation></semantics></math></p>
 <p><strong>Corollary 1.</strong> <em>A collected source gives at most
 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
@@ -121,7 +157,7 @@ millions of years, so against any human span their
 is zero.</p>
 <p><strong>Corollary 3.</strong> <em>A store placed on a flow gives
 power above the flow for the time
-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>/</mi><mo stretchy="false" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>r</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">E/(P - r)</annotation></semantics></math>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mi>/</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>P</mi><mo>−</mo><mi>r</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">E/(P - r)</annotation></semantics></math>
 and no more than the flow averaged over a full cycle.</em></p>
 <p>A pond that holds ten hours of the stream runs the mill at twice the
 stream’s power for ten hours. Over a year the mill does no more work
@@ -137,5 +173,7 @@ wrong for a given source is the measure of its store and of its
 refilling.</p>
 <p>The stream sets the first mill’s hours and the miller sets the
 second’s until the pond runs low.</p>
+</main>
+</div>
 </body>
 </html>

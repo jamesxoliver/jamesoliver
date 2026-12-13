@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mathematics — James Oliver</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 0; line-height: 1.5; }
+.layout { max-width: 49rem; margin: 3rem auto; padding: 0 1.25rem; display: flex; gap: 3.5rem; align-items: flex-start; }
+.sidebar { width: 9.5rem; flex: 0 0 9.5rem; }
+.sidebar .site-title { display: block; font-weight: 600; text-decoration: none; color: inherit; margin-bottom: 1.25rem; }
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+.sidebar li { margin: 0.25rem 0; }
+.sidebar ul a { color: inherit; opacity: 0.68; text-decoration: none; }
+.sidebar ul a:hover { opacity: 1; text-decoration: underline; }
+.sidebar .active { color: inherit; opacity: 1; font-weight: 600; }
+.sidebar li.all-link { margin-top: 1rem; }
+.content { flex: 1; min-width: 0; max-width: 36rem; }
+.content > :first-child { margin-top: 0; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h1 { font-size: 1.15rem; font-weight: 600; margin: 0 0 1rem; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; padding-left: 1.15rem; }
+.notes li { margin: 0.45rem 0; }
+output { font-variant-numeric: tabular-nums; }
+figure { margin: 1.5rem 0 1.75rem; }
+figure canvas { width: 100%; height: auto; display: block; }
+figure p { margin: 0.45rem 0; }
+@media (max-width: 760px) {
+  .layout { flex-direction: column; gap: 1.5rem; margin: 1.75rem auto; }
+  .sidebar { width: auto; flex: none; }
+  .sidebar .site-title { margin-bottom: 0.6rem; }
+  .sidebar ul { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+  .sidebar li { margin: 0; }
+  .sidebar li.all-link { margin-top: 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="layout">
+<nav class="sidebar" aria-label="Subjects">
+<a class="site-title" href="./">James Oliver</a>
+<ul>
+  <li><a href="biology.html">biology</a></li>
+  <li><a href="economics.html">economics</a></li>
+  <li><a href="engineering.html">engineering</a></li>
+  <li><a href="epistemology.html">epistemology</a></li>
+  <li><a href="language.html">language</a></li>
+  <li><span class="active" aria-current="page">mathematics</span></li>
+  <li><a href="music.html">music</a></li>
+  <li><a href="physics.html">physics</a></li>
+  <li><a href="psychology.html">psychology</a></li>
+  <li class="all-link"><a href="all.html">all</a></li>
+</ul>
+</nav>
+<main class="content notes">
+<h1>mathematics</h1>
+<ul>
+  <li><a href="papers/a-wave-is-a-circle-seen-from-the-side.html">A Wave Is a Circle Seen From the Side</a>: A steady oscillation is circular motion viewed from one axis and Euler’s formula follows from the single fact that a turning point moves perpendicular to its radius</li>
+  <li><a href="papers/the-hardest-number-to-approximate.html">The Hardest Number to Approximate</a>: The golden ratio is the hardest irrational number to approximate with simple fractions, which is why plants use it to pack seeds without lining them up into wasted spokes</li>
+  <li><a href="papers/why-no-consistent-rulebook-can-prove-everything.html">Why No Consistent Rulebook Can Prove Everything</a>: Any consistent rulebook strong enough to talk about its own statements can be forced into a diagonal contradiction, proving it can never decide every truth about itself</li>
+  <li><a href="papers/why-the-three-halves-in-gas-is-the-same-three-as-a-sphere.html">Why the 3/2 in Gas Is the Same 3 as a Sphere</a>: The 3/2 in the energy of an ideal gas and the 3 in the volume of a sphere are the same dimension exponent, divided by two because kinetic energy is quadratic in speed</li>
+  <li><a href="papers/formulas-are-crests-of-one-lattice.html">Formulas Are Crests of One Lattice</a>: Circumference, circle area, sphere surface and sphere volume are one connected ladder where each surface is the radial derivative of the volume above it</li>
+  <li><a href="papers/constants-are-translators.html">Constants Are Translators</a>: Universal mathematical constants like pi, e and i are conversion factors translating between linear, circular, discrete and continuous descriptions</li>
+  <li><a href="papers/why-real-growth-spirals.html">Why Real Growth Spirals</a>: Real growth almost never follows a smooth monotonic curve. It combines compounding and oscillation in a spiral governed by e to the power of (a + bi)t</li>
+  <li><a href="papers/compounding-is-lossless-recursion.html">Compounding Is Lossless Recursion</a>: Compounding is lossless recursion, which physical reactions cannot sustain because every cycle leaks energy, while money is an abstracted ledger that can run near zero friction</li>
+</ul>
+</main>
+</div>
+
+</body>
+</html>

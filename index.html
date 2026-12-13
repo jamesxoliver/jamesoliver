@@ -6,123 +6,65 @@
 <title>James Oliver</title>
 <style>
 @import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
-body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
 :root { color-scheme: light dark; }
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 0; line-height: 1.5; }
+.layout { max-width: 49rem; margin: 3rem auto; padding: 0 1.25rem; display: flex; gap: 3.5rem; align-items: flex-start; }
+.sidebar { width: 9.5rem; flex: 0 0 9.5rem; }
+.sidebar .site-title { display: block; font-weight: 600; text-decoration: none; color: inherit; margin-bottom: 1.25rem; }
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+.sidebar li { margin: 0.25rem 0; }
+.sidebar ul a { color: inherit; opacity: 0.68; text-decoration: none; }
+.sidebar ul a:hover { opacity: 1; text-decoration: underline; }
+.sidebar .active { color: inherit; opacity: 1; font-weight: 600; }
+.sidebar li.all-link { margin-top: 1rem; }
+.content { flex: 1; min-width: 0; max-width: 36rem; }
+.content > :first-child { margin-top: 0; }
 table { border-collapse: collapse; }
 td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
 pre, math[display="block"] { overflow-x: auto; }
 img { max-width: 100%; }
 .notes { text-transform: lowercase; }
+.notes h1 { font-size: 1.15rem; font-weight: 600; margin: 0 0 1rem; }
 .notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
 .notes h2:first-child { margin-top: 0; }
-.notes ul { margin: 0.35rem 0 1.25rem; }
-.notes nav { margin-bottom: 1.25rem; }
+.notes ul { margin: 0.35rem 0 1.25rem; padding-left: 1.15rem; }
+.notes li { margin: 0.45rem 0; }
 output { font-variant-numeric: tabular-nums; }
 figure { margin: 1.5rem 0 1.75rem; }
 figure canvas { width: 100%; height: auto; display: block; }
 figure p { margin: 0.45rem 0; }
+@media (max-width: 760px) {
+  .layout { flex-direction: column; gap: 1.5rem; margin: 1.75rem auto; }
+  .sidebar { width: auto; flex: none; }
+  .sidebar .site-title { margin-bottom: 0.6rem; }
+  .sidebar ul { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+  .sidebar li { margin: 0; }
+  .sidebar li.all-link { margin-top: 0; }
+}
 </style>
 </head>
 <body>
 
-<div class="notes">
-<nav><a href="#physics">physics</a> &middot; <a href="#engineering">engineering</a> &middot; <a href="#mathematics">mathematics</a> &middot; <a href="#biology">biology</a> &middot; <a href="#psychology">psychology</a> &middot; <a href="#economics">economics</a> &middot; <a href="#epistemology">epistemology</a> &middot; <a href="#language">language</a> &middot; <a href="#music">music</a></nav>
-
-<h2 id="physics">physics</h2>
+<div class="layout">
+<nav class="sidebar" aria-label="Subjects">
+<a class="site-title" href="./">James Oliver</a>
 <ul>
-  <li><a href="papers/ideal-gas-law.html">The Ideal Gas Law</a>: Temperature is the energy each molecule of a thin gas carries and pressure is the push the crowd of molecules delivers to a surface, so they are two measurements of one motion and the gas law relates them</li>
-  <li><a href="papers/entropy-is-a-count.html">Entropy Is a Count</a>: Entropy is the count of the arrangements that fit a description and a shuffled system is found where the count is largest</li>
-  <li><a href="papers/why-some-systems-last-and-others-decay.html">Why Some Systems Last and Others Decay</a>: A system that removes errors more slowly than they arrive has a lifespan and one that removes them faster has only a half-life</li>
-  <li><a href="papers/simple-rules-large-outputs.html">Simple Rules, Large Outputs</a>: A short rule applied over and over can generate an arbitrarily large and unpredictable output, so an intricate surface never proves an intricate rule</li>
-  <li><a href="papers/why-so-many-laws-are-inverse-square.html">Why So Many Laws Are Inverse-Square</a>: Gravity, electric fields, light and sound all fall off as the inverse square of distance because any conserved flow spreading evenly in three dimensions crosses a sphere whose area grows as the square of its radius</li>
-  <li><a href="papers/deterministic-does-not-mean-predictable.html">Deterministic Does Not Mean Predictable</a>: Even in a fully deterministic system, chaos doubles small measurement errors until the prediction horizon grows only as the logarithm of your precision</li>
-  <li><a href="papers/why-clocks-only-run-downhill.html">Why Clocks Only Run Downhill</a>: Microscopic laws work equally well backward and forward, yet clocks, memories and life only run one way because leaving a permanent record requires spending an energy gradient</li>
-  <li><a href="papers/why-you-cannot-pin-down-a-wave.html">Why You Cannot Pin Down a Wave</a>: Heisenberg’s uncertainty principle is not a flaw in our instruments but a basic property of waves, because squeezing a wave into a narrow spot in space forces it to contain a wide band of frequencies</li>
-  <li><a href="papers/why-granular-worlds-look-smooth.html">Why Granular Worlds Look Smooth</a>: Discrete, jittery events look perfectly smooth at human scale because averaging N independent fluctuations shrinks relative noise as 1 over the square root of N</li>
-  <li><a href="papers/why-the-world-comes-in-clean-building-blocks.html">Why the World Comes in Clean Building Blocks</a>: A composite becomes a stable building block for the next scale up only when its binding energy gap exceeds the ambient thermal noise around it</li>
-  <li><a href="papers/why-physical-laws-tile-instead-of-nest.html">Why Physical Laws Tile Instead of Nest</a>: Physical laws do not fail at fixed absolute sizes. They tile reality across boundaries where dimensionless ratios like v/c or the Reynolds number cross one</li>
-  <li><a href="papers/pay-maintenance-forever-or-be-an-integer.html">Pay Maintenance Forever, or Be an Integer</a>: Continuous states drift under small noise and require ongoing maintenance, whereas topological integers like winding numbers cannot drift and can only jump across a barrier</li>
-  <li><a href="papers/the-ignition-threshold.html">The Ignition Threshold</a>: A chain reaction becomes self-sustaining only when the energy or copies released per cycle exceed the activation cost needed to trigger the next cycle</li>
-  <li><a href="papers/why-adding-energy-widens-the-extremes-first.html">Why Adding Energy Widens the Extremes First</a>: Adding energy to a system widens its variance and explodes the probability of extreme tail events long before the average looks alarming</li>
-  <li><a href="papers/why-orbits-and-chords-lock-on-the-same-ratios.html">Why Orbits and Chords Lock on the Same Ratios</a>: Coupled oscillators in music and planetary orbits both lock onto simple integer frequency ratios because only small-integer ratios close into a short repeating loop</li>
-  <li><a href="papers/every-boundary-is-a-gradient.html">Every Boundary Is a Gradient</a>: Every local physical boundary in space is a gradient of finite width because a true zero-thickness step would cost infinite gradient energy, so sharp edges exist only where a slope is narrower than your resolution</li>
+  <li><a href="biology.html">biology</a></li>
+  <li><a href="economics.html">economics</a></li>
+  <li><a href="engineering.html">engineering</a></li>
+  <li><a href="epistemology.html">epistemology</a></li>
+  <li><a href="language.html">language</a></li>
+  <li><a href="mathematics.html">mathematics</a></li>
+  <li><a href="music.html">music</a></li>
+  <li><a href="physics.html">physics</a></li>
+  <li><a href="psychology.html">psychology</a></li>
+  <li class="all-link"><a href="all.html">all</a></li>
 </ul>
-
-<h2 id="engineering">engineering</h2>
-<ul>
-  <li><a href="papers/geodesic-dome.html">The Buildable Sphere</a>: The sphere encloses a volume with the least surface, a sphere cannot be built from flat parts and geodesic domes approach it without limit</li>
-  <li><a href="papers/area-energy-principle.html">The Area-Energy Principle</a>: To exchange the most energy a thing presents the most surface and to exchange the least it presents the least</li>
-  <li><a href="papers/moving-mass-over-land.html">Moving Mass Over Land</a>: Moving mass over level land costs only friction with the ground and with the air, which hard wheels on hard rails and cars coupled in one line each drive toward zero</li>
-  <li><a href="papers/collect-or-release.html">Collect or Release</a>: We either collect energy already in motion or release energy held in a store and what separates the two is whether the source refills faster than we draw on it</li>
-  <li><a href="papers/renewable-energy-is-nuclear.html">Renewable Energy Is Nuclear</a>: Sunlight, wind, falling water, wood and coal are one source, the fusion of hydrogen in the Sun, reaching us after different delays</li>
-  <li><a href="papers/the-law-of-oxygen.html">The Law of Oxygen</a>: In any supply network structured as a tree, severing one upstream bottleneck cuts off all downstream units at once, while a distributed mesh survives single cuts</li>
-  <li><a href="papers/you-can-only-steer-ahead-of-your-lag.html">You Can Only Steer Ahead of Your Lag</a>: Any feedback loop with round-trip delay chases the past until its prediction lead exceeds its lag, crossing the line from reactive oscillation to anticipatory control</li>
-</ul>
-
-<h2 id="mathematics">mathematics</h2>
-<ul>
-  <li><a href="papers/a-wave-is-a-circle-seen-from-the-side.html">A Wave Is a Circle Seen From the Side</a>: A steady oscillation is circular motion viewed from one axis and Euler’s formula follows from the single fact that a turning point moves perpendicular to its radius</li>
-  <li><a href="papers/why-no-consistent-rulebook-can-prove-everything.html">Why No Consistent Rulebook Can Prove Everything</a>: Any consistent rulebook strong enough to talk about its own statements can be forced into a diagonal contradiction, proving it can never decide every truth about itself</li>
-  <li><a href="papers/the-hardest-number-to-approximate.html">The Hardest Number to Approximate</a>: The golden ratio is the hardest irrational number to approximate with simple fractions, which is why plants use it to pack seeds without lining them up into wasted spokes</li>
-  <li><a href="papers/why-the-three-halves-in-gas-is-the-same-three-as-a-sphere.html">Why the 3/2 in Gas Is the Same 3 as a Sphere</a>: The 3/2 in the energy of an ideal gas and the 3 in the volume of a sphere are the same dimension exponent, divided by two because kinetic energy is quadratic in speed</li>
-  <li><a href="papers/formulas-are-crests-of-one-lattice.html">Formulas Are Crests of One Lattice</a>: Circumference, circle area, sphere surface and sphere volume are one connected ladder where each surface is the radial derivative of the volume above it</li>
-  <li><a href="papers/constants-are-translators.html">Constants Are Translators</a>: Universal mathematical constants like pi, e and i are conversion factors translating between linear, circular, discrete and continuous descriptions</li>
-  <li><a href="papers/why-real-growth-spirals.html">Why Real Growth Spirals</a>: Real growth almost never follows a smooth monotonic curve. It combines compounding and oscillation in a spiral governed by e to the power of (a + bi)t</li>
-  <li><a href="papers/compounding-is-lossless-recursion.html">Compounding Is Lossless Recursion</a>: Compounding is lossless recursion, which physical reactions cannot sustain because every cycle leaks energy, while money is an abstracted ledger that can run near zero friction</li>
-</ul>
-
-<h2 id="biology">biology</h2>
-<ul>
-  <li><a href="papers/the-grim-reaper-shuffle.html">The Grim Reaper Shuffle</a>: A slow sweating biped can outlast a faster panting quadruped in heat because decoupled breathing and eccrine sweat hold heat loss above heat generation at a steady jog</li>
-  <li><a href="papers/particle-size-principle.html">The Particle Size Principle</a>: Cutting a fixed mass of food into smaller particles multiplies its surface area as 3/r, accelerating enzymatic digestion and nutrient delivery past the rates human chewing evolved to produce</li>
-  <li><a href="papers/the-portable-equator.html">The Portable Equator</a>: Humans are equatorial primates whose naked bodies require 27 to 31 degrees Celsius and bright daytime light, so living at high latitudes or indoors depends on carrying an artificial equator around the body</li>
-  <li><a href="papers/the-medication-orbit-map.html">The Medication Orbit Map</a>: Flat prescription lists hide prescribing cascades where one drug’s side effects trigger a second and third drug, while grouping pills into causal orbits makes clinician-guided deprescribing legible</li>
-  <li><a href="papers/why-apex-predators-are-rare.html">Why Apex Predators Are Rare</a>: Each step up a food chain loses roughly nine tenths of its energy to heat and metabolism, shrinking available biomass geometrically and capping ecosystems at four or five tiers</li>
-  <li><a href="papers/why-organisms-split-memory-into-layers.html">Why Organisms Split Memory Into Layers</a>: Fast memory burns heavy calories while permanent memory updates slowly, so organisms split knowledge across DNA, habits and conscious thought the same way computers split ROM, disk and RAM</li>
-  <li><a href="papers/fiber-is-a-rate-limiter-not-a-nutrient.html">Fiber Is a Rate Limiter, Not a Nutrient</a>: Fiber works precisely because your body cannot absorb it, acting as a physical rate limiter that slows glucose arrival to match liver and muscle processing capacity</li>
-</ul>
-
-<h2 id="psychology">psychology</h2>
-<ul>
-  <li><a href="papers/confidence-is-a-feedback-loop.html">Confidence Is a Feedback Loop</a>: Confidence is updated continuously by how other people respond to your bearing, which means small shifts in how a room treats you can lock into a different steady state</li>
-  <li><a href="papers/trauma-is-an-outdated-calibration.html">Trauma Is an Outdated Calibration</a>: An alarm tuned to a dangerous room keeps firing in a safe one and fleeing every time it rings stops the brain from ever learning the room changed</li>
-  <li><a href="papers/why-subtraction-beats-addition.html">Why Subtraction Beats Addition</a>: We adapt fast to new gains and slowly to ongoing friction, so removing one persistent irritant raises baseline well-being more than adding many pleasures</li>
-  <li><a href="papers/why-societies-converge-on-the-same-basic-rules.html">Why Societies Converge on the Same Basic Rules</a>: Societies converge on honesty, reciprocity and non-violence because repeated interaction makes cooperation pay more than cheating whenever people expect to meet again</li>
-</ul>
-
-<h2 id="economics">economics</h2>
-<ul>
-  <li><a href="papers/the-symptom-trap.html">The Symptom Trap</a>: When clients cannot verify whether a permanent cure exists, recurring symptom management earns more than a cure and annual insurer churn stops payers from funding prevention</li>
-  <li><a href="papers/why-wars-are-won-by-burn-rate.html">Why Wars Are Won by Burn Rate</a>: In a protracted conflict, victory follows endurance rather than peak firepower, so a cheaper force can outlast a superpower whenever its cost per effect is lower by more than the budget gap</li>
-  <li><a href="papers/too-integrated-to-fail.html">Too Integrated to Fail</a>: Systemic risk in a financial network scales with how much flow passes through a node rather than how many assets sit on its balance sheet</li>
-  <li><a href="papers/money-is-option-space.html">Money Is Option Space</a>: Money does not create happiness on its own; it only expands the set of options you can afford while well-being depends on what you do inside that space</li>
-  <li><a href="papers/bounded-downside-open-upside.html">Bounded Downside, Open Upside</a>: When your downside is capped and survivable while your upside is many times larger, taking the shot beats playing it safe even when failure is the most likely outcome</li>
-  <li><a href="papers/loss-aversion-is-not-a-bias.html">Loss Aversion Is Not a Bias</a>: In a compounding system a loss demands a steeper percentage gain to break even, so weighing losses heavier than equal gains is survival arithmetic rather than a cognitive bias</li>
-  <li><a href="papers/correlation-is-not-independence.html">Correlation Is Not Independence</a>: Low historical correlation is no proof of diversification because two assets that move independently in calm weather can crash together when they share a hidden causal driver</li>
-</ul>
-
-<h2 id="epistemology">epistemology</h2>
-<ul>
-  <li><a href="papers/why-one-counterexample-beats-a-million-confirmations.html">Why One Counterexample Beats a Million Confirmations</a>: Routine confirmations barely move belief because many competing stories predict them, while a single failed prediction cuts sharply against the hypothesis that made it</li>
-  <li><a href="papers/why-big-data-finds-more-noise-than-signal.html">Why Big Data Finds More Noise Than Signal</a>: In a large dataset the number of possible pairs grows as the square of the variables, so scanning for patterns without a mechanism produces far more false discoveries than real ones</li>
-  <li><a href="papers/the-threshold-cliff.html">The Threshold Cliff</a>: Turning a continuous measurement into a binary cutoff throws away its slope, so two people on the same side of a diagnostic line can be heading in opposite directions</li>
-  <li><a href="papers/every-truth-is-a-count-inside-a-denominator.html">Every Truth Is a Count Inside a Denominator</a>: Every empirical claim is a count divided by a denominator, so changing the reference group can flip a true statistic and the sample size needed to stabilize measures mechanism strength</li>
-  <li><a href="papers/when-synthetic-swamps-authentic.html">When Synthetic Swamps Authentic</a>: When authentic human output grows linearly while synthetic output grows exponentially, the authentic share of any open channel collapses toward zero regardless of how big the human head start was</li>
-</ul>
-
-<h2 id="language">language</h2>
-<ul>
-  <li><a href="papers/language-is-compression.html">Language Is Compression</a>: Language cuts a world that looks continuous at human scale into discrete words, trading scope for precision and fixing a frame around what gets noticed</li>
-  <li><a href="papers/what-writing-is.html">What Writing Is</a>: Writing stores a pattern of thought in marks that outlive the speaker and let another mind rebuild the thought across centuries</li>
-  <li><a href="papers/two-channels-in-speech.html">Two Channels in Speech</a>: Spoken language carries chosen words on one channel and autonomic vocal tone on another, and when the two disagree listeners trust the channel that is harder to fake</li>
-  <li><a href="papers/friction-and-thinking.html">Friction and Thinking</a>: Every communication tool from writing to printing to software draws the same charge because people mistake the effort of encoding a thought for the work of thinking it</li>
-</ul>
-
-<h2 id="music">music</h2>
-<ul>
-  <li><a href="papers/why-simple-ratios-sound-consonant.html">Why Simple Ratios Sound Consonant</a>: Consonance is overtone alignment rather than energy conservation and no fixed keyboard can tune every interval to pure ratios because powers of three never equal powers of two</li>
-  <li><a href="papers/why-two-instruments-sound-different.html">Why Two Instruments Playing the Same Note Sound Different</a>: Instruments playing the same pitch share one fundamental frequency and differ in which integer overtones their physical boundaries allow to survive</li>
-</ul>
+</nav>
+<main class="content">
+<p>Notes on mechanisms that repeat across fields.</p>
+<p>Each piece states one claim, illustrates it with an interactive model, and marks where the claim stops holding.</p>
+</main>
 </div>
 
 </body>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>economics — James Oliver</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 0; line-height: 1.5; }
+.layout { max-width: 49rem; margin: 3rem auto; padding: 0 1.25rem; display: flex; gap: 3.5rem; align-items: flex-start; }
+.sidebar { width: 9.5rem; flex: 0 0 9.5rem; }
+.sidebar .site-title { display: block; font-weight: 600; text-decoration: none; color: inherit; margin-bottom: 1.25rem; }
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+.sidebar li { margin: 0.25rem 0; }
+.sidebar ul a { color: inherit; opacity: 0.68; text-decoration: none; }
+.sidebar ul a:hover { opacity: 1; text-decoration: underline; }
+.sidebar .active { color: inherit; opacity: 1; font-weight: 600; }
+.sidebar li.all-link { margin-top: 1rem; }
+.content { flex: 1; min-width: 0; max-width: 36rem; }
+.content > :first-child { margin-top: 0; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h1 { font-size: 1.15rem; font-weight: 600; margin: 0 0 1rem; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; padding-left: 1.15rem; }
+.notes li { margin: 0.45rem 0; }
+output { font-variant-numeric: tabular-nums; }
+figure { margin: 1.5rem 0 1.75rem; }
+figure canvas { width: 100%; height: auto; display: block; }
+figure p { margin: 0.45rem 0; }
+@media (max-width: 760px) {
+  .layout { flex-direction: column; gap: 1.5rem; margin: 1.75rem auto; }
+  .sidebar { width: auto; flex: none; }
+  .sidebar .site-title { margin-bottom: 0.6rem; }
+  .sidebar ul { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+  .sidebar li { margin: 0; }
+  .sidebar li.all-link { margin-top: 0; }
+}
+</style>
+</head>
+<body>
+
+<div class="layout">
+<nav class="sidebar" aria-label="Subjects">
+<a class="site-title" href="./">James Oliver</a>
+<ul>
+  <li><a href="biology.html">biology</a></li>
+  <li><span class="active" aria-current="page">economics</span></li>
+  <li><a href="engineering.html">engineering</a></li>
+  <li><a href="epistemology.html">epistemology</a></li>
+  <li><a href="language.html">language</a></li>
+  <li><a href="mathematics.html">mathematics</a></li>
+  <li><a href="music.html">music</a></li>
+  <li><a href="physics.html">physics</a></li>
+  <li><a href="psychology.html">psychology</a></li>
+  <li class="all-link"><a href="all.html">all</a></li>
+</ul>
+</nav>
+<main class="content notes">
+<h1>economics</h1>
+<ul>
+  <li><a href="papers/too-integrated-to-fail.html">Too Integrated to Fail</a>: Systemic risk in a financial network scales with how much flow passes through a node rather than how many assets sit on its balance sheet</li>
+  <li><a href="papers/why-wars-are-won-by-burn-rate.html">Why Wars Are Won by Burn Rate</a>: In a protracted conflict, victory follows endurance rather than peak firepower, so a cheaper force can outlast a superpower whenever its cost per effect is lower by more than the budget gap</li>
+  <li><a href="papers/the-symptom-trap.html">The Symptom Trap</a>: When clients cannot verify whether a permanent cure exists, recurring symptom management earns more than a cure and annual insurer churn stops payers from funding prevention</li>
+  <li><a href="papers/money-is-option-space.html">Money Is Option Space</a>: Money does not create happiness on its own; it only expands the set of options you can afford while well-being depends on what you do inside that space</li>
+  <li><a href="papers/bounded-downside-open-upside.html">Bounded Downside, Open Upside</a>: When your downside is capped and survivable while your upside is many times larger, taking the shot beats playing it safe even when failure is the most likely outcome</li>
+  <li><a href="papers/loss-aversion-is-not-a-bias.html">Loss Aversion Is Not a Bias</a>: In a compounding system a loss demands a steeper percentage gain to break even, so weighing losses heavier than equal gains is survival arithmetic rather than a cognitive bias</li>
+  <li><a href="papers/correlation-is-not-independence.html">Correlation Is Not Independence</a>: Low historical correlation is no proof of diversification because two assets that move independently in calm weather can crash together when they share a hidden causal driver</li>
+</ul>
+</main>
+</div>
+
+</body>
+</html>
