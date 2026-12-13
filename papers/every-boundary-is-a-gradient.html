@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every Boundary Is a Gradient</title>
+<meta name="description" content="Every local physical boundary in space is a gradient of finite width because a true zero-thickness step would cost infinite gradient energy, so sharp edges exist only where a slope is narrower than your resolution.">
+<link rel="alternate" type="text/markdown" href="every-boundary-is-a-gradient.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; max-width: 36rem; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.5; }
+:root { color-scheme: light dark; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+.notes nav { margin-bottom: 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure { margin: 1.5rem 0 1.75rem; }
+figure canvas { width: 100%; height: auto; display: block; }
+figure p { margin: 0.45rem 0; }
+</style>
+</head>
+<body>
+<nav><a href="../">Home</a></nav>
+<h1>Every Boundary Is a Gradient</h1>
+<p class="claim"><em>Every local physical boundary in space is a
+gradient of finite width because a true zero-thickness step would cost
+infinite gradient energy, so sharp edges exist only where a slope is
+narrower than your resolution.</em></p>
+<figure id="boundary-grad">
+<canvas width="640" height="310" aria-label="Interactive spatial boundary showing a density gradient dissolving from a sharp edge into a smooth slope as you zoom in">
+</canvas>
+<p>
+<label for="bg-width">Physical transition width
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>
+(<span id="bg-width-val">0.08</span>):</label>
+<input id="bg-width" type="range" min="0.02" max="0.50" step="0.01" value="0.08">
+</p>
+<p>
+<label for="bg-zoom">Zoom magnification (<span
+id="bg-zoom-val">1x</span>):</label>
+<input id="bg-zoom" type="range" min="1" max="30" step="1" value="1">
+</p>
+<figcaption>
+Top strip: what the boundary looks like to an eye or camera. Bottom
+curve: the underlying field density. Make the wall thin like a balloon
+and it looks razor sharp at 1x, then zoom in to watch the line dissolve
+back into a smooth slope.
+</figcaption>
+</figure>
+<script src="every-boundary-is-a-gradient.js?v=5d2dbf2d"></script>
+<p>Ask where Earth’s atmosphere ends and outer space begins. Density
+falls off gradually over hundreds of kilometers. You never hit a wall.
+The Karman line at one hundred kilometers is a convention humans chose
+to draw across a smooth exponential slope.</p>
+<p>Now touch the rubber skin of a balloon or the edge of a steel table.
+That feels like a hard line separating inside from outside. Zoom in to
+nanometers and the line disappears. Air molecules cling to the rubber,
+electron clouds overlap across the gap and matter density drops over a
+few atomic diameters instead of a hundred kilometers. It is the exact
+same kind of gradient, roughly fourteen orders of magnitude steeper.</p>
+<p>There is a hard physical reason nature contains no zero-thickness
+edges. In both quantum mechanics and classical field theory, bending a
+field or density sharply across space stores gradient energy
+proportional to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mrow><mo stretchy="true" form="prefix">|</mo><mi>∇</mi><mi>ϕ</mi><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><annotation encoding="application/x-tex">|\nabla\phi|^2</annotation></semantics></math>.
+Forcing a physical quantity to jump by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Δ</mi><mi>ϕ</mi></mrow><annotation encoding="application/x-tex">\Delta\phi</annotation></semantics></math>
+across a thin interface of width
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>
+costs energy scaling as:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mtext mathvariant="normal">interface</mtext></msub><mo>∝</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mrow><mi>Δ</mi><mi>ϕ</mi></mrow><mi>w</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mo>⋅</mo><mi>w</mi><mo>=</mo><mfrac><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>Δ</mi><mi>ϕ</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msup><mi>w</mi></mfrac></mrow><annotation encoding="application/x-tex">E_{\text{interface}} \propto \left(\frac{\Delta\phi}{w}\right)^2 \cdot w = \frac{(\Delta\phi)^2}{w}</annotation></semantics></math></p>
+<p>Shrink the transition width
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>
+toward zero and the required energy climbs toward infinity. In quantum
+mechanics, a true step-function wavefunction has infinite kinetic
+energy. Because no finite-energy system can pay an infinite bill, every
+local physical boundary settles at a finite transition width
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">w &gt; 0</annotation></semantics></math>:</p>
+<ol type="1">
+<li><strong>Atmosphere into space:</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>∼</mo><mn>100</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> km</mtext></mrow></mrow><annotation encoding="application/x-tex">w \sim 100\text{ km}</annotation></semantics></math>,
+set by thermal energy against gravity.</li>
+<li><strong>Supersonic shock wave:</strong> looks like a knife edge in
+idealized fluid equations, yet viscosity smears it across a few
+molecular mean free paths,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>∼</mo><mn>100</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> nm</mtext></mrow></mrow><annotation encoding="application/x-tex">w \sim 100\text{ nm}</annotation></semantics></math>.</li>
+<li><strong>Liquid surface or balloon wall:</strong> molecular
+interactions blur the interface over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>∼</mo><mn>1</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> nm</mtext></mrow></mrow><annotation encoding="application/x-tex">w \sim 1\text{ nm}</annotation></semantics></math>.</li>
+<li><strong>A single atom:</strong> even past molecules, an electron
+cloud has no hard shell and fades exponentially as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>e</mi><mrow><mi>−</mi><mi>r</mi><mi>/</mi><msub><mi>a</mi><mn>0</mn></msub></mrow></msup><annotation encoding="application/x-tex">e^{-r / a_0}</annotation></semantics></math>
+over
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>∼</mo><mn>0.05</mn><mrow><mspace width="0.333em"></mspace><mtext mathvariant="normal"> nm</mtext></mrow></mrow><annotation encoding="application/x-tex">w \sim 0.05\text{ nm}</annotation></semantics></math>.</li>
+</ol>
+<p>What makes a gradient look like a sharp line is one dimensionless
+ratio: the boundary width
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>w</mi><annotation encoding="application/x-tex">w</annotation></semantics></math>
+divided by your observation resolution
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>δ</mi><annotation encoding="application/x-tex">\delta</annotation></semantics></math>.
+Whenever
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>w</mi><mo>≪</mo><mi>δ</mi></mrow><annotation encoding="application/x-tex">w \ll \delta</annotation></semantics></math>,
+the entire transition hides inside one pixel of your eye or instrument
+and registers as a crisp edge. Zoom in until
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>δ</mi><mo>&lt;</mo><mi>w</mi></mrow><annotation encoding="application/x-tex">\delta &lt; w</annotation></semantics></math>
+and the edge opens back up into a slope.</p>
+<p>Two kinds of sharp cuts do exist outside local material fields.
+Global mathematical classifications like a black hole’s event horizon
+are razor sharp as geometric surfaces, even though an observer falling
+across one feels smooth local curvature with no material wall. Discrete
+integers like particle counts or topological winding numbers jump in
+whole steps rather than spatial slopes.</p>
+<p>Every local physical boundary in space is a gradient. The crisp lines
+we talk about are either steep slopes we have not zoomed into yet or
+conventions we chose to draw across a smooth one.</p>
+</body>
+</html>

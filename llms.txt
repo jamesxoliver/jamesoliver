@@ -21,6 +21,7 @@
 - [The Ignition Threshold](https://jamesoliver.xyz/papers/the-ignition-threshold.md): A chain reaction becomes self-sustaining only when the energy or copies released per cycle exceed the activation cost needed to trigger the next cycle.
 - [Why Adding Energy Widens the Extremes First](https://jamesoliver.xyz/papers/why-adding-energy-widens-the-extremes-first.md): Adding energy to a system widens its variance and explodes the probability of extreme tail events long before the average looks alarming.
 - [Why Orbits and Chords Lock on the Same Ratios](https://jamesoliver.xyz/papers/why-orbits-and-chords-lock-on-the-same-ratios.md): Coupled oscillators in music and planetary orbits both lock onto simple integer frequency ratios because only small-integer ratios close into a short repeating loop.
+- [Every Boundary Is a Gradient](https://jamesoliver.xyz/papers/every-boundary-is-a-gradient.md): Every local physical boundary in space is a gradient of finite width because a true zero-thickness step would cost infinite gradient energy, so sharp edges exist only where a slope is narrower than your resolution.
 
 ### Engineering
 
