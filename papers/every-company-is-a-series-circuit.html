@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every Company Is a Series Circuit</title>
+<meta name="description" content="Procurement, operations, presentation and distribution sit in series rather than in parallel, so a failure at any single stage caps or collapses total output regardless of how strong the other three are.">
+<link rel="alternate" type="text/markdown" href="every-company-is-a-series-circuit.md">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+:root { color-scheme: light dark; }
+body { font-family: -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; margin: 0; line-height: 1.5; }
+.layout { max-width: 49rem; margin: 2.5rem auto; padding: 0 1.25rem; display: flex; gap: 3rem; align-items: flex-start; }
+.sidebar { width: 9rem; flex: 0 0 9rem; }
+.sidebar .site-title { display: block; margin-bottom: 1rem; }
+.sidebar ul { list-style: none; padding: 0; margin: 0; }
+.sidebar li { margin: 0.15rem 0; }
+.sidebar li.all-link { margin-top: 0.85rem; }
+.content { flex: 1; min-width: 0; max-width: 36rem; }
+.content > :first-child { margin-top: 0; }
+table { border-collapse: collapse; }
+td, th { padding: 0.3rem 0.6rem 0.3rem 0; border-bottom: 1px solid #8884; }
+pre, math[display="block"] { overflow-x: auto; }
+img { max-width: 100%; }
+.notes { text-transform: lowercase; }
+.notes h1 { font-size: 1rem; margin: 0 0 0.75rem; }
+.notes h2 { font-size: 0.95rem; margin: 1.5rem 0 0.35rem; }
+.notes h2:first-child { margin-top: 0; }
+.notes ul { margin: 0.35rem 0 1.25rem; }
+output { font-variant-numeric: tabular-nums; }
+figure { margin: 1.5rem 0 1.75rem; }
+figure canvas { width: 100%; height: auto; display: block; }
+figure p { margin: 0.45rem 0; }
+@media (max-width: 760px) {
+  .layout { flex-direction: column; gap: 1.5rem; margin: 1.75rem auto; }
+  .sidebar { width: auto; flex: none; }
+  .sidebar .site-title { margin-bottom: 0.5rem; }
+  .sidebar ul { display: flex; flex-wrap: wrap; gap: 0.25rem 0.9rem; }
+  .sidebar li { margin: 0; }
+  .sidebar li.all-link { margin-top: 0; }
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<nav class="sidebar" aria-label="Subjects">
+<a class="site-title" href="../">James Oliver</a>
+<ul>
+  <li><a href="../biology.html">biology</a></li>
+  <li><strong><a href="../economics.html">economics</a></strong></li>
+  <li><a href="../engineering.html">engineering</a></li>
+  <li><a href="../epistemology.html">epistemology</a></li>
+  <li><a href="../language.html">language</a></li>
+  <li><a href="../mathematics.html">mathematics</a></li>
+  <li><a href="../music.html">music</a></li>
+  <li><a href="../physics.html">physics</a></li>
+  <li><a href="../psychology.html">psychology</a></li>
+  <li class="all-link"><a href="../all.html">all</a></li>
+</ul>
+</nav>
+<main class="content">
+<h1>Every Company Is a Series Circuit</h1>
+<p class="claim"><em>Procurement, operations, presentation and
+distribution sit in series rather than in parallel, so a failure at any
+single stage caps or collapses total output regardless of how strong the
+other three are.</em></p>
+<figure id="series-circuit">
+<canvas width="640" height="320" aria-label="Interactive four-valve series circuit showing procurement, operations, branding and sales multiplying into delivered output">
+</canvas>
+<p>
+<label for="sc-inputs">Procurement (inputs) (<span
+id="sc-inputs-val">0.85</span>):</label>
+<input id="sc-inputs" type="range" min="0" max="1" step="0.05" value="0.85">
+</p>
+<p>
+<label for="sc-ops">Operations (assembler) (<span
+id="sc-ops-val">0.85</span>):</label>
+<input id="sc-ops" type="range" min="0" max="1" step="0.05" value="0.85">
+</p>
+<p>
+<label for="sc-brand">Branding (presentation) (<span
+id="sc-brand-val">0.85</span>):</label>
+<input id="sc-brand" type="range" min="0" max="1" step="0.05" value="0.85">
+</p>
+<p>
+<label for="sc-dist">Sales (distribution) (<span
+id="sc-dist-val">0.85</span>):</label>
+<input id="sc-dist" type="range" min="0" max="1" step="0.05" value="0.85">
+</p>
+<figcaption>
+Drag any single valve toward zero while keeping the other three high.
+The additive average still looks healthy, while actual series output
+collapses and the single open switch identifies the failure mode.
+</figcaption>
+</figure>
+<script src="every-company-is-a-series-circuit.js?v=74052b79"></script>
+<p>Picture a garden hose with four valves in a row. Every drop of water
+has to pass through the first valve, then the second, then the third,
+then the fourth to leave the nozzle. Shut any one valve and zero water
+reaches the end, regardless of how wide open the other three are.</p>
+<p>Every product or company, whether built out of atoms or bits, runs
+through four sequential gates. Systems engineering calls them inputs,
+assembler, presentation and distribution. Business calls the exact same
+four departments procurement, operations, branding and sales. Budgets
+and status updates often treat those four departments as separate scores
+that add up. Physically they sit in series.</p>
+<p>Holding three stages strong while dropping the fourth produces four
+familiar disasters that people usually treat as unrelated mysteries:</p>
+<ol type="1">
+<li><strong>Missing procurement (out of stock):</strong> The factory
+works, buyers want the product and shelves are ready, yet key parts or
+raw ingredients fail to arrive. In software, the equivalent is relying
+on generic inputs anyone can copy, leaving no barrier once competitors
+show up.</li>
+<li><strong>Missing operations (production hell):</strong> Supply, brand
+and buyer demand all exist, like an automaker buried under preorders it
+cannot assemble on schedule or a viral app whose servers collapse under
+traffic. Orders turn into backlogs while quality breaks down.</li>
+<li><strong>Weak branding or presentation (the ugly utility):</strong>
+Supply, working operations and distribution are intact, like a bare
+classifieds board or a clunky legacy terminal. Customers tolerate it out
+of habit or lock-in until a rival matches the first three stages with a
+clean surface and takes the margin.</li>
+<li><strong>Missing distribution (the hidden gem):</strong> Strong
+inputs, tight operations and sharp presentation sit on an unvisited
+address or an empty shelf where buyers never encounter them.</li>
+</ol>
+<p>Two simple equations govern any sequential chain depending on what
+flows through it. When the stages measure physical capacity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>c</mi><mi>i</mi></msub><annotation encoding="application/x-tex">c_i</annotation></semantics></math>
+(units a factory can assemble or trucks a dock can ship), throughput
+obeys Liebig’s law of the minimum:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>Y</mi><mtext mathvariant="normal">cap</mtext></msub><mo>=</mo><mo>min</mo><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>c</mi><mn>1</mn></msub><mo>,</mo><msub><mi>c</mi><mn>2</mn></msub><mo>,</mo><msub><mi>c</mi><mn>3</mn></msub><mo>,</mo><msub><mi>c</mi><mn>4</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">Y_{\text{cap}} = \min(c_1, c_2, c_3, c_4)</annotation></semantics></math></p>
+<p>Widening a valve that is already wider than the tightest pinch adds
+zero flow. When the stages instead measure reliability, quality or the
+fraction of potential demand surviving each step
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>s</mi><mi>i</mi></msub><mo>∈</mo><mrow><mo stretchy="true" form="prefix">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow><annotation encoding="application/x-tex">s_i \in [0, 1]</annotation></semantics></math>
+(known in economics as Kremer’s O-ring production model), the stages
+multiply with industry-specific exponents
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>α</mi><mi>i</mi></msub><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\alpha_i &gt; 0</annotation></semantics></math>:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Y</mi><mo>=</mo><msubsup><mi>s</mi><mn>1</mn><msub><mi>α</mi><mn>1</mn></msub></msubsup><msubsup><mi>s</mi><mn>2</mn><msub><mi>α</mi><mn>2</mn></msub></msubsup><msubsup><mi>s</mi><mn>3</mn><msub><mi>α</mi><mn>3</mn></msub></msubsup><msubsup><mi>s</mi><mn>4</mn><msub><mi>α</mi><mn>4</mn></msub></msubsup></mrow><annotation encoding="application/x-tex">Y = s_1^{\alpha_1} s_2^{\alpha_2} s_3^{\alpha_3} s_4^{\alpha_4}</annotation></semantics></math></p>
+<p>Taking the derivative with respect to any single stage gives the
+exact payoff of improving it:</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>∂</mi><mi>Y</mi></mrow><mrow><mi>∂</mi><msub><mi>s</mi><mi>i</mi></msub></mrow></mfrac><mo>=</mo><msub><mi>α</mi><mi>i</mi></msub><mfrac><mi>Y</mi><msub><mi>s</mi><mi>i</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\frac{\partial Y}{\partial s_i} = \alpha_i \frac{Y}{s_i}</annotation></semantics></math></p>
+<p>The stage strength
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>s</mi><mi>i</mi></msub><annotation encoding="application/x-tex">s_i</annotation></semantics></math>
+sits in the denominator. When exponents are comparable, the return on
+effort is inversely proportional to how strong a stage already is.
+Lifting a weak stage from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.10</mn><annotation encoding="application/x-tex">0.10</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.20</mn><annotation encoding="application/x-tex">0.20</annotation></semantics></math>
+doubles total output. Spending the same effort pushing a strong stage
+from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.80</mn><annotation encoding="application/x-tex">0.80</annotation></semantics></math>
+to
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mn>0.90</mn><annotation encoding="application/x-tex">0.90</annotation></semantics></math>
+adds only
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12.5</mn><mi>%</mi></mrow><annotation encoding="application/x-tex">12.5\%</annotation></semantics></math>.
+That is why polishing three strong departments rarely rescues a stalled
+company.</p>
+<p>The same structural law wears four different labels across
+disciplines. Physics calls it a series circuit. Ecology calls it
+Liebig’s law of the minimum, where plant growth stops at whichever
+single nutrient runs out first. Manufacturing calls it the bottleneck.
+Economics calls it O-ring production.</p>
+<p>Three boundaries mark where the simple equal-weight formula stops
+holding. First, the four exponents
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>α</mi><mi>i</mi></msub><annotation encoding="application/x-tex">\alpha_i</annotation></semantics></math>
+differ sharply across categories. A lock-in marketplace or financial
+terminal carries a small exponent on presentation and large exponents on
+inputs and distribution, which is why an ugly interface can remain
+profitable for decades so long as usability stays above zero. A
+restaurant or consumer good carries a large exponent on presentation.
+Second, the series law applies only to sequential gates. Redundant
+suppliers or independent sales channels run in parallel, so their
+capacities add rather than multiply and remove single-point failure.
+Third, real firms compete against alternatives rather than against zero.
+A company rarely needs a valve to reach zero to lose its customers.
+Leaving one valve pinched is enough once a competitor opens it
+wider.</p>
+<p>A product is an electrical loop in disguise. Keep all four switches
+closed and every gain compounds across the whole chain. Leave one open
+and the strength of the other three buys nothing.</p>
+</main>
+</div>
+</body>
+</html>
